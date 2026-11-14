@@ -1,0 +1,3 @@
+arm,seed,full_ktc,spearman_score_k,G2_pass,analysis_type
+B16,42,0.8648183952177039,-0.9700414604475344,True,exploratory_single_seed42_simulation
+CA16,42,0.8645714514190983,-0.9700261543839253,True,exploratory_single_seed42_simulation

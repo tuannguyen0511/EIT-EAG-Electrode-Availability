@@ -1,0 +1,19 @@
+{
+  "status": "COMPLETE",
+  "candidate": "S-CA",
+  "primary_mean21": {
+    "S-B": 0.4910173020778654,
+    "S-CA": 0.5571687720497647,
+    "S-T": 0.5197256972015956,
+    "classical": 0.4910309355326627,
+    "pilot_B0": 0.5384676348000792,
+    "pilot_M1": 0.5120478516116723
+  },
+  "threshold": 0.4410309355326627,
+  "primary_pass": true,
+  "strong_success": true,
+  "n_phantoms": 21,
+  "scoring": "KTCScoring.scoringFunction FFT-equivalent validated against official",
+  "seed_aggregation": "mean of 3 separate seed scores",
+  "repeated_sealed_predictions": false
+}

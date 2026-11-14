@@ -1,0 +1,49 @@
+arm,scope,k,n_masks,n_mask_phantom_rows,mean_KTC,type_of_analysis
+S-B,overall,NA,168,504,0.6593960485869522,descriptive_matched_L1_only
+S-B,per_k,0,1,3,0.7298974256015619,descriptive_matched_L1_only
+S-B,per_k,2,27,81,0.7245681480543108,descriptive_matched_L1_only
+S-B,per_k,4,28,84,0.710328091653438,descriptive_matched_L1_only
+S-B,per_k,6,28,84,0.6819864499407243,descriptive_matched_L1_only
+S-B,per_k,8,28,84,0.6483490754887319,descriptive_matched_L1_only
+S-B,per_k,10,28,84,0.6145566159784109,descriptive_matched_L1_only
+S-B,per_k,12,28,84,0.5763975790651245,descriptive_matched_L1_only
+S-CA,overall,NA,168,504,0.6873890600399466,descriptive_matched_L1_only
+S-CA,per_k,0,1,3,0.7623699138154724,descriptive_matched_L1_only
+S-CA,per_k,2,27,81,0.7627494567924987,descriptive_matched_L1_only
+S-CA,per_k,4,28,84,0.7454824398149356,descriptive_matched_L1_only
+S-CA,per_k,6,28,84,0.7086675020881176,descriptive_matched_L1_only
+S-CA,per_k,8,28,84,0.6662394061665858,descriptive_matched_L1_only
+S-CA,per_k,10,28,84,0.6413469681868427,descriptive_matched_L1_only
+S-CA,per_k,12,28,84,0.5998621422970218,descriptive_matched_L1_only
+S-T,overall,NA,168,504,0.6666115892715162,descriptive_matched_L1_only
+S-T,per_k,0,1,3,0.7856176231772271,descriptive_matched_L1_only
+S-T,per_k,2,27,81,0.7480644254046256,descriptive_matched_L1_only
+S-T,per_k,4,28,84,0.7260871840958127,descriptive_matched_L1_only
+S-T,per_k,6,28,84,0.6951497441733021,descriptive_matched_L1_only
+S-T,per_k,8,28,84,0.6465629518636749,descriptive_matched_L1_only
+S-T,per_k,10,28,84,0.6276164681143422,descriptive_matched_L1_only
+S-T,per_k,12,28,84,0.554847576342604,descriptive_matched_L1_only
+classical,overall,NA,168,504,0.7888763781648593,descriptive_matched_L1_only
+classical,per_k,0,1,3,0.8502970208960891,descriptive_matched_L1_only
+classical,per_k,2,27,81,0.8425797998905912,descriptive_matched_L1_only
+classical,per_k,4,28,84,0.8314271193531605,descriptive_matched_L1_only
+classical,per_k,6,28,84,0.8174259844403086,descriptive_matched_L1_only
+classical,per_k,8,28,84,0.7853201647769588,descriptive_matched_L1_only
+classical,per_k,10,28,84,0.7474497210917831,descriptive_matched_L1_only
+classical,per_k,12,28,84,0.7087798644004434,descriptive_matched_L1_only
+pilot B0,overall,NA,168,504,0.6598258337372785,descriptive_matched_L1_only
+pilot B0,per_k,0,1,3,0.7854737729766735,descriptive_matched_L1_only
+pilot B0,per_k,2,27,81,0.7708043192213058,descriptive_matched_L1_only
+pilot B0,per_k,4,28,84,0.7396656041133109,descriptive_matched_L1_only
+pilot B0,per_k,6,28,84,0.7108074207858772,descriptive_matched_L1_only
+pilot B0,per_k,8,28,84,0.6546989945098879,descriptive_matched_L1_only
+pilot B0,per_k,10,28,84,0.5926209162608798,descriptive_matched_L1_only
+pilot B0,per_k,12,28,84,0.4898338384697178,descriptive_matched_L1_only
+pilot M1,overall,NA,168,504,0.6534644720037054,descriptive_matched_L1_only
+pilot M1,per_k,0,1,3,0.733745521849039,descriptive_matched_L1_only
+pilot M1,per_k,2,27,81,0.7290440407482475,descriptive_matched_L1_only
+pilot M1,per_k,4,28,84,0.7193587761516771,descriptive_matched_L1_only
+pilot M1,per_k,6,28,84,0.7078016947006226,descriptive_matched_L1_only
+pilot M1,per_k,8,28,84,0.6580012047574343,descriptive_matched_L1_only
+pilot M1,per_k,10,28,84,0.6124686866517298,descriptive_matched_L1_only
+pilot M1,per_k,12,28,84,0.493944518973207,descriptive_matched_L1_only

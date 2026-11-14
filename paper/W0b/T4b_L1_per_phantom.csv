@@ -1,0 +1,19 @@
+arm,phantom,mean_KTC,n_masks,type_of_analysis
+S-B,1,0.8684426004723973,168,descriptive_matched_L1_only
+S-B,2,0.9100741002190905,168,descriptive_matched_L1_only
+S-B,3,0.1996714450693691,168,descriptive_matched_L1_only
+S-CA,1,0.8887949535288067,168,descriptive_matched_L1_only
+S-CA,2,0.9064910177201772,168,descriptive_matched_L1_only
+S-CA,3,0.2668812088708562,168,descriptive_matched_L1_only
+S-T,1,0.8600765768919364,168,descriptive_matched_L1_only
+S-T,2,0.8821842225351734,168,descriptive_matched_L1_only
+S-T,3,0.2575739683874388,168,descriptive_matched_L1_only
+classical,1,0.8643470560114357,168,descriptive_matched_L1_only
+classical,2,0.8368208092215991,168,descriptive_matched_L1_only
+classical,3,0.6654612692615431,168,descriptive_matched_L1_only
+pilot B0,1,0.8453069914578405,168,descriptive_matched_L1_only
+pilot B0,2,0.8876421646373815,168,descriptive_matched_L1_only
+pilot B0,3,0.2465283451166136,168,descriptive_matched_L1_only
+pilot M1,1,0.8610032205225493,168,descriptive_matched_L1_only
+pilot M1,2,0.8841893064897512,168,descriptive_matched_L1_only
+pilot M1,3,0.2152008889988156,168,descriptive_matched_L1_only

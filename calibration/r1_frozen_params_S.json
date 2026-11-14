@@ -1,0 +1,38 @@
+{
+  "S-CA": {
+    "a": 0.015936962996047795,
+    "b": 1.3565437105957623,
+    "channels": 2356,
+    "source": "all four dev phantoms / V2 train moments",
+    "used_in_phase_S_dev": false,
+    "checkpoint_seeds": [
+      42,
+      43,
+      44
+    ]
+  },
+  "S-B": {
+    "a": 0.015936962996047795,
+    "b": 1.3565437105957623,
+    "channels": 2356,
+    "source": "all four dev phantoms / V2 train moments",
+    "used_in_phase_S_dev": false,
+    "checkpoint_seeds": [
+      42,
+      43,
+      44
+    ]
+  },
+  "S-T": {
+    "a": 0.012123566141592832,
+    "b": 1.263596289243683,
+    "channels": 2072,
+    "source": "all four dev phantoms / V2 train moments",
+    "used_in_phase_S_dev": false,
+    "checkpoint_seeds": [
+      42,
+      43,
+      44
+    ]
+  }
+}

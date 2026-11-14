@@ -1,0 +1,8 @@
+# Binary release assets: upload under GitHub release v1.0.0, not Git history.
+/release_assets/
+__pycache__/
+*.pyc
+*.pt
+*.mat
+/data/
+.DS_Store

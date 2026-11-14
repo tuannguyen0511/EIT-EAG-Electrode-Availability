@@ -1,0 +1,21 @@
+{
+  "H2a_pass": true,
+  "H2b_pass": true,
+  "H2_confirmed": true,
+  "primary_arm": "S-CA",
+  "primary_descriptor": "OED_D",
+  "primary_excludes": "M121",
+  "permutations": 10000,
+  "Holm_m": 3,
+  "required_seeds": [
+    42,
+    43,
+    44
+  ],
+  "available_arms": [
+    "S-CA",
+    "S-B",
+    "S-T"
+  ],
+  "sealed_test_performed": false
+}

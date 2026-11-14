@@ -1,0 +1,4 @@
+arm,n_seeds,k6_seeds_passing,k8_seeds_passing,k10_seeds_passing,n_seeds_G3a_overall_pass,k_passing_at_least_2_seeds
+S-CA,3,0,3,3,3,2/3
+S-B,3,0,3,3,3,2/3
+S-T,3,0,3,3,3,2/3

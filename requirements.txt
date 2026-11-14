@@ -1,0 +1,10 @@
+# EIT_EAG dependencies. Unpinned entries: version not reported in frozen provenance.
+# Python interpreter: not reported (not a pip package)
+numpy
+scipy
+pandas
+matplotlib
+torch
+statsmodels
+h5py
+pyarrow

@@ -1,0 +1,30 @@
+{
+  "B0": {
+    "a": 0.016633728317059056,
+    "b": 1.3590770712938143,
+    "channels": 2356,
+    "source": "all four developmental phantoms",
+    "used_in_D2": false
+  },
+  "T1": {
+    "a": 0.012812697670077455,
+    "b": 1.2642661641343083,
+    "channels": 2072,
+    "source": "all four developmental phantoms",
+    "used_in_D2": false
+  },
+  "T2": {
+    "a": 0.016633728317059056,
+    "b": 1.3590770712938143,
+    "channels": 2356,
+    "source": "all four developmental phantoms",
+    "used_in_D2": false
+  },
+  "T3": {
+    "a": 0.012812697670077455,
+    "b": 1.2642661641343083,
+    "channels": 2072,
+    "source": "all four developmental phantoms",
+    "used_in_D2": false
+  }
+}

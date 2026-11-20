@@ -1,0 +1,5 @@
+# DIRECTOR REVIEW REV1-B (2026-11-17): ACCEPTED (training), interpretation deferred to REV1-D
+- LC best val 0.301 (flat 0.28-0.30 over 40 epochs while train loss fell to 0.036). Cause checked in code: the 13 validation masks (val_masks_v1.json) are arbitrary C/R masks; only V001 (full) is a KTC level mask, so LC is validated almost entirely on mask patterns it never saw. Train and validation input construction are consistent (signal*mask + one-hot of nearest-N_valid level). Not yet proof of correctness: REV1-D gets a sanity gate (LC on the 7 true level masks of the sim test must be close to S-CA).
+- PA best val 0.744 vs S-CA 0.759 (same protocol). Physical library puts 99.7% of its energy on the 284 on-current channels; norm-matched random library 12.1% (~ chance 284/2356). E9 is decided on sealed/measured data in REV1-D.
+- Checkpoints frozen: LC 6632264505918d9d50c835b1978bce0f1ce0fb6312b4510dafc0f8b139444cc1; PA 1356892a958c6a1f03673156ca44052cf6dbcdc5329dfa48caf75ff953445f4f.
+- Next: REV1-D (prompt updated with the LC sanity gate).

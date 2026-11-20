@@ -1,0 +1,3 @@
+method,mask_id,n_repetitions,median_seconds,setup_seconds,prediction_parity
+solve,M085,100,1.818354049988557,0,True
+precomputed_matrix,M085,100,1.721812200034037,0.08714990003500134,True

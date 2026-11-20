@@ -1,0 +1,2 @@
+effect,coefficient,CI95_low,CI95_high,p_value,converged,n_obs,n_phantoms,n_masks,random_effects
+OED_D_z,-0.06391823076875655,-0.08350448756702802,-0.04433197397048508,1.593012086744393e-10,True,3507,21,167,crossed case and mask_id

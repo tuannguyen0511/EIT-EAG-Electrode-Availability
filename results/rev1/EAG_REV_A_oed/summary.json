@@ -1,0 +1,201 @@
+{
+  "analysis_type": "post hoc (REV1), no model selection on sealed data",
+  "baseline_original_sigma_S_per_m": 1.0,
+  "e10_bottom5_single": [
+    {
+      "OED_D": 4.479300707982475,
+      "electrode": 32,
+      "role": "measuring_only"
+    },
+    {
+      "OED_D": 6.996919660577987,
+      "electrode": 26,
+      "role": "measuring_only"
+    },
+    {
+      "OED_D": 7.000121756125736,
+      "electrode": 10,
+      "role": "measuring_only"
+    },
+    {
+      "OED_D": 7.003230542708479,
+      "electrode": 18,
+      "role": "measuring_only"
+    },
+    {
+      "OED_D": 7.027381670905015,
+      "electrode": 16,
+      "role": "measuring_only"
+    }
+  ],
+  "e10_top5_single": [
+    {
+      "OED_D": 37.48179493147836,
+      "electrode": 9,
+      "role": "injecting_sink"
+    },
+    {
+      "OED_D": 37.365596788087714,
+      "electrode": 17,
+      "role": "injecting_sink"
+    },
+    {
+      "OED_D": 37.2450783471395,
+      "electrode": 25,
+      "role": "injecting_sink"
+    },
+    {
+      "OED_D": 34.62874628127247,
+      "electrode": 1,
+      "role": "injecting_sink"
+    },
+    {
+      "OED_D": 20.38371359080702,
+      "electrode": 31,
+      "role": "injecting_other"
+    }
+  ],
+  "e6": [
+    {
+      "deltaR2_real": 0.04874512564285909,
+      "deltaR2_sim": 0.14684600067682263,
+      "kendall_tau_D": 1.0,
+      "linearization_sigma_S_per_m": 1.0,
+      "n_masks": 167,
+      "noise_std_multiplier": 1.0,
+      "p_real": 0.0004997501249375312,
+      "p_sim": 0.0004997501249375312,
+      "prior_corr_length": 0.115,
+      "setting": "baseline_sigma_1p0"
+    },
+    {
+      "deltaR2_real": 0.04821518608350513,
+      "deltaR2_sim": 0.1450374951482191,
+      "kendall_tau_D": 0.9933626722458698,
+      "linearization_sigma_S_per_m": 0.745,
+      "n_masks": 167,
+      "noise_std_multiplier": 1.0,
+      "p_real": 0.0004997501249375312,
+      "p_sim": 0.0004997501249375312,
+      "prior_corr_length": 0.115,
+      "setting": "sigma_nominal_0p745"
+    },
+    {
+      "deltaR2_real": 0.014269069770271946,
+      "deltaR2_sim": 0.10056188206653278,
+      "kendall_tau_D": 0.9503643315778083,
+      "linearization_sigma_S_per_m": 1.0,
+      "n_masks": 167,
+      "noise_std_multiplier": 1.0,
+      "p_real": 0.013493253373313344,
+      "p_sim": 0.0004997501249375312,
+      "prior_corr_length": 0.0575,
+      "setting": "prior_corr_x0p5"
+    },
+    {
+      "deltaR2_real": 0.06437739076751836,
+      "deltaR2_sim": 0.15726083663373033,
+      "kendall_tau_D": 0.9476228266358849,
+      "linearization_sigma_S_per_m": 1.0,
+      "n_masks": 167,
+      "noise_std_multiplier": 1.0,
+      "p_real": 0.0004997501249375312,
+      "p_sim": 0.0004997501249375312,
+      "prior_corr_length": 0.23,
+      "setting": "prior_corr_x2"
+    },
+    {
+      "deltaR2_real": 0.04570959536069111,
+      "deltaR2_sim": 0.13613950803989494,
+      "kendall_tau_D": 0.967246230430705,
+      "linearization_sigma_S_per_m": 1.0,
+      "n_masks": 167,
+      "noise_std_multiplier": 0.1,
+      "p_real": 0.0004997501249375312,
+      "p_sim": 0.0004997501249375312,
+      "prior_corr_length": 0.115,
+      "setting": "noise_std_x0p1"
+    },
+    {
+      "deltaR2_real": 0.03966559074487026,
+      "deltaR2_sim": 0.14105302435987385,
+      "kendall_tau_D": 0.9546930235913716,
+      "linearization_sigma_S_per_m": 1.0,
+      "n_masks": 167,
+      "noise_std_multiplier": 10.0,
+      "p_real": 0.0004997501249375312,
+      "p_sim": 0.0004997501249375312,
+      "prior_corr_length": 0.115,
+      "setting": "noise_std_x10"
+    },
+    {
+      "deltaR2_real": 0.04772774324237927,
+      "deltaR2_sim": 0.14437852370476723,
+      "kendall_tau_D": 0.9897554289012338,
+      "linearization_sigma_S_per_m": null,
+      "n_masks": 167,
+      "noise_std_multiplier": 1.0,
+      "p_real": 0.0004997501249375312,
+      "p_sim": 0.0004997501249375312,
+      "prior_corr_length": 0.115,
+      "setting": "train_nonhomogeneous_1207"
+    },
+    {
+      "deltaR2_real": 0.048813142996439525,
+      "deltaR2_sim": 0.13934700340584905,
+      "kendall_tau_D": 0.9655147536252796,
+      "linearization_sigma_S_per_m": null,
+      "n_masks": 167,
+      "noise_std_multiplier": 1.0,
+      "p_real": 0.0004997501249375312,
+      "p_sim": 0.0004997501249375312,
+      "prior_corr_length": 0.115,
+      "setting": "train_nonhomogeneous_2349"
+    },
+    {
+      "deltaR2_real": 0.04580393837693252,
+      "deltaR2_sim": 0.13977439743106923,
+      "kendall_tau_D": 0.9796551475362529,
+      "linearization_sigma_S_per_m": null,
+      "n_masks": 167,
+      "noise_std_multiplier": 1.0,
+      "p_real": 0.0004997501249375312,
+      "p_sim": 0.0004997501249375312,
+      "prior_corr_length": 0.115,
+      "setting": "train_nonhomogeneous_4462"
+    },
+    {
+      "deltaR2_real": 0.047700519204835035,
+      "deltaR2_sim": 0.1439677296391215,
+      "kendall_tau_D": 0.9916311954404444,
+      "linearization_sigma_S_per_m": null,
+      "n_masks": 167,
+      "noise_std_multiplier": 1.0,
+      "p_real": 0.0004997501249375312,
+      "p_sim": 0.0004997501249375312,
+      "prior_corr_length": 0.115,
+      "setting": "train_nonhomogeneous_1630"
+    },
+    {
+      "deltaR2_real": 0.04410211333548996,
+      "deltaR2_sim": 0.13852073852649877,
+      "kendall_tau_D": 0.9626289589495709,
+      "linearization_sigma_S_per_m": null,
+      "n_masks": 167,
+      "noise_std_multiplier": 1.0,
+      "p_real": 0.0004997501249375312,
+      "p_sim": 0.0004997501249375312,
+      "prior_corr_length": 0.115,
+      "setting": "train_nonhomogeneous_3449"
+    }
+  ],
+  "n_comparable_masks": 167,
+  "n_masks": 168,
+  "n_settings": 11,
+  "note": "S04 published baseline linearized at 1.0 S/m. 0.745 S/m is an additional condition; the requested 7+baseline count is inconsistent with 2 prior + 2 noise + 5 nonhomogeneous variants.",
+  "s04_frozen_baseline_max_abs_diff_A": 2.5353148203066667e-07,
+  "s04_frozen_baseline_max_abs_diff_D": 7.472408469766378e-09,
+  "s04_frozen_baseline_max_relative_diff_A": 5.46943613543538e-10,
+  "s04_validation": "OED_D absolute <1e-8 and OED_A mixed relative <1e-8 (original E6 requirement applies to D)",
+  "seed": 42
+}

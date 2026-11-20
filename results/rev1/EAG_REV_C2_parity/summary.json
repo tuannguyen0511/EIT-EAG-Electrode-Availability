@@ -1,0 +1,130 @@
+{
+  "status": "COMPLETE",
+  "thread_settings": [
+    "1",
+    "6",
+    "default"
+  ],
+  "frozen_exact_match_thread_settings": [
+    "default"
+  ],
+  "hypothesis_resolved": true,
+  "note": "An exact-match thread setting is an association, not proof of BLAS causality.",
+  "one_mask_solution": "M001",
+  "n_phantoms": 3,
+  "n_masks": 168,
+  "mechanism_167": [
+    {
+      "dataset": "measured",
+      "scenario": "without_M121",
+      "method": "classical",
+      "descriptor": "max_gap",
+      "n_masks": 167,
+      "base_R2": 0.6662294675312747,
+      "delta_R2": 0.2035734001582513,
+      "LOMO_R2_gain": 0.2552831602107399,
+      "LOFO_R2_gain": 0.4141419620210934,
+      "permutation_p": 9.999000099990002e-05,
+      "permutations": 10000,
+      "p_Holm": 0.0003999600039996
+    },
+    {
+      "dataset": "measured",
+      "scenario": "without_M121",
+      "method": "classical",
+      "descriptor": "OED_A",
+      "n_masks": 167,
+      "base_R2": 0.6662294675312747,
+      "delta_R2": 0.0371867291292136,
+      "LOMO_R2_gain": -0.3807348317896138,
+      "LOFO_R2_gain": -0.3762551209314892,
+      "permutation_p": 0.0001999800019998,
+      "permutations": 10000,
+      "p_Holm": 0.0003999600039996
+    },
+    {
+      "dataset": "measured",
+      "scenario": "without_M121",
+      "method": "classical",
+      "descriptor": "OED_D",
+      "n_masks": 167,
+      "base_R2": 0.6662294675312747,
+      "delta_R2": 0.0027551839023353,
+      "LOMO_R2_gain": -0.0162959775364055,
+      "LOFO_R2_gain": -0.0882684563083879,
+      "permutation_p": 0.255974402559744,
+      "permutations": 10000,
+      "p_Holm": 0.255974402559744
+    },
+    {
+      "dataset": "measured",
+      "scenario": "without_M121",
+      "method": "classical",
+      "descriptor": "N_inj",
+      "n_masks": 167,
+      "base_R2": 0.6662294675312747,
+      "delta_R2": 0.0728111614213199,
+      "LOMO_R2_gain": 0.0311377364223374,
+      "LOFO_R2_gain": 0.0814319829597729,
+      "permutation_p": 9.999000099990002e-05,
+      "permutations": 10000,
+      "p_Holm": 0.0003999600039996
+    },
+    {
+      "dataset": "measured",
+      "scenario": "without_M121",
+      "method": "S-CA",
+      "descriptor": "max_gap",
+      "n_masks": 167,
+      "base_R2": 0.7534698051262552,
+      "delta_R2": 0.0194878984158519,
+      "LOMO_R2_gain": 0.0251279252066436,
+      "LOFO_R2_gain": 0.0338075773605129,
+      "permutation_p": 0.0050994900509949,
+      "permutations": 10000,
+      "p_Holm": 0.0050994900509949
+    },
+    {
+      "dataset": "measured",
+      "scenario": "without_M121",
+      "method": "S-CA",
+      "descriptor": "OED_A",
+      "n_masks": 167,
+      "base_R2": 0.7534698051262552,
+      "delta_R2": 0.0831675559272802,
+      "LOMO_R2_gain": 0.0909739612904638,
+      "LOFO_R2_gain": 0.0862389121448203,
+      "permutation_p": 9.999000099990002e-05,
+      "permutations": 10000,
+      "p_Holm": 0.0003999600039996
+    },
+    {
+      "dataset": "measured",
+      "scenario": "without_M121",
+      "method": "S-CA",
+      "descriptor": "OED_D",
+      "n_masks": 167,
+      "base_R2": 0.7534698051262552,
+      "delta_R2": 0.0487451256436642,
+      "LOMO_R2_gain": 0.018874397596593,
+      "LOFO_R2_gain": 0.0207562836797444,
+      "permutation_p": 9.999000099990002e-05,
+      "permutations": 10000,
+      "p_Holm": 0.0003999600039996
+    },
+    {
+      "dataset": "measured",
+      "scenario": "without_M121",
+      "method": "S-CA",
+      "descriptor": "N_inj",
+      "n_masks": 167,
+      "base_R2": 0.7534698051262552,
+      "delta_R2": 0.0509491506705571,
+      "LOMO_R2_gain": 0.0219459428150167,
+      "LOFO_R2_gain": 0.01173732431893,
+      "permutation_p": 9.999000099990002e-05,
+      "permutations": 10000,
+      "p_Holm": 0.0003999600039996
+    }
+  ]
+}

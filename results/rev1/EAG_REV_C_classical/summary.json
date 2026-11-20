@@ -1,0 +1,192 @@
+{
+  "run_name": "EAG_REV_C_classical",
+  "n_masks": 168,
+  "n_phantoms": 21,
+  "classical_overall_mean": 0.5235495619700932,
+  "classical_by_k": [
+    {
+      "k": 0,
+      "classical_mean": 0.6022383403970112,
+      "n_masks": 1
+    },
+    {
+      "k": 2,
+      "classical_mean": 0.6129515907801839,
+      "n_masks": 27
+    },
+    {
+      "k": 4,
+      "classical_mean": 0.5857176219085478,
+      "n_masks": 28
+    },
+    {
+      "k": 6,
+      "classical_mean": 0.5553026953886541,
+      "n_masks": 28
+    },
+    {
+      "k": 8,
+      "classical_mean": 0.5002205362604686,
+      "n_masks": 28
+    },
+    {
+      "k": 10,
+      "classical_mean": 0.46344972226076825,
+      "n_masks": 28
+    },
+    {
+      "k": 12,
+      "classical_mean": 0.4240378213070493,
+      "n_masks": 28
+    }
+  ],
+  "hybrid_sim_rule": {
+    "descriptor": "OED_D",
+    "threshold": 276.03668490238124,
+    "simulation_mean_ktc": 0.7496053065500221,
+    "n_classical_masks": 3,
+    "n_network_masks": 165,
+    "selection_source": "simulation only (no sealed-data selection)",
+    "tie_break": "max first; descriptor max_gap before OED_D; ascending threshold",
+    "n_common_simulation_samples": 200
+  },
+  "hybrid_measured": {
+    "n_phantoms": 21,
+    "n_masks": 168,
+    "measured_network_mean_ktc": 0.5540075401465893,
+    "measured_classical_mean_ktc": 0.5235495619700932,
+    "measured_hybrid_mean_ktc": 0.5560728191560764,
+    "oracle_per_mask_mean_ktc_descriptive_upper_bound": 0.5605862226120204,
+    "hybrid_minus_network": {
+      "mean": 0.00206527900948722,
+      "ci95_low": 0.0012241190355915732,
+      "ci95_high": 0.002920759691673757
+    },
+    "hybrid_minus_classical": {
+      "mean": 0.03252325718598337,
+      "ci95_low": -0.040828086115703786,
+      "ci95_high": 0.09827149192822815
+    },
+    "S_CA_minus_classical": {
+      "mean": 0.030457978176496144,
+      "ci95_low": -0.041684880607845205,
+      "ci95_high": 0.09529213900384385
+    }
+  },
+  "mechanism_measured": [
+    {
+      "dataset": "measured",
+      "scenario": "with_M121",
+      "method": "classical",
+      "descriptor": "max_gap",
+      "n_masks": 168,
+      "base_R2": 0.6397477131265379,
+      "delta_R2": 0.1962409217288048,
+      "LOMO_R2_gain": 0.23977690965233478,
+      "LOFO_R2_gain": 0.3910705166882372,
+      "permutation_p": 9.999000099990002e-05,
+      "permutations": 10000,
+      "p_Holm": 0.00039996000399960006
+    },
+    {
+      "dataset": "measured",
+      "scenario": "with_M121",
+      "method": "classical",
+      "descriptor": "OED_A",
+      "n_masks": 168,
+      "base_R2": 0.6397477131265379,
+      "delta_R2": 0.05447312109037594,
+      "LOMO_R2_gain": -0.37636080500351865,
+      "LOFO_R2_gain": -9.810491800746412,
+      "permutation_p": 9.999000099990002e-05,
+      "permutations": 10000,
+      "p_Holm": 0.00039996000399960006
+    },
+    {
+      "dataset": "measured",
+      "scenario": "with_M121",
+      "method": "classical",
+      "descriptor": "OED_D",
+      "n_masks": 168,
+      "base_R2": 0.6397477131265379,
+      "delta_R2": 0.03529999879427592,
+      "LOMO_R2_gain": 0.005536546384300567,
+      "LOFO_R2_gain": -0.08463379343359667,
+      "permutation_p": 0.0021997800219978004,
+      "permutations": 10000,
+      "p_Holm": 0.0021997800219978004
+    },
+    {
+      "dataset": "measured",
+      "scenario": "with_M121",
+      "method": "classical",
+      "descriptor": "N_inj",
+      "n_masks": 168,
+      "base_R2": 0.6397477131265379,
+      "delta_R2": 0.08438932069690197,
+      "LOMO_R2_gain": 0.04334383258650376,
+      "LOFO_R2_gain": 0.10293324797929782,
+      "permutation_p": 9.999000099990002e-05,
+      "permutations": 10000,
+      "p_Holm": 0.00039996000399960006
+    },
+    {
+      "dataset": "measured",
+      "scenario": "with_M121",
+      "method": "S-CA",
+      "descriptor": "max_gap",
+      "n_masks": 168,
+      "base_R2": 0.7244430420161625,
+      "delta_R2": 0.01804824289422058,
+      "LOMO_R2_gain": 0.021272382491411834,
+      "LOFO_R2_gain": 0.03466625584315408,
+      "permutation_p": 0.0071992800719928,
+      "permutations": 10000,
+      "p_Holm": 0.0071992800719928
+    },
+    {
+      "dataset": "measured",
+      "scenario": "with_M121",
+      "method": "S-CA",
+      "descriptor": "OED_A",
+      "n_masks": 168,
+      "base_R2": 0.7244430420161625,
+      "delta_R2": 0.07468963806759765,
+      "LOMO_R2_gain": -0.9951480694399779,
+      "LOFO_R2_gain": -0.222139610665669,
+      "permutation_p": 9.999000099990002e-05,
+      "permutations": 10000,
+      "p_Holm": 0.00039996000399960006
+    },
+    {
+      "dataset": "measured",
+      "scenario": "with_M121",
+      "method": "S-CA",
+      "descriptor": "OED_D",
+      "n_masks": 168,
+      "base_R2": 0.7244430420161625,
+      "delta_R2": 0.0902662654321682,
+      "LOMO_R2_gain": 0.07569938432502665,
+      "LOFO_R2_gain": 0.07490455263117446,
+      "permutation_p": 9.999000099990002e-05,
+      "permutations": 10000,
+      "p_Holm": 0.00039996000399960006
+    },
+    {
+      "dataset": "measured",
+      "scenario": "with_M121",
+      "method": "S-CA",
+      "descriptor": "N_inj",
+      "n_masks": 168,
+      "base_R2": 0.7244430420161625,
+      "delta_R2": 0.060711157639383284,
+      "LOMO_R2_gain": 0.03393853267471847,
+      "LOFO_R2_gain": 0.018553990871833292,
+      "permutation_p": 9.999000099990002e-05,
+      "permutations": 10000,
+      "p_Holm": 0.00039996000399960006
+    }
+  ],
+  "mechanism_simulation_appended": true,
+  "analysis_type": "post hoc (REV1), no model selection on sealed data"
+}

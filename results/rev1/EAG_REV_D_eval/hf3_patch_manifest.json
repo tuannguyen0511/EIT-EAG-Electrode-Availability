@@ -1,0 +1,19 @@
+{
+  "patch": "REV_D_HF3_E3_PHASE_S_ORDER_AND_INFERENCE_PARITY",
+  "original_source_sha256": "c55b8a5cc162f6344faee8336bea2c50fc1fd52732a597959093dc3c97a9b0d6",
+  "hf2_source_sha256": "93c357370ea9782ed8b9468a29e7acead7c68aa0f7328f44eb82f37822db377b",
+  "hf2_manifest_sha256": "bd28da79618d5c3ec4b12458e13958ea3201842704943da0dfb3c22b2fd64aa2",
+  "executed_script": "03_scripts/30c_rev_d_hf3.py",
+  "executed_script_sha256": "4afa787179cebd294b47ede03ef45f8f31854e3d93f99f2a7d30d492628ceab5",
+  "e3_repairs": [
+    "Phase S split.csv file-order instead of sorted sample ID order",
+    "Phase S cudnn deterministic=True, benchmark=False, torch threads=1",
+    "Preserve legacy manifest; add Phase S ordered manifest"
+  ],
+  "other_parts_preserved": [
+    "e7",
+    "e8"
+  ],
+  "e4_status": "BLOCKED: clean FEM voltage replay exceeded 1e-6",
+  "frozen_replay_tolerance": 1e-06
+}

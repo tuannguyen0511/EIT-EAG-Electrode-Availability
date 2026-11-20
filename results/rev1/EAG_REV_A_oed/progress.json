@@ -1,0 +1,44 @@
+{
+  "R2_recovery": {
+    "archived_invalid_checkpoint": "e6_parts/baseline_sigma_1p0.R2_INVALID.parquet",
+    "archived_sha256": "2dc49c40f466b6a249e796e8bed851399563639118edc239104e948c6d5aa1b2",
+    "from_script_sha256": "a60785413e0b623a414c8168de8ca32c987637d554772f74e215eab57a0fb7c8",
+    "reason": "R2 posterior floating-point evaluation differs from S04 exact-order baseline",
+    "utc": "2026-11-16T14:05:47.103501+00:00"
+  },
+  "completed": {
+    "baseline_sigma_1p0": "0936c141937880bc643fe3afb8509f1ee43b20c1d3749790fcbda3972a6634af",
+    "noise_std_x0p1": "4251f51b0a6964b8264442959c31c326f0870b0ce365ff2da2e927609f80446f",
+    "noise_std_x10": "bb977eedb97d4eede2fc4984fe7f8465196379e8d5cfdb915777ce90da5703f6",
+    "prior_corr_x0p5": "c679c2b9f5310e69f2fa3a0483983a3e2a40365fde20a3611d0670a0dbdac768",
+    "prior_corr_x2": "1065f5c939341a75bfe8372b83eeb3b2c920c359d21e6d93748c55f953b5bad2",
+    "sigma_nominal_0p745": "fda63cd6617e80246721986754ae69e43968033153a2829853198f5aec009351",
+    "train_nonhomogeneous_1207": "4228a76f40d1cbf0889fbbddf87bfbad24c3cb526ae630c19547ca9d8113b8a4",
+    "train_nonhomogeneous_1630": "d45dfb222604b86cc0d3bedce64eacedb0bc680f8c2eb8237eb74c709d17eb1b",
+    "train_nonhomogeneous_2349": "0f8d86a7275443042e799eb1478507b786d3d87365d2eedf03ac568956cb05b3",
+    "train_nonhomogeneous_3449": "18e514e07b6c7c9342b5d560c2ee9f0c7dd5a4452e65bfc13b8bc21a60334448",
+    "train_nonhomogeneous_4462": "7de19c39796a0a69e4c2440603819a282f60e5808ea5a72bf56a21a8c01c221a"
+  },
+  "input_sha256": {
+    "01_data_real/REAL03_KTC2023/Codes_Python/Codes_Python/Mesh_sparse.mat": "9aeee4942bf418cde1c5610d71e2da98956f237578aad478584a1f34e77299b0",
+    "01_data_real/REAL03_KTC2023/Codes_Python/Codes_Python/TrainingData/ref.mat": "105ad8efb5ebc00729b88e682760e5bf29ebb9d6b7db56cf695d9c1fb0b3e6c8",
+    "02_data_sim/SIM_KTC32_V1/sample_001207.mat": "b36608bb6973e06e5a006a836d8c35fc234b4c226a2581e7a04ad9f4434174ba",
+    "02_data_sim/SIM_KTC32_V1/sample_001630.mat": "1ce9e472887bdc335774f1803c3bfd071e1d41bb620fb03882f4697084d59f97",
+    "02_data_sim/SIM_KTC32_V1/sample_002349.mat": "58754c89a1afc3df04e9ab5e9e686c4f02c20c0e544fd15fc488c1f1ecde637f",
+    "02_data_sim/SIM_KTC32_V1/sample_003449.mat": "8535e2994df1c7a946cc246be3353018d6ee04e635065dbc58536fef9891f956",
+    "02_data_sim/SIM_KTC32_V1/sample_004462.mat": "aa59835890b4ef0ca10615838b37b0ae950743554ad95e16121969b9f6423811",
+    "02_data_sim/SIM_KTC32_V1/split.csv": "aa55c4846e765125a8fb0d1f2f09f099317b8da931fe3e31014ebdde4f44872f",
+    "03_scripts/03_sim_generate.m": "ec6d81c4e73a68b8dc04660ba511c0d2af036675a15d9f0d7fd97db1bd9286ae",
+    "03_scripts/ktc_vendor/KTCFwd.py": "e9946ccac383fe533eb78d536ee97010faa324dac7918c88c2e9c0c0b09d24e0",
+    "03_scripts/ktc_vendor/KTCMeshing.py": "bb77f35caf4fe9f7e98b0af2fafc536f2adbfd3e6901131684163ea5bbe66a6d",
+    "03_scripts/ktc_vendor/KTCRegularization.py": "4ed7d9eff3729fd3111a28c2fb150882baf83dcf40b8ac010dcea459f9bc35cf",
+    "03_scripts/ktc_vendor/Mesh_sparse.mat": "9aeee4942bf418cde1c5610d71e2da98956f237578aad478584a1f34e77299b0",
+    "03_scripts/ktc_vendor_matlab/Mesh_dense.mat": "d663f246a36b798a4d64d2960555055f8de374770ab40daf8e7b80a3932eff42",
+    "04_runs/EAG_S02_masks_A1/mask_battery_v1.json": "bf71659b1cf2c87b7e48550cec928dff75d164493710480a15b87547e8dd93f7",
+    "04_runs/EAG_S04_oed/oed_battery_v1.parquet": "856c441113ee835b7f1f192a2ef8acd89dacbf07d30df33eb01fcf91a73719e2",
+    "04_runs/EAG_S06_eval_seed42/mask_unique_map.csv": "e297a9bf3b9bef6fe7893662b9f4e6814786bd24f94370ede5ce41b74e3e3182",
+    "07_paper/W0b/F5_sim_vs_real_mask_KTC_plot_data.csv": "c7e9830e73801e13ecd2911fd5dc25cec3bdaea02d1beb6ff9f767fabc4d7e98"
+  },
+  "script_sha256": "860d96079cb9df22d689e68d7a2d6f5cd8e38fb9645376be3c442e10a537d659",
+  "start_utc": "2026-11-16T12:08:35.620023+00:00"
+}

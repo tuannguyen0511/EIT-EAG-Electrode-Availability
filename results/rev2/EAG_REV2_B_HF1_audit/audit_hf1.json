@@ -1,0 +1,18 @@
+{
+  "checkpoint_units_verified": 276,
+  "done_status": "COMPLETE",
+  "explanation": "Final interpreter stdout flush after completed outputs raised ValueError; no inference rerun",
+  "input_sha256_verified": 109,
+  "models": 6,
+  "original_process_exit_code": 120,
+  "output_sha256_verified": 9,
+  "project_id": "EIT_EAG",
+  "provenance_status": "COMPLETE",
+  "run_registry_row_verified": true,
+  "score_rows_verified": 85272,
+  "script_sha256": "82c04a92a294b576da8f48093804025c978d01e452896f49d927cc869ac54c6a",
+  "source_files_modified": false,
+  "status": "VERIFIED_COMPLETE",
+  "task_id": "REV2-B",
+  "variants": 4
+}

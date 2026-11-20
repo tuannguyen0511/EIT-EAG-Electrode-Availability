@@ -1,0 +1,19 @@
+{
+  "setting": "6",
+  "environment": {
+    "OMP_NUM_THREADS": "6",
+    "OPENBLAS_NUM_THREADS": "6",
+    "MKL_NUM_THREADS": "6"
+  },
+  "numpy_version": "2.4.6",
+  "scipy_version": "1.17.1",
+  "torch_version": "2.11.0+cu128",
+  "numpy_runtime": "WARNING: `threadpoolctl` not found in system! Install it by `pip install threadpoolctl`. Once installed, try `np.show_runtime` again for more detailed build information\n[{'numpy_version': '2.4.6',\n  'python': '3.14.4 (tags/v3.14.4:23116f9, Apr  7 2026, 14:10:54) [MSC v.1944 '\n            '64 bit (AMD64)]',\n  'uname': uname_result(system='Windows', node='DESKTOP-CM7VPRF', release='10', version='10.0.19045', machine='AMD64')},\n {'simd_extensions': {'baseline': ['X86_V2'],\n                      'found': ['X86_V3'],\n                      'not_found': []}},\n {'ignore_floating_point_errors_in_matmul': False}]\n",
+  "utc": "2026-11-17T07:03:10.809915+00:00",
+  "l1_full_released_max_abs_diff": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "g4p_level_prelude": true
+}

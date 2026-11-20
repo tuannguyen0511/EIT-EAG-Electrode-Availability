@@ -1,0 +1,231 @@
+{
+  "analysis_type": "post hoc (REV1), no model selection on sealed data",
+  "e1": {
+    "bootstrap_seed": 42,
+    "cluster_unit": "sealed (level,phantom)",
+    "partial_ci_high": 0.5433428615773793,
+    "partial_ci_low": 0.13870170356345857,
+    "partial_rho": 0.46613204572105105,
+    "resamples": 2000,
+    "rho_negative_k_real": 0.8931214215943685,
+    "rho_negative_k_sim": 0.9489133447448468,
+    "within_k_ci_high": 0.4674358683665372,
+    "within_k_ci_low": 0.19621001113092235,
+    "within_k_rho": 0.37399126016469647
+  },
+  "e1_h2": [
+    {
+      "LOFO_R2_base": 0.6928217541446611,
+      "LOFO_R2_extended": 0.7135780378243746,
+      "LOFO_R2_gain": 0.020756283679713494,
+      "analysis_type": "post hoc (REV1), no model selection on sealed data",
+      "base_R2": 0.753469805126255,
+      "delta_R2": 0.04874512564366429,
+      "descriptor": "OED_D",
+      "n_masks": 167,
+      "p_Holm": 0.00019998000199980003,
+      "permutation_p": 9.999000099990002e-05
+    },
+    {
+      "LOFO_R2_base": 0.6928217541446611,
+      "LOFO_R2_extended": 0.7790606662894599,
+      "LOFO_R2_gain": 0.08623891214479884,
+      "analysis_type": "post hoc (REV1), no model selection on sealed data",
+      "base_R2": 0.753469805126255,
+      "delta_R2": 0.0831675559272802,
+      "descriptor": "OED_A",
+      "n_masks": 167,
+      "p_Holm": 0.00019998000199980003,
+      "permutation_p": 9.999000099990002e-05
+    }
+  ],
+  "e1_mixed": [
+    {
+      "CI95_high": -0.04433197397048508,
+      "CI95_low": -0.08350448756702802,
+      "coefficient": -0.06391823076875655,
+      "converged": true,
+      "effect": "OED_D_z",
+      "n_masks": 167,
+      "n_obs": 3507,
+      "n_phantoms": 21,
+      "p_value": 1.5930120867443934e-10,
+      "random_effects": "crossed case and mask_id"
+    }
+  ],
+  "e1_per_k": [
+    {
+      "k": 2,
+      "n_masks": 27,
+      "spearman_rho": 0.6568986568986569
+    },
+    {
+      "k": 4,
+      "n_masks": 28,
+      "spearman_rho": 0.48275862068965514
+    },
+    {
+      "k": 6,
+      "n_masks": 28,
+      "spearman_rho": 0.30322933771209637
+    },
+    {
+      "k": 8,
+      "n_masks": 27,
+      "spearman_rho": 0.34249084249084244
+    },
+    {
+      "k": 10,
+      "n_masks": 28,
+      "spearman_rho": 0.45977011494252873
+    },
+    {
+      "k": 12,
+      "n_masks": 28,
+      "spearman_rho": 0.16639299397920088
+    }
+  ],
+  "m4_frozen_comparison": {
+    "difference": 3.3306690738754696e-16,
+    "obtained": 0.14684600067720965,
+    "reference": 0.14684600067721
+  },
+  "m4_seed_h2": [
+    {
+      "LOFO_R2_base": 0.7525646326313385,
+      "LOFO_R2_extended": 0.9017889013953112,
+      "LOFO_R2_gain": 0.14922426876397266,
+      "base_R2": 0.8089212936608596,
+      "delta_R2": 0.1449340846020548,
+      "descriptor": "OED_D",
+      "n_masks": 167,
+      "permutation_p": 9.999000099990002e-05,
+      "seed": 42
+    },
+    {
+      "LOFO_R2_base": 0.7583285112917879,
+      "LOFO_R2_extended": 0.9073268158702193,
+      "LOFO_R2_gain": 0.14899830457843144,
+      "base_R2": 0.813906334897105,
+      "delta_R2": 0.14280885433429402,
+      "descriptor": "OED_D",
+      "n_masks": 167,
+      "permutation_p": 9.999000099990002e-05,
+      "seed": 43
+    },
+    {
+      "LOFO_R2_base": 0.742856767997566,
+      "LOFO_R2_extended": 0.9025629156297842,
+      "LOFO_R2_gain": 0.15970614763221824,
+      "base_R2": 0.7997652675509586,
+      "delta_R2": 0.1518542868682078,
+      "descriptor": "OED_D",
+      "n_masks": 167,
+      "permutation_p": 9.999000099990002e-05,
+      "seed": 44
+    },
+    {
+      "LOFO_R2_base": 0.7528288346025545,
+      "LOFO_R2_extended": 0.905850402225856,
+      "LOFO_R2_gain": 0.15302156762330155,
+      "base_R2": 0.8089985871221391,
+      "delta_R2": 0.14684600067720965,
+      "descriptor": "OED_D",
+      "n_masks": 167,
+      "permutation_p": 9.999000099990002e-05,
+      "seed": "seed_mean"
+    }
+  ],
+  "m6_hierarchical": {
+    "S-CA_minus_S-B": {
+      "ci95_high": 0.13161073478007443,
+      "ci95_low": 0.018550011757978203,
+      "mean_difference": 0.06615146997189922,
+      "noninferior_lower_gt_minus_0p05": true,
+      "resamples": 10000,
+      "seed": 42,
+      "unit": "21 sealed (level,phantom) cases x 3 shared seeds"
+    },
+    "S-CA_minus_classical": {
+      "ci95_high": 0.16555618966141128,
+      "ci95_low": -0.04276711151457054,
+      "mean_difference": 0.06613783651710196,
+      "noninferior_lower_gt_minus_0p05": true,
+      "resamples": 10000,
+      "seed": 42,
+      "unit": "21 sealed (level,phantom) cases x 3 shared seeds"
+    }
+  },
+  "m6_seeds": [
+    {
+      "arm": "S-CA",
+      "arm_seed_mean": 0.5571687720497647,
+      "mean_ktc": 0.5552403064703382,
+      "sd_across_seeds": 0.0016723586284490247,
+      "seed": 42
+    },
+    {
+      "arm": "S-CA",
+      "arm_seed_mean": 0.5571687720497647,
+      "mean_ktc": 0.5582198884620625,
+      "sd_across_seeds": 0.0016723586284490247,
+      "seed": 43
+    },
+    {
+      "arm": "S-CA",
+      "arm_seed_mean": 0.5571687720497647,
+      "mean_ktc": 0.5580461212168932,
+      "sd_across_seeds": 0.0016723586284490247,
+      "seed": 44
+    },
+    {
+      "arm": "S-B",
+      "arm_seed_mean": 0.4910173020778655,
+      "mean_ktc": 0.4822565162720866,
+      "sd_across_seeds": 0.012953398086588762,
+      "seed": 42
+    },
+    {
+      "arm": "S-B",
+      "arm_seed_mean": 0.4910173020778655,
+      "mean_ktc": 0.4848987904646357,
+      "sd_across_seeds": 0.012953398086588762,
+      "seed": 43
+    },
+    {
+      "arm": "S-B",
+      "arm_seed_mean": 0.4910173020778655,
+      "mean_ktc": 0.5058965994968742,
+      "sd_across_seeds": 0.012953398086588762,
+      "seed": 44
+    },
+    {
+      "arm": "S-T",
+      "arm_seed_mean": 0.5197256972015954,
+      "mean_ktc": 0.5094899980508064,
+      "sd_across_seeds": 0.011842431776612648,
+      "seed": 42
+    },
+    {
+      "arm": "S-T",
+      "arm_seed_mean": 0.5197256972015954,
+      "mean_ktc": 0.5169907741739773,
+      "sd_across_seeds": 0.011842431776612648,
+      "seed": 43
+    },
+    {
+      "arm": "S-T",
+      "arm_seed_mean": 0.5197256972015954,
+      "mean_ktc": 0.5326963193800027,
+      "sd_across_seeds": 0.011842431776612648,
+      "seed": 44
+    },
+    {
+      "arm": "classical",
+      "arm_seed_mean": 0.4910309355326626,
+      "mean_ktc": 0.4910309355326626,
+      "sd_across_seeds": null,
+      "seed": "NA"
+    }
+  ]
+}

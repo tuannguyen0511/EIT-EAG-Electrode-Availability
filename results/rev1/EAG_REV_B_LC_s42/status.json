@@ -1,0 +1,15 @@
+{
+  "status": "ST_HARD_PASS",
+  "arm": "LC",
+  "seed": 42,
+  "dataset": "SIM_KTC32_V2",
+  "epochs_completed": 40,
+  "best_epoch": 39,
+  "best_val_mean_ktc": 0.30083062549053846,
+  "validation_predictions_per_epoch": 7800,
+  "best_checkpoint_sha256": "6632264505918d9d50c835b1978bce0f1ce0fb6312b4510dafc0f8b139444cc1",
+  "last_checkpoint_sha256": "041b8afa6511ebf21aa5a31c9049f98852a30378798935eb887e11af0278ac4c",
+  "script_sha256": "eb70a85bfe1cee47934587a7df9877cec0f53fc46f63a9f3fca1bd70e4cc5693",
+  "prereg_sha256": "542f45256f25ba71cbd04e0cc8c014d1bbb35bc17d6f9bca38dfe993969c47f7",
+  "test_split_evaluated": false
+}

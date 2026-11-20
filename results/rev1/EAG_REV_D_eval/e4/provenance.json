@@ -1,0 +1,290 @@
+{
+  "run_name": "EAG_REV_D_eval",
+  "part": "e4",
+  "status": "COMPLETE",
+  "script_sha256": "20817a228e3fcd0c578125b64d05dde1796191520a653ab250df173086fddb07",
+  "original_script_sha256": "c55b8a5cc162f6344faee8336bea2c50fc1fd52732a597959093dc3c97a9b0d6",
+  "hf2_patch_manifest_sha256": "bd28da79618d5c3ec4b12458e13958ea3201842704943da0dfb3c22b2fd64aa2",
+  "hf3_patch_manifest_sha256": "6be6ad7f9957f5d55fae90d7017dc5b0ac6c79541f5f32dc8004605c3589c9ae",
+  "hf4_patch_manifest_sha256": "74bface0745f3282e3e8c512362f04c82621b021f29a7c3f14815f88ce346a8d",
+  "output_sha256": {
+    "clean_forward_5.csv": "e0516515abd1a2a9611499e9da9e19d5fef728c622a428401afd688251a498bf",
+    "detection_metrics.csv": "7d231907379f0b035749af01164ba07d2de688203c76a932bd0c11f42344e3eb",
+    "detector_00.csv": "5df64123a7ddb8f27da49cf2b03d23b20d8db75d1f65fbbc985ef8a1450b5b23",
+    "detector_01.csv": "48a6ef305e093131ea1d6e892e85c82608480feebdee2586c7d9c4abb50fa82f",
+    "detector_02.csv": "8fb74c996082056960628a1713fdb45dbe8e32854f30b2b731fa2fd46149b7e4",
+    "detector_03.csv": "e01722e6fcb0dbcb770a1dcfa33eb125d4b776a4afaa0e9a4a5209198c14eec8",
+    "detector_04.csv": "8b981a9fafd6eecdab1ddb0a26bcba169f023730174e0198be5d84b25837343e",
+    "detector_05.csv": "01bbee76927ecb702d9d7f524a0545c0f71461f9907cec0f9f8c4e3be7be4305",
+    "detector_06.csv": "07551fe88198f019e95ed69bbdfc7533a068fcd924a1d0a3a8effcfed942a2c0",
+    "detector_07.csv": "962f703f818ccaefb864e5262db915c952efe21b1840ca8a7d331a4e8791960b",
+    "detector_08.csv": "a4c7900197d51d7366577733e8728efe37f2892385ff09483b2dccf3e7340cbd",
+    "detector_09.csv": "a9ef4867d688ecf4c1953a55d450f8e40fe0e2b81c50f57c4a7c0ed0a280b609",
+    "detector_10.csv": "aff8ab7482d08963ff0c85eb482bb742f3e081323420d1650e1fc83a9a999804",
+    "detector_11.csv": "339ae2b4219c6629caa506e14773289599a5b893e0851e1d5b64624a415ca469",
+    "detector_12.csv": "eaf6af5c11f057f5b827cd2b7a4b4496df46c1ad62fd6838ffa29078ba8e527d",
+    "detector_13.csv": "0092c99a810cf83e19735c3fce62ceb960be297c1039f0891193579e86488519",
+    "detector_14.csv": "bc34e5b7dc8de25ae01dce874ee716a139435e5c9eede73f48c80f7e996e7abd",
+    "detector_15.csv": "1d56e942a7bd63ffc3f7c4409c65b761a7dfd088204fbc0fd64a9403a0460449",
+    "detector_16.csv": "e5d21aa9eac6e56c7ba19e87129fbabe4d689b3e8db26ddc01b2c7cedcf5d801",
+    "detector_17.csv": "6f5af4a900c8ec2ded8a405f663e18e47220b6ea6f0eb472c2bd990063ecce74",
+    "detector_18.csv": "d1b3be6e5b950de7136aa3331e9a1780e9105b6e3a915897359546e548cb7943",
+    "detector_19.csv": "3448de8050a3add50f2457960af5e4568af0fce2fd983bdd3440aae3682d2db0",
+    "detector_frozen.json": "a24b9901f35711795ad21151c59cb232f5fdab103bf2253325bb5f92ea4386d1",
+    "detector_train_sha256.csv": "6dc9f08011e6987c00e1e236abebb2c8a89a33443926df6f24e6396889189751",
+    "mean_ktc_by_condition.csv": "d27ed51bfaa042ee8f797cf25aad9563bb0854de3d4d9410816608a38c806ddb",
+    "paired_bootstrap.csv": "0940b53ad6550f1c8e2384404ed74cf0d385db032a85ffe4a20094965e0e37f3",
+    "scores_00.csv": "ae8361e9147728cf614cca1fc646739b671191564ae89d8e112a06c981c03eb2",
+    "scores_01.csv": "f1514e3f194f3cbfdbcf741c2a96467ba805e04eaad18f0453c6e5919c5bfe4a",
+    "scores_02.csv": "5d1975e4ac3353e69ddf18abd3bb14c17ff6b2ed4c256949a8822c3cc8c2e08b",
+    "scores_03.csv": "8e95ab101bf3f9a90212e295276a7645a36d3ee09d5110be1f6010accae6840d",
+    "scores_04.csv": "a230942b69ce4255f04f09c6c40c237a89271ec5307134c3a868b4eeddc9538d",
+    "scores_05.csv": "3470a4e36415703f6a39b06cb2d017123fb8b36a18c98222fca94c0066300f9a",
+    "scores_06.csv": "d4987cce26306b0e3a18f003e6d24ed0c895215f83f67c55594f469bcab9ab62",
+    "scores_07.csv": "f30720ef259717d282e6b23e97d081543eb5dbd083ae20cf710c7ab9532c9855",
+    "scores_08.csv": "2de38acb4fcd3ebc377c4d7a2141acc9591060d7e28ff875e7bb5140c0c2785d",
+    "scores_09.csv": "8121f80dff8eff0086deda259c24f49c35369d07922f96f37e8ff219d49f7581",
+    "scores_10.csv": "9c8c1c36bccb8a06c274830a298c54bea5844f2e50bc97c5a5f61f5cf857aafa",
+    "scores_11.csv": "64957cb54e5b54450b76d9be98d8e38729e7538b4341a10a5d32b34169fd041e",
+    "scores_12.csv": "8ed106488d772698f3bb133a198d533d0e80d478e6c21e65e3889088df4b53c7",
+    "scores_13.csv": "5597e69a836fb20089d32dbdefbbfe443b3d4a882ebf9e43242c726d6606a970",
+    "scores_14.csv": "1677e955ac859e821d8ea8d04dba9e8eab103cf1185144c737d04f2fbf6c0d20",
+    "scores_15.csv": "6140d2fb6244fb11b9efa8952a9ba7b3490203c89b5f97e8e6f5b32f2d46bc36",
+    "scores_16.csv": "4bcad6bf5843e98b5473267faa4616b5a5677cba0162449a02e3f2be176afb9d",
+    "scores_17.csv": "491d2c69ee1b86ee9a4eb1ee5a22db581d73dced045c891d5ce31f5fd8dfc554",
+    "scores_18.csv": "286ecfac2d2a81fd5cfc72d97d65aa309ad457b2030faad70e53f7fb8399e3bb",
+    "scores_19.csv": "214d1f339674c8312412c160b513861ff2ed6f612661de3dde3d3e86dab5212c",
+    "scores_all.csv": "e9b574a0f4759b9810b1eca908e4c8ea20ecc80277c718a4a05426964370fac2"
+  },
+  "analysis_type": "post hoc (REV1), no model selection on sealed data",
+  "results": {
+    "sim_samples": 200,
+    "fem_clean_max_rel_error": 7.386058075442035e-10,
+    "severities_ohm_m2": [
+      0.01,
+      1.0
+    ],
+    "noise_protocol": "as 16b: no additive noise",
+    "mean_ktc": [
+      {
+        "model": "S-CA",
+        "severity": "1",
+        "condition": "A",
+        "score_ktc": 0.8529012867668082
+      },
+      {
+        "model": "S-CA",
+        "severity": "1",
+        "condition": "B",
+        "score_ktc": 0.5510683681808453
+      },
+      {
+        "model": "S-CA",
+        "severity": "1",
+        "condition": "C",
+        "score_ktc": 0.8431264740591611
+      },
+      {
+        "model": "S-CA",
+        "severity": "1",
+        "condition": "D",
+        "score_ktc": 0.844397956355587
+      },
+      {
+        "model": "S-CA",
+        "severity": "1",
+        "condition": "F",
+        "score_ktc": 0.8424192940715649
+      },
+      {
+        "model": "S-CA",
+        "severity": "1e-2",
+        "condition": "A",
+        "score_ktc": 0.8529012867668082
+      },
+      {
+        "model": "S-CA",
+        "severity": "1e-2",
+        "condition": "B",
+        "score_ktc": 0.8494775006018495
+      },
+      {
+        "model": "S-CA",
+        "severity": "1e-2",
+        "condition": "C",
+        "score_ktc": 0.8446738521101754
+      },
+      {
+        "model": "S-CA",
+        "severity": "1e-2",
+        "condition": "D",
+        "score_ktc": 0.844397956355587
+      },
+      {
+        "model": "S-CA",
+        "severity": "1e-2",
+        "condition": "F",
+        "score_ktc": 0.8424192940715649
+      },
+      {
+        "model": "classical",
+        "severity": "1",
+        "condition": "A",
+        "score_ktc": 0.6033979605606303
+      },
+      {
+        "model": "classical",
+        "severity": "1",
+        "condition": "B",
+        "score_ktc": 0.3613849633147284
+      },
+      {
+        "model": "classical",
+        "severity": "1",
+        "condition": "C",
+        "score_ktc": 0.5987579610811083
+      },
+      {
+        "model": "classical",
+        "severity": "1",
+        "condition": "D",
+        "score_ktc": 0.5986128531693438
+      },
+      {
+        "model": "classical",
+        "severity": "1",
+        "condition": "F",
+        "score_ktc": 0.5997972621316091
+      },
+      {
+        "model": "classical",
+        "severity": "1e-2",
+        "condition": "A",
+        "score_ktc": 0.6033979605606303
+      },
+      {
+        "model": "classical",
+        "severity": "1e-2",
+        "condition": "B",
+        "score_ktc": 0.6026969028748211
+      },
+      {
+        "model": "classical",
+        "severity": "1e-2",
+        "condition": "C",
+        "score_ktc": 0.5985755308242307
+      },
+      {
+        "model": "classical",
+        "severity": "1e-2",
+        "condition": "D",
+        "score_ktc": 0.5986128531693438
+      },
+      {
+        "model": "classical",
+        "severity": "1e-2",
+        "condition": "F",
+        "score_ktc": 0.5997972621316091
+      }
+    ],
+    "paired_differences": [
+      {
+        "model": "S-CA",
+        "severity": "1",
+        "contrast": "C-D",
+        "delta_ktc": -0.0012714822964259088,
+        "ci95_low": -0.0033573337094640185,
+        "ci95_high": 0.0004749140051929021,
+        "resamples": 10000,
+        "resample_unit": "phantom"
+      },
+      {
+        "model": "S-CA",
+        "severity": "1",
+        "contrast": "B-C",
+        "delta_ktc": -0.29205810587831577,
+        "ci95_low": -0.3367331540696482,
+        "ci95_high": -0.24698488125491738,
+        "resamples": 10000,
+        "resample_unit": "phantom"
+      },
+      {
+        "model": "S-CA",
+        "severity": "1e-2",
+        "contrast": "C-D",
+        "delta_ktc": 0.0002758957545884583,
+        "ci95_low": -0.00021587381082807682,
+        "ci95_high": 0.0007767904982373594,
+        "resamples": 10000,
+        "resample_unit": "phantom"
+      },
+      {
+        "model": "S-CA",
+        "severity": "1e-2",
+        "contrast": "B-C",
+        "delta_ktc": 0.004803648491674005,
+        "ci95_low": 0.002058607967022177,
+        "ci95_high": 0.00737934773427494,
+        "resamples": 10000,
+        "resample_unit": "phantom"
+      },
+      {
+        "model": "classical",
+        "severity": "1",
+        "contrast": "C-D",
+        "delta_ktc": 0.00014510791176465727,
+        "ci95_low": -0.00033497748559423667,
+        "ci95_high": 0.0006142542415296322,
+        "resamples": 10000,
+        "resample_unit": "phantom"
+      },
+      {
+        "model": "classical",
+        "severity": "1",
+        "contrast": "B-C",
+        "delta_ktc": -0.23737299776637996,
+        "ci95_low": -0.2766158132972024,
+        "ci95_high": -0.1979613528001227,
+        "resamples": 10000,
+        "resample_unit": "phantom"
+      },
+      {
+        "model": "classical",
+        "severity": "1e-2",
+        "contrast": "C-D",
+        "delta_ktc": -3.732234511306526e-05,
+        "ci95_low": -0.0002751337334075535,
+        "ci95_high": 0.0002054364577033251,
+        "resamples": 10000,
+        "resample_unit": "phantom"
+      },
+      {
+        "model": "classical",
+        "severity": "1e-2",
+        "contrast": "B-C",
+        "delta_ktc": 0.004121372050590509,
+        "ci95_low": -0.0022067403424613804,
+        "ci95_high": 0.00959874575797351,
+        "resamples": 10000,
+        "resample_unit": "phantom"
+      }
+    ],
+    "detection": [
+      {
+        "severity": "1",
+        "n_samples": 200,
+        "detection_rate": 0.015,
+        "correct_detection_rate": 0.0,
+        "clean_false_alarm_rate": 0.015
+      },
+      {
+        "severity": "1e-2",
+        "n_samples": 200,
+        "detection_rate": 0.015,
+        "correct_detection_rate": 0.0,
+        "clean_false_alarm_rate": 0.015
+      }
+    ]
+  },
+  "end_utc": "2026-11-18T05:34:47.301863+00:00"
+}

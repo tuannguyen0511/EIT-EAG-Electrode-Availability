@@ -1,0 +1,9 @@
+thread_setting,phantom,comparator,n_masks,n_phantom_masks,differing_masks,differing_pixels,mean_abs_score_diff,max_abs_score_diff,exact_pixel_match
+default,L1_P1,frozen_G4P,168,168,0,0,0,0,True
+default,L1_P1,computed_original,168,168,167,4255,0.001115470013693673,0.005252245885213558,False
+default,L1_P2,frozen_G4P,168,168,0,0,0,0,True
+default,L1_P2,computed_original,168,168,159,2975,0.0005880709079693327,0.004933043524287362,False
+default,L1_P3,frozen_G4P,168,168,0,0,0,0,True
+default,L1_P3,computed_original,168,168,147,3704,0.0004111597715825349,0.0171306045693205,False
+default,ALL,frozen_G4P,168,504,0,0,0,0,True
+default,ALL,computed_original,168,504,473,10934,0.0007049002310818467,0.0171306045693205,False

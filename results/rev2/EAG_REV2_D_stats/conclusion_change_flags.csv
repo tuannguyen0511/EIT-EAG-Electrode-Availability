@@ -1,0 +1,7 @@
+gate,decision_changes,notes
+noninferiority_margin_sensitivity,True,Descriptive threshold crossing only; Director interprets scientific conclusion
+H2_OED_D_measured_S-CA_3seed,True,Post hoc model-form threshold crossing only
+H2_OED_D_sim_S-CA_3seed,True,Post hoc model-form threshold crossing only
+H2_OED_D_sim_S-CA_s42,True,Post hoc model-form threshold crossing only
+H2_OED_D_sim_S-CA_s43,True,Post hoc model-form threshold crossing only
+H2_OED_D_sim_S-CA_s44,True,Post hoc model-form threshold crossing only

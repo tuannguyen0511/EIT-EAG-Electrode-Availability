@@ -1,0 +1,36 @@
+{
+  "parameters": 21253635,
+  "MACs": 681476096,
+  "CPU_1thread": {
+    "median_ms": 21.350450000000002,
+    "mean_ms": 21.499437999999994,
+    "p95_ms": 22.306755,
+    "warmup": 10,
+    "timed_runs": 100,
+    "batch_size": 1
+  },
+  "CPU_default": {
+    "median_ms": 10.15935,
+    "mean_ms": 10.024184000000002,
+    "p95_ms": 11.219095,
+    "warmup": 10,
+    "timed_runs": 100,
+    "batch_size": 1
+  },
+  "GPU": {
+    "median_ms": 2.7493,
+    "mean_ms": 3.919138,
+    "p95_ms": 10.240459999999999,
+    "warmup": 10,
+    "timed_runs": 100,
+    "batch_size": 1
+  },
+  "classical": {
+    "cached_weights_predict_many_median_ms": 1666.2092499999999,
+    "weights_per_reference_median_ms": 577.9291,
+    "timed_runs": 10,
+    "batch_size": 1
+  },
+  "torch_default_threads": 8,
+  "MACs_definition": "Linear and Conv2d multiply-accumulates, batch1"
+}

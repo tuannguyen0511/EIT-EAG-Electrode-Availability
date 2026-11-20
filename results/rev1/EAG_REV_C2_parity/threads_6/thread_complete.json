@@ -1,0 +1,12 @@
+{
+  "setting": "6",
+  "status": "COMPLETE",
+  "output_sha256": {
+    "comparison_summary.csv": "8e1f6459f44eb50b794d8cf2db09c50e3d40294d48312c6567ce22ad21d6b4f6",
+    "M001_solution_norm.csv": "e48080ac0b40eb3ffb4be13b7a3b5d7cb31b8d2e2c0981cd479d066d02d73b1d",
+    "per_mask_comparison.csv": "b823a1b4c9174dd2ed379882561da26a43adda913a0008a5e521a925c44ecf85",
+    "predictions_L1.npz": "8282bf3175382ecf2b4333233f482edbf0df10ed4147106e87888ca2b70f2111",
+    "thread_runtime.json": "280333a09747db4c549dece9ef595860c545489649b8b26e92368332a1aaddf6"
+  },
+  "end_utc": "2026-11-17T07:03:10.974120+00:00"
+}

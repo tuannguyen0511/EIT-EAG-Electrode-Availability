@@ -1,0 +1,19 @@
+{
+  "patch": "REV_D_HF4_S03A_NODE_COORDINATE_FEM",
+  "original_script_sha256": "c55b8a5cc162f6344faee8336bea2c50fc1fd52732a597959093dc3c97a9b0d6",
+  "hf2_script_sha256": "93c357370ea9782ed8b9468a29e7acead7c68aa0f7328f44eb82f37822db377b",
+  "hf3_script_sha256": "4afa787179cebd294b47ede03ef45f8f31854e3d93f99f2a7d30d492628ceab5",
+  "hf3_patch_manifest_sha256": "6be6ad7f9957f5d55fae90d7017dc5b0ac6c79541f5f32dc8004605c3589c9ae",
+  "s03a_formal_validator_sha256": "5050c93fbd72fc02ad7c2b9971fd69b2a6ac05bf514d1d203cd53837cd201b3a",
+  "s03a_formal_checks_sha256": "efaa66f50edb6c39f29a1d9616475e4fd185a5e31d4352ccaab27bd4c4aadede",
+  "executed_script": "03_scripts/30d_rev_d_hf4.py",
+  "executed_script_sha256": "20817a228e3fcd0c578125b64d05dde1796191520a653ab250df173086fddb07",
+  "repair": "Align Python FEM solver mesh.g to Node.Coordinate following frozen S03a; physical sigma_nodal and dataset unchanged",
+  "clean_forward_tolerance": 1e-06,
+  "preserved_complete_parts": [
+    "e3",
+    "e7",
+    "e8"
+  ],
+  "existing_runs_read_only": true
+}

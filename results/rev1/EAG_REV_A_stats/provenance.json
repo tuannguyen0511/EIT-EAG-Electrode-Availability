@@ -1,0 +1,31 @@
+{
+  "analysis_type": "post hoc (REV1), no model selection on sealed data",
+  "end_utc": "2026-11-16T12:08:33.120486+00:00",
+  "input_sha256": {
+    "04_runs/EAG_G4P/levels_per_seed_scores.csv": "1f05d8a4d79ca7e564f64ed5f69086ca5e346e9254fdf4b3b6ecc4362ba7be90",
+    "04_runs/EAG_G4P/masks_per_seed_scores.csv": "ce8af0be0c8806f13ef3555c6ee0d83e47e7748a62fdf03737486b1fda209e4e",
+    "04_runs/EAG_G4P/paired_differences.csv": "3a6b03ca0396d68c41bd4f45f784f093bbd9e7e5d0e4f2d136ccff33900e2859",
+    "04_runs/EAG_S04_oed/oed_battery_v1.parquet": "856c441113ee835b7f1f192a2ef8acd89dacbf07d30df33eb01fcf91a73719e2",
+    "04_runs/EAG_S_eval/h2_mask_level.csv": "b46aba46257d4d0b3b7549781249effb7f18089f235ec30d46de29dacdfc6343",
+    "04_runs/EAG_S_eval/sim_scores_S-CA_s42.parquet": "420a48a41019be689ddce70e35df21abc518eb398b3ab2a300cc94658af469fc",
+    "04_runs/EAG_S_eval/sim_scores_S-CA_s43.parquet": "e18372d2148d71b27e9aa2ea14ca8cd84cf668d702875957f87ef4e84ad2d738",
+    "04_runs/EAG_S_eval/sim_scores_S-CA_s44.parquet": "d8e0c5cdff5ae946a9bed0b810bfe96f6508a7968a6a4852c6c2b228c70a81f4",
+    "07_paper/W0b/F5_sim_vs_real_mask_KTC_plot_data.csv": "c7e9830e73801e13ecd2911fd5dc25cec3bdaea02d1beb6ff9f767fabc4d7e98"
+  },
+  "output_sha256": {
+    "F5b_within_k_plot_data.csv": "08e7611490caab4eb93bde92b278ace176d1f03811f3d587e013b15756114b9b",
+    "e1_h2_measured.csv": "a7fdffe27b6db2c19ede0334ee084d29d9bb67d00698e5f75d75b3c0e347edfa",
+    "e1_mixed.csv": "5b5fdf2f48fb08a00fdabd36a1e25942230ce5b4a286a8731e42b8ada11aea6f",
+    "e1_per_k.csv": "6e7d28f454d29239bbdbae03be6f8096389ff5deb8b34567f658ac2112f024d2",
+    "e1_within_k.csv": "a1225796a249070672163298837247372226b0d3e8c006607cd1ef3d13af501c",
+    "m4_h2_per_seed.csv": "c3ea2aa29472cb944bd7932ce5dbba3a92520d6dea4546d797da804fa4c82924",
+    "m6_sealed_seed.csv": "7faa96e5b8c53e5a096d3aa3d71de51f875e2f8c04912e6b75d1aa3016828a0a",
+    "summary.json": "20cb930c631510649dff032a2f823e393f307d11efab5e9b6a29d7a9b39b9387"
+  },
+  "script_sha256": "44c712d0a2a91c60f6a83a3e5f04c3bebd6cf4d4d5ecc20809d17769f2377546",
+  "sealed_raw_access": false,
+  "seed": 42,
+  "start_utc": "2026-11-16T12:08:23.131795+00:00",
+  "status": "COMPLETE",
+  "training": false
+}

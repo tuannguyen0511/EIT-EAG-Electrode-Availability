@@ -1,0 +1,10 @@
+{
+  "descriptor": "OED_D",
+  "threshold": 276.03668490238124,
+  "simulation_mean_ktc": 0.7496053065500221,
+  "n_classical_masks": 3,
+  "n_network_masks": 165,
+  "selection_source": "simulation only (no sealed-data selection)",
+  "tie_break": "max first; descriptor max_gap before OED_D; ascending threshold",
+  "n_common_simulation_samples": 200
+}

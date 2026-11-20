@@ -1,0 +1,9 @@
+# DIRECTOR REVIEW REV2-A (2026-11-18): ACCEPTED
+Read directly: summary.json, joint_fit.csv, residual_q_by_class.csv, dose_response.csv. Checks passed (284 on-current; HF4 forward 7.8e-10; 25/25 phantoms; no ambiguous mesh nodes).
+Findings:
+1. P0-03 CONFIRMED. After removing the object effect by FEM, the residual is the same on all channel classes. Training phantom 4: on-current -7.8 %, neighbour-1 -8.1 %, neighbour-2 -7.9 %, far -7.2 %. Across 25 phantoms, on-current vs neighbour-1 residual: Pearson 0.997, slope 1.03. Joint fit {g, contact beta}: in the two largest-offset phantoms g alone explains R^2 = 0.96 (train P4) and 0.91 (L1 P3); adding the contact term adds 0.0002 and 0.0009. Mean contact increment over g: 0.03 (high contrast) / 0.05 (generator contrast). g spans 0.924-1.045; |g-1| > 3 % in 9/25 phantoms; g unrelated to inclusion area (Spearman 0.13).
+   -> The measured offset is a global multiplicative change between reference and object measurements, not a contact-impedance drift.
+2. Dose-response: the per-phantom gain of the augmentation is NOT related to |g-1| (Spearman -0.12, 95 % CI -0.60 to 0.36). The level-test gain is concentrated in L2 P2 (+0.384, g = 0.958) and L5 P3 (+0.514, g = 0.980). The augmentation therefore helps, but not (only) by correcting the gain; its mechanism is open until REV2-B/C.
+3. Model fit quality: far-channel model-data correlation median 0.98-0.99, but mean joint-fit R^2 only 0.25-0.27 because for small-offset phantoms the residual is dominated by object-model error. Use g only where |g-1| is well above that error.
+Consequences for W3 (after B, C): rename the augmentation (it is not a contact-drift correction), rewrite II-D, III-C, Fig. 3b (add neighbour classes), Discussion; report g per phantom as a measurement-system finding (uncontrolled reference-object gain change up to 7.6 %) in the measurement-system/uncertainty section.
+Next: REV2-B (prompt unchanged).

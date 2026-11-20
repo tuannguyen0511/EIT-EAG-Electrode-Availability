@@ -3,6 +3,13 @@
 |---|---|---|---|---|---|---|---|
 | EAG_S00_env | S00 | 05_reports\S00_finalize.py@194a498a9584663d99bd2ca5b07fc88828eb9e011d43872864e9cb7f32d5c50a | N/A (environment audit) | N/A | 05_reports/;06_prereg/ | PASS | 2026-10-21 |
 | EAG_S01_audit | S01 | 03_scripts/01_audit_ktc.py@05cfa66b5abe57648fba569a6fe15cbe96fab8117a13c45b81e920030a9b3abe | 04_runs/EAG_S01_audit/input_sha256.json | N/A | 04_runs/EAG_S01_audit/ | PASS | 2026-10-21 |
+| EAG_REV_A_stats | post hoc; frozen tables; no sealed raw access | 44c712d0 | 44c712d0 | post hoc; frozen tables; no sealed raw access | 04_runs/EAG_REV_A_stats | post hoc; frozen tables; no sealed raw access | 2026-11-16 |
+| EAG_REV_A_oed | post hoc; exact OED; 11 sensitivity settings | 860d9607 | 860d9607 | post hoc; exact OED; 11 sensitivity settings | 04_runs/EAG_REV_A_oed | post hoc; exact OED; 11 sensitivity settings | 2026-11-16 |
+| EAG_REV_B_LC_s42 | REV1-B LC | 03_scripts/29_rev_train.py@eb70a85bfe1cee47934587a7df9877cec0f53fc46f63a9f3fca1bd70e4cc5693 | 02_data_sim/SIM_KTC32_V2_cache/cache_manifest.json@68a0fc42ac870d8ce818311e6624d3139b5ddaac41bad086a789577ef38cde9b | 42 | 04_runs/EAG_REV_B_LC_s42/ | PASS | 2026-11-16 |
+| EAG_REV_B_PA_s42 | REV1-B PA | 03_scripts/29_rev_train.py@eb70a85bfe1cee47934587a7df9877cec0f53fc46f63a9f3fca1bd70e4cc5693 | 02_data_sim/SIM_KTC32_V2_cache/cache_manifest.json@68a0fc42ac870d8ce818311e6624d3139b5ddaac41bad086a789577ef38cde9b | 42 | 04_runs/EAG_REV_B_PA_s42/ | PASS | 2026-11-17 |
+| EAG_REV2_C_GA_s42 | REV2-C GA | 03_scripts/33_rev2_gain_train.py@ab4ada98dfd65abb1d6778840cb6c90cbb6a3b58f8e199eb715827fd5e895f8b | 02_data_sim/SIM_KTC32_V2_cache/cache_manifest.json@68a0fc42ac870d8ce818311e6624d3139b5ddaac41bad086a789577ef38cde9b | 42 | 04_runs/EAG_REV2_C_GA_s42/ | PASS | 2026-11-19 |
+| EAG_REV2_C_GACA_s42 | REV2-C GACA | 03_scripts/33_rev2_gain_train.py@ab4ada98dfd65abb1d6778840cb6c90cbb6a3b58f8e199eb715827fd5e895f8b | 02_data_sim/SIM_KTC32_V2_cache/cache_manifest.json@68a0fc42ac870d8ce818311e6624d3139b5ddaac41bad086a789577ef38cde9b | 42 | 04_runs/EAG_REV2_C_GACA_s42/ | PASS | 2026-11-19 |
+| EAG_REV2_C_eval | REV2-C GA/GACA evaluation | 03_scripts/33_rev2_gain_train.py@ab4ada98dfd65abb1d6778840cb6c90cbb6a3b58f8e199eb715827fd5e895f8b | 04_runs/EAG_REV2_C_eval/provenance.json | 42 | 04_runs/EAG_REV2_C_eval/ | PASS | 2026-11-20 |
 
 | EAG_S02_masks | S02 | 03_scripts/02_masks.py@967a9238d2028ec3e902f7ef81689d4f8542520f0104d1ebeb4cc924290b7d4c | 01_data_real/REAL03_KTC2023/Codes_Python/Codes_Python/TrainingData/ref.mat@105ad8efb5ebc00729b88e682760e5bf29ebb9d6b7db56cf695d9c1fb0b3e6c8 | N/A | 04_runs/EAG_S02_masks/ | BLOCKED | 2026-10-21 |
 
@@ -141,10 +148,18 @@ Director retains final decision authority.
 
 - W1 manuscript draft v1 (Director, 2026-11-13): IEEEtran for IEEE TIM, 07_paper/W1/main.tex@7a481f2d06b2f01a71b3a7ec638ef3c8229f57077b914a4e12758bdbee24fb06 + refs.bib (entries marked VERIFY) + README_W1.md (open TODOs). Style checks: no we/our/us, no listed AI-style words.
 
+- GitHub release accepted (Director, 2026-11-14): https://github.com/tuannguyen0511/EIT-EAG-Electrode-Availability, tag v1.0.0, commit c90be52, 15 release assets, 206 files hashed. Privacy scan: e-mail matches are only the scan patterns inside scripts/25_github_pack.py (no address published); Windows paths are local project/EIDORS paths in scripts (no personal data). requirements.txt unpinned -> pin with pip freeze in v1.0.1. Manuscript Code Availability updated to release v1.0.0.
+| EAG_REV_C_classical | REV1-C (E2/E11) | 03_scripts/28_rev_classical_masks.py@0d2585c5d19d6a3aaa683c16251cc6fac43163b993283f20cf640f4c32e3bad2 | SEALED_SHA256_MANIFEST@7f7daa90938b5bfaa0c2f012c3fb92e93b000d3f7b7b903159e840ca7aaa907b | 42 | 04_runs/EAG_REV_C_classical/ | PASS | 2026-11-17 |
+| EAG_REV_C2_parity | REV1-C2 parity audit | 03_scripts/28b_rev_classical_parity.py@8e1f7785c47dd14db674bc2c8dea8099b867bd6c9bb54585c770bc4cf45a1bbd | SEALED_SHA256_MANIFEST@7f7daa90938b5bfaa0c2f012c3fb92e93b000d3f7b7b903159e840ca7aaa907b | 42 | 04_runs/EAG_REV_C2_parity/ | PASS | 2026-11-17 |
+| EAG_REV_D_eval | REV1-D (E3/E4/E7/E8 HF2) | 03_scripts/30d_rev_d_hf4.py@20817a228e3fcd0c578125b64d05dde1796191520a653ab250df173086fddb07 | SEALED_SHA256_MANIFEST@7f7daa90938b5bfaa0c2f012c3fb92e93b000d3f7b7b903159e840ca7aaa907b | 42 | 04_runs/EAG_REV_D_eval/ | PASS | 2026-11-18 |
+| EAG_REV_D2_detector | REV1-D2 (simulation contact detector) | 03_scripts/30d_rev_d2_hybrid.py@682d68cd218cab75bc518b15c0f9fb3860802d32dde8f3561469ee01d627cffd | 02_data_sim/SIM_KTC32_V1/test_ids_200; V2:1..500 | 42 | 04_runs/EAG_REV_D2_detector/ | PASS | 2026-11-18 |
+| EAG_REV2_A_gain | REV2-A post hoc gain analysis | 03_scripts/31c_rev2_gain_analysis_hf3.py@ccbc867bbddd3ae431563cd831ced4c175aa2611fc2c617b4ed7a3020c21398c | KTC2023 manifest | 42 | 04_runs/EAG_REV2_A_gain/ | PASS | 2026-11-18 |
+| EAG_REV2_B_gainnorm | REV2-B post hoc gain normalization | 03_scripts/32_rev2_gain_norm.py@82c04a92a294b576da8f48093804025c978d01e452896f49d927cc869ac54c6a | KTC2023 manifest | 42,43,44 | 04_runs/EAG_REV2_B_gainnorm/ | PASS | 2026-11-18 |
+| EAG_REV2_D_stats | REV2-D post hoc | 03_scripts/34b_rev2_stats_hf2.py@9122a67ca4c6341b1b7205343b0eb44c5d52705e9bda0c37d908f87d027a45a5 | SEALED_SHA256_MANIFEST@7f7daa90938b5bfaa0c2f012c3fb92e93b000d3f7b7b903159e840ca7aaa907b | 42 | 04_runs/EAG_REV2_D_stats/ | PARTIAL | 2026-11-19 |
 
-## GitHub v1.0.0 release appendix: preregistration SHA-256
+## GitHub v1.1.0 release appendix: preregistration SHA-256
 
-Generated for the public release only. The source RUN_REGISTRY.md is unchanged.
+Added to the public release copy only; original project RUN_REGISTRY.md unchanged.
 
 | Released preregistration file | SHA-256 |
 |---|---|

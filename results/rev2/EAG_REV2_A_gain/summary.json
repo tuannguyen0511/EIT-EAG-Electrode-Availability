@@ -1,0 +1,209 @@
+{
+  "classes": {
+    "far": 1584,
+    "neighbour_1": 252,
+    "neighbour_2": 236,
+    "on_current": 284
+  },
+  "component_r2_definition": "zero-reference R2 = 1 - SSE / sum(q^2); ordinary centred R2 for joint fit separately",
+  "dose_response": {
+    "ci95": [
+      -0.5955354932913477,
+      0.3630525398774693
+    ],
+    "n_bootstrap_valid": 10000,
+    "spearman_rho": -0.1155844155844156
+  },
+  "far_model_data_pearson_median": {
+    "generator_midpoints": 0.9786276935388553,
+    "highcontrast": 0.9857379329610435
+  },
+  "g_vs_gt_area_spearman": 0.13153846153846155,
+  "gt_mesh_mapping": "element centroid labels; area-weighted majority vote to nodal sigma",
+  "hf4_clean_forward_relative_max": 7.797498803212724e-10,
+  "joint_fit_definition": "q=(g-1)+beta*p; p=(U(z0+s)-U(z0))/Uhom, s=frozen M0 scale",
+  "joint_fit_r2_mean": {
+    "generator_midpoints": {
+      "increment_contact_over_gain": 0.0527911678186112,
+      "r2_beta": 0.05345239259010235,
+      "r2_both": 0.24529834153613742,
+      "r2_g": 0.1925071737175262
+    },
+    "highcontrast": {
+      "increment_contact_over_gain": 0.028130332150824177,
+      "r2_beta": 0.10933521993672832,
+      "r2_both": 0.2740010472673646,
+      "r2_g": 0.24587071511654038
+    }
+  },
+  "n_dev": 4,
+  "n_phantoms": 25,
+  "n_sealed": 21,
+  "oncurrent_channels": 284,
+  "projection_ambiguity": [
+    {
+      "ambiguous_nodes": 0,
+      "n_elements": 7337,
+      "n_nodes": 14868,
+      "phantom": "DEV_P1"
+    },
+    {
+      "ambiguous_nodes": 0,
+      "n_elements": 7337,
+      "n_nodes": 14868,
+      "phantom": "DEV_P2"
+    },
+    {
+      "ambiguous_nodes": 0,
+      "n_elements": 7337,
+      "n_nodes": 14868,
+      "phantom": "DEV_P3"
+    },
+    {
+      "ambiguous_nodes": 0,
+      "n_elements": 7337,
+      "n_nodes": 14868,
+      "phantom": "DEV_P4"
+    },
+    {
+      "ambiguous_nodes": 0,
+      "n_elements": 7337,
+      "n_nodes": 14868,
+      "phantom": "L1_P1"
+    },
+    {
+      "ambiguous_nodes": 0,
+      "n_elements": 7337,
+      "n_nodes": 14868,
+      "phantom": "L1_P2"
+    },
+    {
+      "ambiguous_nodes": 0,
+      "n_elements": 7337,
+      "n_nodes": 14868,
+      "phantom": "L1_P3"
+    },
+    {
+      "ambiguous_nodes": 0,
+      "n_elements": 7337,
+      "n_nodes": 14868,
+      "phantom": "L2_P1"
+    },
+    {
+      "ambiguous_nodes": 0,
+      "n_elements": 7337,
+      "n_nodes": 14868,
+      "phantom": "L2_P2"
+    },
+    {
+      "ambiguous_nodes": 0,
+      "n_elements": 7337,
+      "n_nodes": 14868,
+      "phantom": "L2_P3"
+    },
+    {
+      "ambiguous_nodes": 0,
+      "n_elements": 7337,
+      "n_nodes": 14868,
+      "phantom": "L3_P1"
+    },
+    {
+      "ambiguous_nodes": 0,
+      "n_elements": 7337,
+      "n_nodes": 14868,
+      "phantom": "L3_P2"
+    },
+    {
+      "ambiguous_nodes": 0,
+      "n_elements": 7337,
+      "n_nodes": 14868,
+      "phantom": "L3_P3"
+    },
+    {
+      "ambiguous_nodes": 0,
+      "n_elements": 7337,
+      "n_nodes": 14868,
+      "phantom": "L4_P1"
+    },
+    {
+      "ambiguous_nodes": 0,
+      "n_elements": 7337,
+      "n_nodes": 14868,
+      "phantom": "L4_P2"
+    },
+    {
+      "ambiguous_nodes": 0,
+      "n_elements": 7337,
+      "n_nodes": 14868,
+      "phantom": "L4_P3"
+    },
+    {
+      "ambiguous_nodes": 0,
+      "n_elements": 7337,
+      "n_nodes": 14868,
+      "phantom": "L5_P1"
+    },
+    {
+      "ambiguous_nodes": 0,
+      "n_elements": 7337,
+      "n_nodes": 14868,
+      "phantom": "L5_P2"
+    },
+    {
+      "ambiguous_nodes": 0,
+      "n_elements": 7337,
+      "n_nodes": 14868,
+      "phantom": "L5_P3"
+    },
+    {
+      "ambiguous_nodes": 0,
+      "n_elements": 7337,
+      "n_nodes": 14868,
+      "phantom": "L6_P1"
+    },
+    {
+      "ambiguous_nodes": 0,
+      "n_elements": 7337,
+      "n_nodes": 14868,
+      "phantom": "L6_P2"
+    },
+    {
+      "ambiguous_nodes": 0,
+      "n_elements": 7337,
+      "n_nodes": 14868,
+      "phantom": "L6_P3"
+    },
+    {
+      "ambiguous_nodes": 0,
+      "n_elements": 7337,
+      "n_nodes": 14868,
+      "phantom": "L7_P1"
+    },
+    {
+      "ambiguous_nodes": 0,
+      "n_elements": 7337,
+      "n_nodes": 14868,
+      "phantom": "L7_P2"
+    },
+    {
+      "ambiguous_nodes": 0,
+      "n_elements": 7337,
+      "n_nodes": 14868,
+      "phantom": "L7_P3"
+    }
+  ],
+  "q_on_neighbour_pearson": 0.9965599459888571,
+  "q_on_neighbour_slope": 1.028267919445787,
+  "q_on_neighbour_spearman": 0.9953846153846154,
+  "run_name": "EAG_REV2_A_gain",
+  "sim_conductivity_settings": {
+    "generator_midpoints": [
+      0.075,
+      5.5
+    ],
+    "highcontrast": [
+      0.00745,
+      74.5
+    ]
+  }
+}

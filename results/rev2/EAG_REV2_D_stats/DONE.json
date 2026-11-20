@@ -1,0 +1,12 @@
+{
+  "complete": true,
+  "n_units": 21,
+  "pending_scientific_coverage": [
+    "v2 rescoring for IMP: only E3 score tables, no stored prediction images",
+    "v2 rescoring for LC: only E3 score tables, no stored prediction images",
+    "v2 rescoring for PA: only E3 score tables, no stored prediction images"
+  ],
+  "provenance_sha256": "720f12bedd4dd011e373199680740526c15cf6768bab4e7ce5793314179105a9",
+  "run": "EAG_REV2_D_stats",
+  "summary_sha256": "b749a09550399085dd21c4ae92817fc451a83d211f327ab9f6bb14bb91ea31d0"
+}

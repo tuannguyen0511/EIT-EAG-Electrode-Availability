@@ -1,0 +1,7 @@
+arm,dataset,max_abs_diff
+S-CA,sim,0
+S-CA,levels,1.110223024625157e-16
+S-CA,masks,1.110223024625157e-16
+S-B,sim,0
+S-B,levels,1.110223024625157e-16
+S-B,masks,1.110223024625157e-16

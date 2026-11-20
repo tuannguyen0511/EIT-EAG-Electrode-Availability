@@ -1,0 +1,24 @@
+{
+  "analysis_type": "post hoc (REV2), no model selection on sealed data",
+  "bca_rows": 4,
+  "completed_utc": "2026-11-19T07:29:45.734520+00:00",
+  "g3_rows": 54,
+  "ground_truth_files": 50,
+  "gt_original_matches": "v3",
+  "h2_rows": 60,
+  "level_v3_parity_max_abs": 1.1102230246251565e-16,
+  "masks": 168,
+  "n_phantoms": 21,
+  "no_model_selection": true,
+  "not_available": [
+    "v2 rescoring for IMP: only E3 score tables, no stored prediction images",
+    "v2 rescoring for LC: only E3 score tables, no stored prediction images",
+    "v2 rescoring for PA: only E3 score tables, no stored prediction images"
+  ],
+  "project_id": "EIT_EAG",
+  "rescore_v2_level_rows": 252,
+  "rescore_v2_mask_rows": 42336,
+  "run_name": "EAG_REV2_D_stats",
+  "sealed_hashed_files": 77,
+  "task_id": "REV2-D"
+}

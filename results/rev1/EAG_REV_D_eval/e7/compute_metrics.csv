@@ -1,0 +1,8 @@
+metric,value,unit
+parameters,21253635,parameters
+MACs,681476096,MACs
+CPU_1thread_median,21.35045,ms
+CPU_default_median,10.15935,ms
+GPU_median,2.7493,ms
+classical_predict_cached_median,1666.20925,ms
+classical_weights_median,577.9290999999999,ms

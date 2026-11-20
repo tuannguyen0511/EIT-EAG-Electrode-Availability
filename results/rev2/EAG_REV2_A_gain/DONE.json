@@ -1,0 +1,15 @@
+{
+  "output_sha256": {
+    "classes.csv": "8ee5d97de8da3243ee572237a02b8e4f17737e666d21edf5955e0a2b064af9ce",
+    "dose_response.csv": "cc77ba926e5652cbbc8a8b3f2da4cc114b6f1732fb01c95b0f347e43ea09fa82",
+    "far_model_data_correlation.csv": "38be56b1c82669844b78d34d821bd74bd7cd196a58f8a3a44d86fe8bbdde10d1",
+    "fig_gain_dose_response.png": "e40300c57ea9f454ddd096b7eda66b23ff62cf9591dce2c781a42d81e883de63",
+    "fig_q_by_channel_class.png": "5ac6262c53ea02dac4d040e4e36a955d9a166761a9fcbbad068f98fe9bee34a6",
+    "joint_fit.csv": "9e20158d49ffe74a7406a585117f21d8db776f73b4c341440cf5cdaa2e191fba",
+    "provenance.json": "5391fe92f386d4d72c390c75dcb200549d44b36f634468952e8c8a64ab6c08b1",
+    "raw_r_by_class.csv": "cce0a5a818bfb7f86e612e75a78cd3fa4ed50e79fc123ca8125e399212d2d2a5",
+    "residual_q_by_class.csv": "57a77b46c217d28250f97406ddd24dd3b61a2e9cdf9caf8d632af9a8a8c3805b",
+    "summary.json": "04390c98af1b87791f73d5431bdd2e7cd551668e77d80eab94b86e37a0714758"
+  },
+  "status": "COMPLETE"
+}

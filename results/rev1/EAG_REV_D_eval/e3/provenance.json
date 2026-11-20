@@ -1,0 +1,144 @@
+{
+  "run_name": "EAG_REV_D_eval",
+  "part": "e3",
+  "status": "COMPLETE",
+  "script_sha256": "4afa787179cebd294b47ede03ef45f8f31854e3d93f99f2a7d30d492628ceab5",
+  "original_script_sha256": "c55b8a5cc162f6344faee8336bea2c50fc1fd52732a597959093dc3c97a9b0d6",
+  "hf2_patch_manifest_sha256": "bd28da79618d5c3ec4b12458e13958ea3201842704943da0dfb3c22b2fd64aa2",
+  "hf3_patch_manifest_sha256": "6be6ad7f9957f5d55fae90d7017dc5b0ac6c79541f5f32dc8004605c3589c9ae",
+  "output_sha256": {
+    "frozen_replay_checks.csv": "30a89f9b4cba85c021aebf289209bae96d48893aef7d569a6e7915bf01cb3534",
+    "imputation_moments.npz": "7d13ff2784a8aac32bd671f93c156e9e89064495d2df799d4b21ef53d7a24993",
+    "imputation_train_sha256.csv": "d32e9acdca8f8413c4798bfc6dff33431499e8ae9a79d77804b76728c8ad6fbd",
+    "IMP_sealed_levels.csv": "2ec5a36cfd88b80983be70bb32c764376b16a9626d00f5573a193feb90634482",
+    "IMP_sealed_masks.parquet": "9893364edd0692741cab6d827c3896d7e3d7cdd208faf2de07f11f99c9d1306d",
+    "IMP_sim_scores.parquet": "fc46b2db6a887aa705e4ac6627daf3161ca3f46767e0c18fec33c9202a3d00a6",
+    "LC_sealed_levels.csv": "005e492183d1ec42687d36129016afa81eca8f322c5e1d2458afd87b5570c98b",
+    "LC_sealed_masks.parquet": "8a07dba960679b3f961b58b69453f8f548484aee4f98ef8da136d347f49b8a27",
+    "LC_sim_scores.parquet": "b3b43ce16f5aea52c33fcfe11d3d1658aed607e392c5dd2325eca9c60f7661a8",
+    "paired_bootstrap.csv": "fc02dc96847239452b583670c8ae82bb8f9af1d3966fca215cdd38c7e818089e",
+    "PA_sealed_levels.csv": "449f0a2a12c52b003f5ac91beba41dd8b800f7f6001295467a2d8d75b9da9f0b",
+    "PA_sealed_masks.parquet": "faeea8d1f097adade27995ab174049c9e59f04679e3aa5b26a260a1ae0f8bdf8",
+    "PA_sim_scores.parquet": "0dc18cfbf6cd5006270f6337940dc680d2dbcfd73985ae3ad798be480b914bb7",
+    "S-B_sealed_levels.csv": "9ab30b55f0e9c03e9c90ab7c0be77e6109388d7e6194ce5cba806b73bfa39369",
+    "S-B_sealed_masks.parquet": "a3f0f331da7eb9c744a1ce0808f915b1ff6d09e1769af06a3347157aaa67f635",
+    "S-B_sim_scores.parquet": "cdacf58fea4a5255cd3ec1f84a349041c4f782a12d05a4f25d994292dda85dc8",
+    "S-CA_sealed_levels.csv": "9693ca4a240ec31ff0ccf4438627423f78e07a1e26d7d5224fb4428988f2ff20",
+    "S-CA_sealed_masks.parquet": "edc5af06bfae92eb3c3c5c90848298a7dac957c42b38de9687f522e5009f4ee7",
+    "S-CA_sim_scores.parquet": "056b0f53ba23156c26bfb2d5ae90515e6316fcdd33bef7ce55ca269bf2de4880",
+    "sim_test_manifest.csv": "20554cbeb9ecb74ac8f3dd3ffabbf3a62b96db58ca532750e9210c25ac7b1a1f",
+    "sim_test_manifest_phase_s_order.csv": "f59cdf694e2767d0fc80bdeb98fecfe8848de19bde814edac2d8934d29544961",
+    "summary_levels.csv": "7faccb594c6af3e4fc95412cd5598a66db7c332a5c2a63abfab94efa4c1b4e51",
+    "summary_masks.csv": "7c41b45f4f7a1e9bee4b5a9267ef3fba957f8199d341375aef59f7c9b693a37a",
+    "summary_sim.csv": "33162c4413bad2075899cceef4a63dabfd78e486e78e31ec25622d275bb2d6df"
+  },
+  "analysis_type": "post hoc (REV1), no model selection on sealed data",
+  "results": {
+    "models": [
+      "S-CA",
+      "S-B",
+      "LC",
+      "PA",
+      "IMP"
+    ],
+    "sim_test_samples": 600,
+    "sealed_phantoms": 21,
+    "canonical_masks": 168,
+    "imputation_train_samples": 20000,
+    "imputation_ridge": 3.503631609712194e-08,
+    "replay_max_diff": 1.1102230246251565e-16,
+    "summary": {
+      "sim": {
+        "S-CA": 0.7509166258578253,
+        "S-B": 0.75583109612249,
+        "LC": 0.3165405632834972,
+        "PA": 0.7347000446206627,
+        "IMP": 0.817838726285454
+      },
+      "levels": {
+        "S-CA": 0.5552403064703382,
+        "S-B": 0.48225651627208643,
+        "LC": 0.5250073812103366,
+        "PA": 0.4890865320797661,
+        "IMP": 0.4080521769603331
+      },
+      "masks": {
+        "S-CA": 0.5520418952977226,
+        "S-B": 0.5013767557442201,
+        "LC": 0.253168965418955,
+        "PA": 0.501924027510539,
+        "IMP": 0.44140716343078074
+      }
+    },
+    "paired_bootstrap": [
+      {
+        "dataset": "levels",
+        "contrast": "S-CA minus LC",
+        "n_phantoms": 21,
+        "n_masks": 1,
+        "delta_ktc": 0.030232925260001552,
+        "ci95_low": -0.03372224252729585,
+        "ci95_high": 0.10434056073097836,
+        "resamples": 10000,
+        "resample_unit": "phantom"
+      },
+      {
+        "dataset": "levels",
+        "contrast": "S-CA minus PA",
+        "n_phantoms": 21,
+        "n_masks": 1,
+        "delta_ktc": 0.06615377439057217,
+        "ci95_low": 0.023544020331097,
+        "ci95_high": 0.13067580409237708,
+        "resamples": 10000,
+        "resample_unit": "phantom"
+      },
+      {
+        "dataset": "levels",
+        "contrast": "S-CA minus IMP",
+        "n_phantoms": 21,
+        "n_masks": 1,
+        "delta_ktc": 0.14718812951000512,
+        "ci95_low": 0.07060389598804627,
+        "ci95_high": 0.23331830534270762,
+        "resamples": 10000,
+        "resample_unit": "phantom"
+      },
+      {
+        "dataset": "masks",
+        "contrast": "S-CA minus LC",
+        "n_phantoms": 21,
+        "n_masks": 168,
+        "delta_ktc": 0.29887292987876773,
+        "ci95_low": 0.2082382659888839,
+        "ci95_high": 0.3893706960998538,
+        "resamples": 10000,
+        "resample_unit": "phantom"
+      },
+      {
+        "dataset": "masks",
+        "contrast": "S-CA minus PA",
+        "n_phantoms": 21,
+        "n_masks": 168,
+        "delta_ktc": 0.05011786778718376,
+        "ci95_low": 0.026369628731842225,
+        "ci95_high": 0.07633707266476365,
+        "resamples": 10000,
+        "resample_unit": "phantom"
+      },
+      {
+        "dataset": "masks",
+        "contrast": "S-CA minus IMP",
+        "n_phantoms": 21,
+        "n_masks": 168,
+        "delta_ktc": 0.11063473186694192,
+        "ci95_low": 0.06290451382394117,
+        "ci95_high": 0.15975442345448973,
+        "resamples": 10000,
+        "resample_unit": "phantom"
+      }
+    ],
+    "note": "S-B frozen replay uses original S-B R1; new E3 arms use S-CA R1"
+  },
+  "end_utc": "2026-11-17T20:01:22.657905+00:00"
+}

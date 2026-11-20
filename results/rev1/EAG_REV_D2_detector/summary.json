@@ -1,0 +1,548 @@
+{
+  "threshold_T": 10.635278258485098,
+  "training_samples": 500,
+  "test_samples": 200,
+  "severities": [
+    0.01,
+    1
+  ],
+  "candidate_electrodes": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11,
+    13,
+    15,
+    17,
+    19,
+    21,
+    23,
+    25,
+    27,
+    29,
+    31
+  ],
+  "n_oncurrent_channels": 284,
+  "n_condition_E_model_scores": 800,
+  "b_replay_max_abs_diff": 1.1102230246251565e-16,
+  "detection": [
+    {
+      "severity": "1",
+      "role": "current",
+      "n_samples": 95,
+      "flag_rate": 0.9578947368421052,
+      "correct_localisation_rate": 0.9578947368421052,
+      "correct_given_flag_rate": 1.0,
+      "n_flagged": 91,
+      "n_correct": 91,
+      "clean_false_alarm_rate": 0.0
+    },
+    {
+      "severity": "1",
+      "role": "measuring_only",
+      "n_samples": 105,
+      "flag_rate": 0.009523809523809525,
+      "correct_localisation_rate": 0.0,
+      "correct_given_flag_rate": 0.0,
+      "n_flagged": 1,
+      "n_correct": 0,
+      "clean_false_alarm_rate": 0.009523809523809525
+    },
+    {
+      "severity": "1e-2",
+      "role": "current",
+      "n_samples": 95,
+      "flag_rate": 0.7894736842105263,
+      "correct_localisation_rate": 0.7894736842105263,
+      "correct_given_flag_rate": 1.0,
+      "n_flagged": 75,
+      "n_correct": 75,
+      "clean_false_alarm_rate": 0.0
+    },
+    {
+      "severity": "1e-2",
+      "role": "measuring_only",
+      "n_samples": 105,
+      "flag_rate": 0.009523809523809525,
+      "correct_localisation_rate": 0.0,
+      "correct_given_flag_rate": 0.0,
+      "n_flagged": 1,
+      "n_correct": 0,
+      "clean_false_alarm_rate": 0.009523809523809525
+    }
+  ],
+  "mean_ktc": [
+    {
+      "model": "S-CA",
+      "severity": "1",
+      "role": "current",
+      "condition": "A",
+      "mean_ktc": 0.8575159732518733,
+      "n_samples": 95
+    },
+    {
+      "model": "S-CA",
+      "severity": "1",
+      "role": "current",
+      "condition": "B",
+      "mean_ktc": 0.22909861291016304,
+      "n_samples": 95
+    },
+    {
+      "model": "S-CA",
+      "severity": "1",
+      "role": "current",
+      "condition": "C",
+      "mean_ktc": 0.843555972996215,
+      "n_samples": 95
+    },
+    {
+      "model": "S-CA",
+      "severity": "1",
+      "role": "current",
+      "condition": "E",
+      "mean_ktc": 0.8231280691636375,
+      "n_samples": 95
+    },
+    {
+      "model": "S-CA",
+      "severity": "1",
+      "role": "measuring_only",
+      "condition": "A",
+      "mean_ktc": 0.8487260942327015,
+      "n_samples": 105
+    },
+    {
+      "model": "S-CA",
+      "severity": "1",
+      "role": "measuring_only",
+      "condition": "B",
+      "mean_ktc": 0.8423743372352721,
+      "n_samples": 105
+    },
+    {
+      "model": "S-CA",
+      "severity": "1",
+      "role": "measuring_only",
+      "condition": "C",
+      "mean_ktc": 0.8427378797827788,
+      "n_samples": 105
+    },
+    {
+      "model": "S-CA",
+      "severity": "1",
+      "role": "measuring_only",
+      "condition": "E",
+      "mean_ktc": 0.8421769907467599,
+      "n_samples": 105
+    },
+    {
+      "model": "S-CA",
+      "severity": "1e-2",
+      "role": "current",
+      "condition": "A",
+      "mean_ktc": 0.8575159732518733,
+      "n_samples": 95
+    },
+    {
+      "model": "S-CA",
+      "severity": "1e-2",
+      "role": "current",
+      "condition": "B",
+      "mean_ktc": 0.851667645701706,
+      "n_samples": 95
+    },
+    {
+      "model": "S-CA",
+      "severity": "1e-2",
+      "role": "current",
+      "condition": "C",
+      "mean_ktc": 0.8441908087304401,
+      "n_samples": 95
+    },
+    {
+      "model": "S-CA",
+      "severity": "1e-2",
+      "role": "current",
+      "condition": "E",
+      "mean_ktc": 0.8489218081771648,
+      "n_samples": 95
+    },
+    {
+      "model": "S-CA",
+      "severity": "1e-2",
+      "role": "measuring_only",
+      "condition": "A",
+      "mean_ktc": 0.8487260942327015,
+      "n_samples": 105
+    },
+    {
+      "model": "S-CA",
+      "severity": "1e-2",
+      "role": "measuring_only",
+      "condition": "B",
+      "mean_ktc": 0.8474959407495982,
+      "n_samples": 105
+    },
+    {
+      "model": "S-CA",
+      "severity": "1e-2",
+      "role": "measuring_only",
+      "condition": "C",
+      "mean_ktc": 0.8451108913585074,
+      "n_samples": 105
+    },
+    {
+      "model": "S-CA",
+      "severity": "1e-2",
+      "role": "measuring_only",
+      "condition": "E",
+      "mean_ktc": 0.8472833428686402,
+      "n_samples": 105
+    },
+    {
+      "model": "classical",
+      "severity": "1",
+      "role": "current",
+      "condition": "A",
+      "mean_ktc": 0.6033402461235187,
+      "n_samples": 95
+    },
+    {
+      "model": "classical",
+      "severity": "1",
+      "role": "current",
+      "condition": "B",
+      "mean_ktc": 0.09402785711430993,
+      "n_samples": 95
+    },
+    {
+      "model": "classical",
+      "severity": "1",
+      "role": "current",
+      "condition": "C",
+      "mean_ktc": 0.599079429825642,
+      "n_samples": 95
+    },
+    {
+      "model": "classical",
+      "severity": "1",
+      "role": "current",
+      "condition": "E",
+      "mean_ktc": 0.584953556642103,
+      "n_samples": 95
+    },
+    {
+      "model": "classical",
+      "severity": "1",
+      "role": "measuring_only",
+      "condition": "A",
+      "mean_ktc": 0.6034501783846838,
+      "n_samples": 105
+    },
+    {
+      "model": "classical",
+      "severity": "1",
+      "role": "measuring_only",
+      "condition": "B",
+      "mean_ktc": 0.6032794879722498,
+      "n_samples": 105
+    },
+    {
+      "model": "classical",
+      "severity": "1",
+      "role": "measuring_only",
+      "condition": "C",
+      "mean_ktc": 0.5984671084074827,
+      "n_samples": 105
+    },
+    {
+      "model": "classical",
+      "severity": "1",
+      "role": "measuring_only",
+      "condition": "E",
+      "mean_ktc": 0.6031066529181524,
+      "n_samples": 105
+    },
+    {
+      "model": "classical",
+      "severity": "1e-2",
+      "role": "current",
+      "condition": "A",
+      "mean_ktc": 0.6033402461235187,
+      "n_samples": 95
+    },
+    {
+      "model": "classical",
+      "severity": "1e-2",
+      "role": "current",
+      "condition": "B",
+      "mean_ktc": 0.6017467021421004,
+      "n_samples": 95
+    },
+    {
+      "model": "classical",
+      "severity": "1e-2",
+      "role": "current",
+      "condition": "C",
+      "mean_ktc": 0.5988248605187275,
+      "n_samples": 95
+    },
+    {
+      "model": "classical",
+      "severity": "1e-2",
+      "role": "current",
+      "condition": "E",
+      "mean_ktc": 0.6011616505113527,
+      "n_samples": 95
+    },
+    {
+      "model": "classical",
+      "severity": "1e-2",
+      "role": "measuring_only",
+      "condition": "A",
+      "mean_ktc": 0.6034501783846838,
+      "n_samples": 105
+    },
+    {
+      "model": "classical",
+      "severity": "1e-2",
+      "role": "measuring_only",
+      "condition": "B",
+      "mean_ktc": 0.6035566082996637,
+      "n_samples": 105
+    },
+    {
+      "model": "classical",
+      "severity": "1e-2",
+      "role": "measuring_only",
+      "condition": "C",
+      "mean_ktc": 0.5983499468149239,
+      "n_samples": 105
+    },
+    {
+      "model": "classical",
+      "severity": "1e-2",
+      "role": "measuring_only",
+      "condition": "E",
+      "mean_ktc": 0.6033773107979753,
+      "n_samples": 105
+    }
+  ],
+  "paired_sample_bootstrap": [
+    {
+      "model": "S-CA",
+      "severity": "1",
+      "role": "current",
+      "contrast": "E-B",
+      "delta_ktc": 0.5940294562534744,
+      "ci95_low": 0.550098475935973,
+      "ci95_high": 0.6369963395369828,
+      "n_samples": 95,
+      "resamples": 10000,
+      "resample_unit": "paired_sim_sample"
+    },
+    {
+      "model": "S-CA",
+      "severity": "1",
+      "role": "current",
+      "contrast": "E-C",
+      "delta_ktc": -0.020427903832577487,
+      "ci95_low": -0.042221803835716415,
+      "ci95_high": -0.0038684353124295895,
+      "n_samples": 95,
+      "resamples": 10000,
+      "resample_unit": "paired_sim_sample"
+    },
+    {
+      "model": "S-CA",
+      "severity": "1",
+      "role": "measuring_only",
+      "contrast": "E-B",
+      "delta_ktc": -0.00019734648851217236,
+      "ci95_low": -0.000592039465536517,
+      "ci95_high": 0.0,
+      "n_samples": 105,
+      "resamples": 10000,
+      "resample_unit": "paired_sim_sample"
+    },
+    {
+      "model": "S-CA",
+      "severity": "1",
+      "role": "measuring_only",
+      "contrast": "E-C",
+      "delta_ktc": -0.0005608890360190151,
+      "ci95_low": -0.004926312608688922,
+      "ci95_high": 0.004298721872896023,
+      "n_samples": 105,
+      "resamples": 10000,
+      "resample_unit": "paired_sim_sample"
+    },
+    {
+      "model": "S-CA",
+      "severity": "1e-2",
+      "role": "current",
+      "contrast": "E-B",
+      "delta_ktc": -0.002745837524541283,
+      "ci95_low": -0.007058216191478929,
+      "ci95_high": 0.0020846792320473075,
+      "n_samples": 95,
+      "resamples": 10000,
+      "resample_unit": "paired_sim_sample"
+    },
+    {
+      "model": "S-CA",
+      "severity": "1e-2",
+      "role": "current",
+      "contrast": "E-C",
+      "delta_ktc": 0.004730999446724706,
+      "ci95_low": 0.0024247693483204795,
+      "ci95_high": 0.0073188672622164766,
+      "n_samples": 95,
+      "resamples": 10000,
+      "resample_unit": "paired_sim_sample"
+    },
+    {
+      "model": "S-CA",
+      "severity": "1e-2",
+      "role": "measuring_only",
+      "contrast": "E-B",
+      "delta_ktc": -0.00021259788095803888,
+      "ci95_low": -0.0006377936428741167,
+      "ci95_high": 0.0,
+      "n_samples": 105,
+      "resamples": 10000,
+      "resample_unit": "paired_sim_sample"
+    },
+    {
+      "model": "S-CA",
+      "severity": "1e-2",
+      "role": "measuring_only",
+      "contrast": "E-C",
+      "delta_ktc": 0.0021724515101327374,
+      "ci95_low": 8.712596789968537e-05,
+      "ci95_high": 0.004335240247790922,
+      "n_samples": 105,
+      "resamples": 10000,
+      "resample_unit": "paired_sim_sample"
+    },
+    {
+      "model": "classical",
+      "severity": "1",
+      "role": "current",
+      "contrast": "E-B",
+      "delta_ktc": 0.4909256995277931,
+      "ci95_low": 0.44851039938083576,
+      "ci95_high": 0.5320031360128302,
+      "n_samples": 95,
+      "resamples": 10000,
+      "resample_unit": "paired_sim_sample"
+    },
+    {
+      "model": "classical",
+      "severity": "1",
+      "role": "current",
+      "contrast": "E-C",
+      "delta_ktc": -0.014125873183538865,
+      "ci95_low": -0.03281321708120674,
+      "ci95_high": -0.0011605180752186082,
+      "n_samples": 95,
+      "resamples": 10000,
+      "resample_unit": "paired_sim_sample"
+    },
+    {
+      "model": "classical",
+      "severity": "1",
+      "role": "measuring_only",
+      "contrast": "E-B",
+      "delta_ktc": -0.00017283505409759547,
+      "ci95_low": -0.0005185051622927864,
+      "ci95_high": 0.0,
+      "n_samples": 105,
+      "resamples": 10000,
+      "resample_unit": "paired_sim_sample"
+    },
+    {
+      "model": "classical",
+      "severity": "1",
+      "role": "measuring_only",
+      "contrast": "E-C",
+      "delta_ktc": 0.004639544510669582,
+      "ci95_low": 0.0012479115570419193,
+      "ci95_high": 0.009366909411664097,
+      "n_samples": 105,
+      "resamples": 10000,
+      "resample_unit": "paired_sim_sample"
+    },
+    {
+      "model": "classical",
+      "severity": "1e-2",
+      "role": "current",
+      "contrast": "E-B",
+      "delta_ktc": -0.00058505163074759,
+      "ci95_low": -0.010429077180630228,
+      "ci95_high": 0.012130651413745414,
+      "n_samples": 95,
+      "resamples": 10000,
+      "resample_unit": "paired_sim_sample"
+    },
+    {
+      "model": "classical",
+      "severity": "1e-2",
+      "role": "current",
+      "contrast": "E-C",
+      "delta_ktc": 0.0023367899926252603,
+      "ci95_low": 0.0007401912471478053,
+      "ci95_high": 0.004205189218771737,
+      "n_samples": 95,
+      "resamples": 10000,
+      "resample_unit": "paired_sim_sample"
+    },
+    {
+      "model": "classical",
+      "severity": "1e-2",
+      "role": "measuring_only",
+      "contrast": "E-B",
+      "delta_ktc": -0.00017929750168846426,
+      "ci95_low": -0.0005378925050653928,
+      "ci95_high": 0.0,
+      "n_samples": 105,
+      "resamples": 10000,
+      "resample_unit": "paired_sim_sample"
+    },
+    {
+      "model": "classical",
+      "severity": "1e-2",
+      "role": "measuring_only",
+      "contrast": "E-C",
+      "delta_ktc": 0.005027363983051351,
+      "ci95_low": 0.0016458800747828455,
+      "ci95_high": 0.0098280818443767,
+      "n_samples": 105,
+      "resamples": 10000,
+      "resample_unit": "paired_sim_sample"
+    }
+  ],
+  "detector_training_from": "V2 clean full data 1..500",
+  "analysis_type": "post hoc (REV1), no model selection on sealed data",
+  "model_inference": "S-CA: CUDA AMP float16 batch32; B replay strict < 1e-9",
+  "amendment": "REV1-D2 Protocol Amendment A1 APPROVED 2026-11-18",
+  "inference_device": "NVIDIA GeForce RTX 3090",
+  "torch_version": "2.11.0+cu128",
+  "torch_cuda_version": "12.8",
+  "cuda_precision": "torch.autocast(cuda, torch.float16)",
+  "batch_size": 32,
+  "cpu_stages": [
+    "detector",
+    "FEM",
+    "Classical",
+    "FastKTC",
+    "bootstrap",
+    "report"
+  ],
+  "cudnn_deterministic": true,
+  "cudnn_benchmark": false,
+  "noise_protocol": "REV1-D E4: no additive noise"
+}

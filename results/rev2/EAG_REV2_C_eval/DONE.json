@@ -1,0 +1,12 @@
+{
+  "n_models": 4,
+  "output_sha256": {
+    "model_summary.csv": "b9c3ef2807fb38ee9290da681229c23f05aecab4bc715d57a99e6251667ea2d0",
+    "paired_bootstrap_95.csv": "7f16e69edaadb8cc390c19c3523276c5c46dd2e58c24275d072fb13218516ae3",
+    "provenance.json": "99922506d4376df0f53e217a40fc28ba3fc559669afe8d6e921a99ee226483f5",
+    "scores_all.csv": "d6ff9c409eb2728a855555311dff239ff39eaf4bd8d0445c1fbf6e7d720f8e7f",
+    "training_summary.csv": "a8b084d19dea3f530760acb1d7fec87a5ca105958d5ff55ba6aeedbbb7921c15"
+  },
+  "score_rows": 424494,
+  "status": "COMPLETE"
+}

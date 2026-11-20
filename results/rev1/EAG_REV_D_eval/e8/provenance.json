@@ -1,0 +1,39 @@
+{
+  "run_name": "EAG_REV_D_eval",
+  "part": "e8",
+  "status": "COMPLETE",
+  "script_sha256": "c55b8a5cc162f6344faee8336bea2c50fc1fd52732a597959093dc3c97a9b0d6",
+  "output_sha256": {
+    "gallery.png": "387a8a060cabdfff69815bed3b8b68a95c3859296306a884829dcad67fbef603",
+    "gallery_data.npz": "f40c437f65a6d29c282349f3be1df124fe8c2d40ff9e177da45e6ab7952d91ba",
+    "gallery_selection.csv": "aff48e610db7749f3f163b52fad25d4b20eab9733ead2c302a5e20a8c7f01f97"
+  },
+  "analysis_type": "post hoc (REV1), no model selection on sealed data",
+  "results": {
+    "gallery_rows": 11,
+    "columns": [
+      "GT",
+      "classical",
+      "S-B_s42",
+      "S-CA_s42"
+    ],
+    "keys": [
+      "L1_P1",
+      "L2_P1",
+      "L3_P1",
+      "L4_P1",
+      "L5_P1",
+      "L6_P1",
+      "L7_P1",
+      "L1_P3",
+      "L7_P1",
+      "L1_P1_D_k6_M093",
+      "L1_P1_P_k6_M097"
+    ],
+    "worst_classical_level5to7": "L7_P1",
+    "D_k6_mask": "M093",
+    "P_k6_mask": "M097",
+    "new_inference": false
+  },
+  "end_utc": "2026-11-17T08:28:16.031660+00:00"
+}

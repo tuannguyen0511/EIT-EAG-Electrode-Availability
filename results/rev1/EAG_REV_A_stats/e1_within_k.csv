@@ -1,0 +1,2 @@
+within_k_rho,within_k_ci_low,within_k_ci_high,partial_rho,partial_ci_low,partial_ci_high,rho_negative_k_real,rho_negative_k_sim,resamples,bootstrap_seed,cluster_unit
+0.3739912601646965,0.1962100111309223,0.4674358683665372,0.466132045721051,0.1387017035634586,0.5433428615773793,0.8931214215943685,0.9489133447448468,2000,42,"sealed (level,phantom)"

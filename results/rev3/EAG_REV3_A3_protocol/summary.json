@@ -1,0 +1,422 @@
+{
+  "baseline_reference": "04_runs/EAG_REV_A_oed",
+  "comparison": [
+    {
+      "computed_max": 33.498018103196955,
+      "computed_min": 15.494307225937519,
+      "group": "injecting_single",
+      "reference_matches_1pct": false,
+      "reference_note": "E10 frozen REV1 reference; sigma setting may differ from S04 default",
+      "reference_rev1_max": 37.48179493147836,
+      "reference_rev1_min": 17.88384589397174
+    },
+    {
+      "computed_max": 10.568171086153598,
+      "computed_min": 3.87733370461865,
+      "group": "measuring_single",
+      "reference_matches_1pct": false,
+      "reference_note": "E10 frozen REV1 reference; sigma setting may differ from S04 default",
+      "reference_rev1_max": 11.86327712204002,
+      "reference_rev1_min": 4.479300707982475
+    },
+    {
+      "computed_max": 37.74975793389967,
+      "computed_min": 17.614987072447548,
+      "group": "adjacent_pair",
+      "reference_matches_1pct": false,
+      "reference_note": "E10 frozen REV1 reference; sigma setting may differ from S04 default",
+      "reference_rev1_max": 42.33552692925514,
+      "reference_rev1_min": 20.38371359080702
+    }
+  ],
+  "degree_76_pair_equal_impossible": "2*76/16=9.5 (not an integer)",
+  "director_fig1_text_ranges": {
+    "adjacent_pair": [
+      3.8,
+      10.4
+    ],
+    "injecting_single": [
+      30.6,
+      33.2
+    ],
+    "measuring_single": [
+      15.2,
+      17.3
+    ]
+  },
+  "loss_summary": [
+    {
+      "OED_D_loss_max": 33.498018103196955,
+      "OED_D_loss_min": 15.494307225937519,
+      "failure_type": "injecting_single",
+      "protocol": "K",
+      "worst_case_loss_pct_total_info": 7.811625224619601
+    },
+    {
+      "OED_D_loss_max": 10.568171086153598,
+      "OED_D_loss_min": 3.87733370461865,
+      "failure_type": "measuring_single",
+      "protocol": "K",
+      "worst_case_loss_pct_total_info": 2.4644619744478016
+    },
+    {
+      "OED_D_loss_max": 37.74975793389967,
+      "OED_D_loss_min": 17.614987072447548,
+      "failure_type": "adjacent_pair",
+      "protocol": "K",
+      "worst_case_loss_pct_total_info": 8.803116661746369
+    },
+    {
+      "OED_D_loss_max": 20.83080179728131,
+      "OED_D_loss_min": 17.65983801339462,
+      "failure_type": "injecting_single",
+      "protocol": "R",
+      "worst_case_loss_pct_total_info": 4.849121110063743
+    },
+    {
+      "OED_D_loss_max": 10.296856009699695,
+      "OED_D_loss_min": 3.6801198555986048,
+      "failure_type": "measuring_single",
+      "protocol": "R",
+      "worst_case_loss_pct_total_info": 2.396964952661501
+    },
+    {
+      "OED_D_loss_max": 28.30458904990519,
+      "OED_D_loss_min": 20.53664252145245,
+      "failure_type": "adjacent_pair",
+      "protocol": "R",
+      "worst_case_loss_pct_total_info": 6.5889148967606
+    }
+  ],
+  "numerical_backend": "GPU float64 Cholesky; source Jacobian CPU",
+  "protocol_R_exact_pairs": [
+    [
+      1,
+      3
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      5,
+      7
+    ],
+    [
+      7,
+      9
+    ],
+    [
+      9,
+      11
+    ],
+    [
+      11,
+      13
+    ],
+    [
+      13,
+      15
+    ],
+    [
+      15,
+      17
+    ],
+    [
+      17,
+      19
+    ],
+    [
+      19,
+      21
+    ],
+    [
+      21,
+      23
+    ],
+    [
+      23,
+      25
+    ],
+    [
+      25,
+      27
+    ],
+    [
+      27,
+      29
+    ],
+    [
+      29,
+      31
+    ],
+    [
+      31,
+      1
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      3,
+      7
+    ],
+    [
+      5,
+      9
+    ],
+    [
+      7,
+      11
+    ],
+    [
+      9,
+      13
+    ],
+    [
+      11,
+      15
+    ],
+    [
+      13,
+      17
+    ],
+    [
+      15,
+      19
+    ],
+    [
+      17,
+      21
+    ],
+    [
+      19,
+      23
+    ],
+    [
+      21,
+      25
+    ],
+    [
+      23,
+      27
+    ],
+    [
+      25,
+      29
+    ],
+    [
+      27,
+      31
+    ],
+    [
+      29,
+      1
+    ],
+    [
+      31,
+      3
+    ],
+    [
+      1,
+      7
+    ],
+    [
+      3,
+      9
+    ],
+    [
+      5,
+      11
+    ],
+    [
+      7,
+      13
+    ],
+    [
+      9,
+      15
+    ],
+    [
+      11,
+      17
+    ],
+    [
+      13,
+      19
+    ],
+    [
+      15,
+      21
+    ],
+    [
+      17,
+      23
+    ],
+    [
+      19,
+      25
+    ],
+    [
+      21,
+      27
+    ],
+    [
+      23,
+      29
+    ],
+    [
+      25,
+      31
+    ],
+    [
+      27,
+      1
+    ],
+    [
+      29,
+      3
+    ],
+    [
+      31,
+      5
+    ],
+    [
+      1,
+      9
+    ],
+    [
+      3,
+      11
+    ],
+    [
+      5,
+      13
+    ],
+    [
+      7,
+      15
+    ],
+    [
+      9,
+      17
+    ],
+    [
+      11,
+      19
+    ],
+    [
+      13,
+      21
+    ],
+    [
+      15,
+      23
+    ],
+    [
+      17,
+      25
+    ],
+    [
+      19,
+      27
+    ],
+    [
+      21,
+      29
+    ],
+    [
+      23,
+      31
+    ],
+    [
+      25,
+      1
+    ],
+    [
+      27,
+      3
+    ],
+    [
+      29,
+      5
+    ],
+    [
+      31,
+      7
+    ],
+    [
+      1,
+      17
+    ],
+    [
+      3,
+      19
+    ],
+    [
+      5,
+      21
+    ],
+    [
+      7,
+      23
+    ],
+    [
+      9,
+      25
+    ],
+    [
+      11,
+      27
+    ],
+    [
+      13,
+      29
+    ],
+    [
+      15,
+      31
+    ],
+    [
+      1,
+      13
+    ],
+    [
+      9,
+      21
+    ],
+    [
+      17,
+      29
+    ],
+    [
+      25,
+      5
+    ]
+  ],
+  "protocols": [
+    {
+      "full_logdet_precision": 32100.22063910209,
+      "injection_max": 20,
+      "injection_min": 6,
+      "n_patterns": 76,
+      "number_of_injecting_electrodes": 16,
+      "prior_logdet_precision": 31671.39799157386,
+      "protocol": "K",
+      "total_information_logdet_gain": 428.82264752823176,
+      "uniform_injection_degree_possible": false
+    },
+    {
+      "full_logdet_precision": 32100.9769054527,
+      "injection_max": 10,
+      "injection_min": 9,
+      "n_patterns": 76,
+      "number_of_injecting_electrodes": 16,
+      "prior_logdet_precision": 31671.39799157386,
+      "protocol": "R",
+      "total_information_logdet_gain": 429.57891387883865,
+      "uniform_injection_degree_possible": false
+    }
+  ]
+}

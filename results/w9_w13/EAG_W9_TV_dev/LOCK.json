@@ -1,0 +1,18 @@
+{
+ "lam": 100000.0,
+ "beta": 1.0,
+ "max_iterations": 20,
+ "tolerance": 0.001,
+ "dev_score_N0": 0.6700245206886649,
+ "dev_score_linearized_reference": 0.6345241399947447,
+ "selection": "highest mean N0 KTC score, 4 training phantoms x 7 level masks; used for N0, N1, all levels and masks",
+ "changes_to_prompt": [
+  "TV acts on log conductivity, so conductive and resistive contrasts are treated alike",
+  "segmentation of log(sigma/sigma0)",
+  "7 weights instead of 5 so that the optimum is inside the grid",
+  "sparse direct forward solution on the CPU, Jacobian and normal equations on the GPU"
+ ],
+ "sha256_50": "128f40be13a6f39288f9ed780b691b3045f9586e14195c2e0eb1ef3ba45a6f81",
+ "sha256_51": "402662843745b50c4595e53248e41e3190d2fdef2a9592470c2bc46f820f036b",
+ "utc": "2026-12-14T12:57:33.460743+00:00"
+}

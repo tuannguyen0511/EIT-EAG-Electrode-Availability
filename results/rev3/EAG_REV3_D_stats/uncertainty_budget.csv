@@ -1,0 +1,9 @@
+component,type,u,u_sensitivity,n,source,status
+phantom_sampling,A,,,0,"C N0, stratified bootstrap",missing
+training_seeds,A,,,0,"C N0, 3 seed means",missing
+ground_truth,B,0.006985421550742162,,17,A3 17 GT perturbations,available
+gain_N0_N1,B,,,0,C paired N0/N1 (3 seeds),missing
+gain_bias,B,,,0,A2 bias propagated to score,missing
+calibration,A,,,0,4 development R1 leave-one-out,missing
+repeatability_primary,A,,,0,"A1 sigma_absolute, 200 target-frame perturbations",missing
+mask_knowledge,N/A,,,0,levels,not applicable

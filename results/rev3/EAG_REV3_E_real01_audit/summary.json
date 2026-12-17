@@ -1,0 +1,107 @@
+{
+  "status": "REV3_E_PASS",
+  "analysis_type": "post hoc (REV3), no model selection on sealed data",
+  "x1_protocol": {
+    "n_electrodes": 16,
+    "n_injections": 16,
+    "n_measurements_per_pattern": 13,
+    "total_channels": 208,
+    "injection_pairs": [
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        9,
+        8
+      ],
+      [
+        10,
+        9
+      ],
+      [
+        11,
+        10
+      ],
+      [
+        12,
+        11
+      ],
+      [
+        13,
+        12
+      ],
+      [
+        14,
+        13
+      ],
+      [
+        15,
+        14
+      ],
+      [
+        16,
+        15
+      ],
+      [
+        1,
+        16
+      ]
+    ],
+    "sink1_count": 1,
+    "common_sink1_complete": false,
+    "voltage_order": "injection-major: 16 x 13; no_meas_current; no_rotate_meas"
+  },
+  "datasets": {
+    "REAL01": {
+      "cases": 22,
+      "n_voltage_208_cases": 22,
+      "n_cases_with_explicit_injection_pairs": 0,
+      "n_complete_sink1_cases": 0,
+      "n_cases_with_dimcompatible_sink1_voltage": 0,
+      "decoded_examples": [],
+      "common_sink_evidence": []
+    },
+    "REAL02": {
+      "cases": 79,
+      "n_voltage_208_cases": 79,
+      "n_cases_with_explicit_injection_pairs": 0,
+      "n_complete_sink1_cases": 0,
+      "n_cases_with_dimcompatible_sink1_voltage": 0,
+      "decoded_examples": [],
+      "common_sink_evidence": []
+    }
+  },
+  "n_field_rows": 3966,
+  "n_candidate_rows": 518,
+  "n_voltage_checks": 101,
+  "conclusion": "No complete E2–E16 → E1 common-sink injection family was identified in the audited REAL01/REAL02 case fields. The only explicitly verified X1/X2 protocol is 16 adjacent current patterns × 13 adjacent voltage measurements (208 channels), not a common-sink protocol. Therefore a second-protocol common-sink test is not supported by the audited stored evidence. This does not exclude additional, unprovided acquisition files.",
+  "real01_cases_23_35_accessed": false,
+  "sealed_accessed": false,
+  "training": false,
+  "scoring": false
+}

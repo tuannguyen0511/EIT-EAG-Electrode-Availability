@@ -1,0 +1,2 @@
+n,min_bias,max_bias,mean_bias,sd_bias,unit
+21,0.040325370196352406,0.11347655983348703,0.07166308835594448,0.015947103261487763,"dimensionless voltage gain, NOT KTC uncertainty"

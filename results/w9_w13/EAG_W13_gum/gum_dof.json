@@ -1,0 +1,51 @@
+{
+ "independent": {
+  "u_c": 0.059596895892319764,
+  "nu_eff": 27.80953567213724,
+  "k95": 2.049039370919023,
+  "U": 0.1221163860679254
+ },
+ "gain rows fully correlated": {
+  "u_c": 0.06318330475687386,
+  "nu_eff": 35.13245735816198,
+  "k95": 2.0298343564004147,
+  "U": 0.1282516427464203
+ },
+ "without gain offset": {
+  "u_c": 0.05684522847170201,
+  "nu_eff": 23.018405828207545,
+  "k95": 2.0685660850506333,
+  "U": 0.11758811171351742
+ },
+ "components": {
+  "phantom sampling": [
+   0.0475,
+   20
+  ],
+  "calibration a,b": [
+   0.0278,
+   3
+  ],
+  "uncorrected gain offset": [
+   0.0179,
+   null
+  ],
+  "gain handling": [
+   0.0123,
+   null
+  ],
+  "ground truth": [
+   0.007,
+   null
+  ],
+  "training seed": [
+   0.0014,
+   2
+  ],
+  "repeatability": [
+   0.0002,
+   199
+  ]
+ },
+ "script_sha256": "a83d83a1f2c12d1f3047011e0d499f2af8a590b5251e42aad82b7ff1b9dfbf5b"
+}

@@ -1,0 +1,3 @@
+hardware,cpu_model,gpu,torch_version,batch_size,torch_cpu_threads,case,n_repetitions,method,median_seconds,mean_seconds,min_seconds,max_seconds,scope
+PC2,AMD Ryzen 9 9950X 16-Core Processor,NVIDIA GeForce RTX 5090,2.11.0+cu128,1,4,DEV_P1,20,network_CPU_FP32,0.008427449996815994,0.008538735000183807,0.008163499995134771,0.00986910000210628,inference/reconstruction only; R1 preprocessing and model/FEM setup excluded
+PC2,AMD Ryzen 9 9950X 16-Core Processor,NVIDIA GeForce RTX 5090,2.11.0+cu128,1,4,DEV_P1,20,classical_CPU_solve,1.436666800014791,1.591732810002577,1.2907322999963071,2.4047524000052363,inference/reconstruction only; R1 preprocessing and model/FEM setup excluded

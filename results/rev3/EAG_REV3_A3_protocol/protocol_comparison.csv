@@ -1,0 +1,4 @@
+group,computed_min,computed_max,reference_rev1_min,reference_rev1_max,reference_matches_1pct,reference_note
+injecting_single,15.494307225937519,33.498018103196955,17.88384589397174,37.48179493147836,False,E10 frozen REV1 reference; sigma setting may differ from S04 default
+measuring_single,3.87733370461865,10.568171086153598,4.479300707982475,11.86327712204002,False,E10 frozen REV1 reference; sigma setting may differ from S04 default
+adjacent_pair,17.614987072447548,37.74975793389967,20.38371359080702,42.33552692925514,False,E10 frozen REV1 reference; sigma setting may differ from S04 default

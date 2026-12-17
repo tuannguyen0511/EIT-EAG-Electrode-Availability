@@ -1,0 +1,139 @@
+{
+  "status": "COMPLETE",
+  "utc": "2026-12-14T15:37:21.537648+00:00",
+  "script_sha256": "53e5e5ef16a95c01080d8eee27544bc0334ab02d575d5c495444d8b44a93899b",
+  "frozen_sources": {
+    "52_w9_own_tank.py": "0a0711682d452ef4a96f982417820326a9cb4a1c42c5dd14b0b1c4ae48969916",
+    "61_w9_real02.py": "31b8d9484d89ff8c630f24db8410b5a8768321f5a82f1944543418bb1a62bf3f",
+    "64_w9_net16_train.py": "5a39521e61a21e270a382b0679d8146f5ea62cfebd68519e7cfcb710440d2ed6",
+    "65_w9_net16_eval.py": "db6a004fa856b5a2aeaee2e54ed4bc2aa356a8ca73a6f40991a51685273aaaf5"
+  },
+  "data_sha256": "fc0366632d2fc58878da2343ff70e976f70c027b6bc6f3ba8592669ae5867d3e",
+  "scale_sha256": "82cde9e81e742c16512e040b9cf8624fc77996fd73da9401b5932a1e7ca838dc",
+  "networks": {
+    "42": {
+      "seed": 42,
+      "epochs": 60,
+      "best_val": 0.03496712073683739,
+      "script_sha256": "5a39521e61a21e270a382b0679d8146f5ea62cfebd68519e7cfcb710440d2ed6",
+      "best_sha256": "1c568438d21a82fcbd24a47dcc856d8dc69412274da02334605ab58eaf5dd012",
+      "status": "COMPLETE"
+    },
+    "43": {
+      "seed": 43,
+      "epochs": 60,
+      "best_val": 0.03471336141228676,
+      "script_sha256": "5a39521e61a21e270a382b0679d8146f5ea62cfebd68519e7cfcb710440d2ed6",
+      "best_sha256": "31bdf41694e0d074ca46597d47c69a1175d325dc0473fdef5459988c2ec81164",
+      "status": "COMPLETE"
+    },
+    "44": {
+      "seed": 44,
+      "epochs": 60,
+      "best_val": 0.03471733257174492,
+      "script_sha256": "5a39521e61a21e270a382b0679d8146f5ea62cfebd68519e7cfcb710440d2ed6",
+      "best_sha256": "152d45aac2324341b7f814ed67cd849268f023143f7c3825d6ba246e528157f6",
+      "status": "COMPLETE"
+    }
+  },
+  "scale_used": {
+    "42": {
+      "status": "COMPLETE",
+      "seed": 42,
+      "epochs": 60,
+      "scale_sha256": "82cde9e81e742c16512e040b9cf8624fc77996fd73da9401b5932a1e7ca838dc",
+      "data_sha256": "fc0366632d2fc58878da2343ff70e976f70c027b6bc6f3ba8592669ae5867d3e",
+      "script_sha256": "c9c1a55c7585b7b9ecf89504fa48808c48657a8f21899743226c4963a6a89917",
+      "training_source_sha256": "5a39521e61a21e270a382b0679d8146f5ea62cfebd68519e7cfcb710440d2ed6",
+      "best_sha256": "1c568438d21a82fcbd24a47dcc856d8dc69412274da02334605ab58eaf5dd012",
+      "history_sha256": "75d92685983f81b380469255db079b4e3e79c16a73f494dfaebd51c6c8a44b15",
+      "status_sha256": "3f5c187203111d213276a1d366d36d8c2660580d16a3c94cdadbe7f8c6be65b1",
+      "best_epoch": 60,
+      "best_val_loss": 0.03496712073683739,
+      "dice_conductive": 0.5419639348983765,
+      "dice_resistive": 0.4762934148311615
+    },
+    "43": {
+      "status": "COMPLETE",
+      "seed": 43,
+      "epochs": 60,
+      "scale_sha256": "82cde9e81e742c16512e040b9cf8624fc77996fd73da9401b5932a1e7ca838dc",
+      "data_sha256": "fc0366632d2fc58878da2343ff70e976f70c027b6bc6f3ba8592669ae5867d3e",
+      "script_sha256": "c9c1a55c7585b7b9ecf89504fa48808c48657a8f21899743226c4963a6a89917",
+      "training_source_sha256": "5a39521e61a21e270a382b0679d8146f5ea62cfebd68519e7cfcb710440d2ed6",
+      "best_sha256": "31bdf41694e0d074ca46597d47c69a1175d325dc0473fdef5459988c2ec81164",
+      "history_sha256": "f331c93f8ed68051ab0600d0ee9d910d377cbec9409b4a518b6e58d767671454",
+      "status_sha256": "4b82df90f13fe88aa800cfcef1aaf5f05f7d00758bcb46b7c52489f72394a500",
+      "best_epoch": 60,
+      "best_val_loss": 0.03471336141228676,
+      "dice_conductive": 0.38379180431365967,
+      "dice_resistive": 0.7307475805282593
+    },
+    "44": {
+      "status": "COMPLETE",
+      "seed": 44,
+      "epochs": 60,
+      "scale_sha256": "82cde9e81e742c16512e040b9cf8624fc77996fd73da9401b5932a1e7ca838dc",
+      "data_sha256": "fc0366632d2fc58878da2343ff70e976f70c027b6bc6f3ba8592669ae5867d3e",
+      "script_sha256": "c9c1a55c7585b7b9ecf89504fa48808c48657a8f21899743226c4963a6a89917",
+      "training_source_sha256": "5a39521e61a21e270a382b0679d8146f5ea62cfebd68519e7cfcb710440d2ed6",
+      "best_sha256": "152d45aac2324341b7f814ed67cd849268f023143f7c3825d6ba246e528157f6",
+      "history_sha256": "a709ea11d7500ae134f8218d847932d95bf3ec3e34e1fc20a70c42f43217416b",
+      "status_sha256": "5fce6e6c1cb0096f04829e748514ba285f6ac32213ce2402a1e2e274efdd2aa9",
+      "best_epoch": 59,
+      "best_val_loss": 0.03471733257174492,
+      "dice_conductive": 0.7300331592559814,
+      "dice_resistive": 0.32681336998939514
+    }
+  },
+  "checks": {
+    "train_mean_max_abs": 9.815370738408547e-17,
+    "train_sd_max_abs_error": 1.6431300764452317e-14,
+    "numpy_full_mask_max_abs": 2.776648866387177e-07,
+    "removed_channel_max_abs": 0.0,
+    "numpy_partial_mask_max_abs": 3.219747353178093e-07,
+    "device": "cuda"
+  },
+  "old_runs_unchanged": true,
+  "old_runs_files": 60,
+  "REAL01_cases": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+  ],
+  "paired_bootstrap_seed": 20261214,
+  "paired_bootstrap_replicates": 10000,
+  "one_step_seed_columns": "Repeated deterministic comparator, not independent seeds",
+  "one_step_spearman": "Per-object Spearman then case aggregation; own source 52; open tanks source 61 estimator",
+  "input_diagnostics": "mean_abs_z after clip; mean and max before clip also reported; valid channels only",
+  "output_sha256": {
+    "errors.csv": "ef1d0780d2c4bcc68250f1e97fed468c79c01f4522219d59d2c7296ef2f746fe",
+    "images_full.npz": "12b07cce53a2596fc4b83ec12a8c03323a3961db87a597d1ddc6135369718c04",
+    "input_check.csv": "878857ad5f13e60bcca1a03ba8dc2209405afe5ebc654a723723bac25b457cf9",
+    "new_minus_old.csv": "2e38136554c819aeedab3ed5aaf0859eb839e1d7aa4795094141d4ed1142f439",
+    "new_minus_old_per_case.csv": "aef444dbbd37b258c35f0ff5354285804e351b4c236f92f2a53d8cba4a00d323",
+    "old_runs_after_sha256.json": "08e96caebae684512f25a006dedb5db322e858cce3e939e38bed15608e1cff48",
+    "old_runs_before_sha256.json": "08e96caebae684512f25a006dedb5db322e858cce3e939e38bed15608e1cff48",
+    "summary.csv": "62d3596080d4a0ffcbee178bdbe73286fa1082f0a2f00e17fadaba24d0ce1f73",
+    "training_summary.csv": "20b332b802e2f36ae5856de3adba54cc20c290ea382cd4c3434e4a826040a285"
+  }
+}

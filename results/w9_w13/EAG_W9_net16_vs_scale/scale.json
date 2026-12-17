@@ -1,0 +1,26 @@
+{
+  "status": "COMPLETE",
+  "scale_sha256": "82cde9e81e742c16512e040b9cf8624fc77996fd73da9401b5932a1e7ca838dc",
+  "data_sha256": "fc0366632d2fc58878da2343ff70e976f70c027b6bc6f3ba8592669ae5867d3e",
+  "script_sha256": "c9c1a55c7585b7b9ecf89504fa48808c48657a8f21899743226c4963a6a89917",
+  "frozen_sources": {
+    "52_w9_own_tank.py": "0a0711682d452ef4a96f982417820326a9cb4a1c42c5dd14b0b1c4ae48969916",
+    "61_w9_real02.py": "31b8d9484d89ff8c630f24db8410b5a8768321f5a82f1944543418bb1a62bf3f",
+    "64_w9_net16_train.py": "5a39521e61a21e270a382b0679d8146f5ea62cfebd68519e7cfcb710440d2ed6",
+    "65_w9_net16_eval.py": "db6a004fa856b5a2aeaee2e54ed4bc2aa356a8ca73a6f40991a51685273aaaf5"
+  },
+  "C": 208,
+  "ddof": 0,
+  "clip": 8,
+  "n_train": 50000,
+  "fit_rows": "0:50000 (exclusive upper bound)",
+  "prereg_sha256": "c2093ad9bc9329569787ffdc70f99e0ab9d01dfdd5736c339fc438555b1cb6dd",
+  "checks": {
+    "train_mean_max_abs": 9.815370738408547e-17,
+    "train_sd_max_abs_error": 1.6431300764452317e-14,
+    "numpy_full_mask_max_abs": 2.776648866387177e-07,
+    "removed_channel_max_abs": 0.0,
+    "numpy_partial_mask_max_abs": 3.219747353178093e-07,
+    "device": "cuda"
+  }
+}

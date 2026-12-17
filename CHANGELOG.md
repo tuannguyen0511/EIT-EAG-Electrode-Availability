@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.2.0 (2026-12-17)
+
+- Added REV3 and W9–W13 scripts and results, including 16-electrode analyses and GUM budget.
+- Added new checkpoints and updated README and CITATION.
+
 ## v1.1.0 (2026-11)
 
 - Added REV1 analyses: OED/statistics, LC/PA baselines, classical mask reference, parity, evaluation and fault detector.

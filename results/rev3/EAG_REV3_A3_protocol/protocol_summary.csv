@@ -1,0 +1,3 @@
+protocol,n_patterns,injection_min,injection_max,full_logdet_precision,prior_logdet_precision,total_information_logdet_gain,number_of_injecting_electrodes,uniform_injection_degree_possible
+K,76,6,20,32100.22063910209,31671.39799157386,428.82264752823176,16,False
+R,76,9,10,32100.9769054527,31671.39799157386,429.57891387883865,16,False

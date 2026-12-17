@@ -1,16 +1,22 @@
 cff-version: 1.2.0
-message: "If you use this software, cite this repository and the associated article when published."
-title: "Where Electrodes Fail Matters: Electrode-Availability Generalization in Learned EIT"
+message: If you use this software, cite this repository and the associated article
+  when published.
+title: 'Where Electrodes Fail Matters: Electrode-Availability Generalization in Learned
+  EIT'
 authors:
-  - family-names: "Nguyen Diep"
-    given-names: "Quoc Tuan"
-  - family-names: "Huynh"
-    given-names: "Hoang Nhut"
-  - family-names: "Tran"
-    given-names: "Trung Nghia"
-  - family-names: "Ching"
-    given-names: "Congo Tak Shing"
-version: 1.1.0
-date-released: 2026-11-20
-repository-code: "https://github.com/tuannguyen0511/EIT-EAG-Electrode-Availability"
+- family-names: Diep
+  given-names: Quoc Tuan Nguyen
+  orcid: https://orcid.org/0000-0002-5878-6152
+- family-names: Huynh
+  given-names: Hoang Nhut
+  orcid: https://orcid.org/0000-0003-3056-3341
+- family-names: Tran
+  given-names: Trung Nghia
+  orcid: https://orcid.org/0000-0002-0351-8193
+- family-names: Ching
+  given-names: Congo Tak Shing
+  orcid: https://orcid.org/0000-0001-9796-9827
+version: 1.2.0
+date-released: '2026-12-17'
+repository-code: https://github.com/tuannguyen0511/EIT-EAG-Electrode-Availability
 license: MIT

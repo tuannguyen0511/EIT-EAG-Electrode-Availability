@@ -1,0 +1,4 @@
+# EAG_W9_real02: REAL02 (79 cases), written before variant B was run (2026-12-14)
+Premise given by Tuan: vi (object frames) are real measurements. vh is one frame copied to all cases with 17 distinct values, so it is not a raw measurement.
+Variant A: reference = stored vh (already run in EAG_W9_open16; repeated here). Variant B: vh is not used. Reference of case c = per-channel median over the other cases with one known material of [log vi - log(model with the labelled objects / empty model)]; mixed-material cases are excluded from the estimate but are evaluated.
+Everything else as in script 55 (settings copied from the own tank). Outcomes: full-montage error, near and far added error for k = 1-4, Spearman with predicted variance ratio, four adjacent minus four spread; also in % of the tank radius for comparison with the own tank and KIT4. Subset: single-material cases. Reported whatever the direction.

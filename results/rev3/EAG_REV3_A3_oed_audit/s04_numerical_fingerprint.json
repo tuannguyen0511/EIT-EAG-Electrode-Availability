@@ -1,0 +1,16 @@
+{
+  "full_logdet_abs_difference": 0.0015257590857800096,
+  "full_logdet_cpu": 32100.219143224418,
+  "full_logdet_frozen": 32100.220668983504,
+  "full_trace_abs_difference": 2.268103463235957e-06,
+  "full_trace_cpu": 0.00848961310536774,
+  "full_trace_frozen": 0.008487345001904505,
+  "prior_only_logdet_abs_difference": 0.5092504261228896,
+  "prior_only_logdet_cpu": 31671.817753131116,
+  "prior_only_logdet_frozen": 31672.32700355724,
+  "prior_only_trace_abs_difference": 0.25289056201460536,
+  "prior_only_trace_cpu": 4.1871336970560415,
+  "prior_only_trace_frozen": 3.934243135041436,
+  "s04_full_logdet_abs_tol": 0.0001,
+  "s04_full_logdet_identity_pass": false
+}

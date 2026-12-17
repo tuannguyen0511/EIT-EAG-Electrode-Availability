@@ -52,3 +52,8 @@ Residual risk (cannot be removed): no own hardware experiment -> desk-reject ris
 ## 5. Work order
 1 Tuan decisions (page option, AI disclosure scope, funding text, GitHub release) -> 2 Director drafts W3 main.tex + supplement.tex section by section (Intro/II/IV first) -> 3 new gain figure + fig01 redraw + merged fig05/06 (PNG, IEEE rules) -> 4 compile, page count -> 5 ieee-reviewer harsh self-review (separate agent, not the drafter) -> 6 manuscript-style-review-ieee AUDIT -> 7 fixes -> W3 release.
 No new experiments. All numbers from accepted REV1/REV2 files only.
+
+## 6. GitHub v1.1.0 (2026-11-20): ACCEPTED
+Checked locally: commit 1cf20e6 on main; README cites KTC v3 + v2 correction; SHA256SUMS lists 4 new assets, GA/GACA digests match training_summary.csv; e-mail matches only inside pack-script scan patterns (no personal data). Remote asset digests to be confirmed by Tuan (gh release view v1.1.0 --json assets).
+Data and Code Availability in W3: repository URL + release v1.1.0 (commit 1cf20e6). If W3 figure data are added later -> v1.1.1 and cite that.
+AI disclosure: W2 Acknowledgment text kept unchanged. Funding \thanks unchanged.

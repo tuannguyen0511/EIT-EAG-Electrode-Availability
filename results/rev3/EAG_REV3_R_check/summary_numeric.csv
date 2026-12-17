@@ -1,0 +1,9 @@
+metric,value
+reference_parity,6.588036967518541e-10
+bootstrap_B,200000
+bootstrap_seed,2026
+margin,0.05
+classical.bca_exact_ties,0
+S-CA.bca_exact_ties,0
+REV-C_classical.bca_exact_ties,0
+REV_C_vs_G4P_max_abs_delta,0.002551037143229407

@@ -1,0 +1,13 @@
+{
+ "script_sha256": "569969fd17d06b1f8525edd029117a6e7ad576fab85e20e20542dc794f6c5ca0",
+ "shared": [
+  "L1_P1",
+  "L1_P3",
+  "L2_P3",
+  "L4_P1",
+  "L4_P2",
+  "L5_P1",
+  "L6_P1"
+ ],
+ "status": "COMPLETE"
+}

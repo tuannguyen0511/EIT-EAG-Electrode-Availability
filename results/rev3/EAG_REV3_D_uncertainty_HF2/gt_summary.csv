@@ -1,0 +1,2 @@
+n,u_GT,min_delta,max_delta,baseline_delta,gt_v2_delta,min_relation,max_relation,baseline_relation,gt_v2_relation
+17,0.006985421550742162,0.044887967048339195,0.0764854071780725,0.06613783651710198,0.044887967048339195,below,above,above,below

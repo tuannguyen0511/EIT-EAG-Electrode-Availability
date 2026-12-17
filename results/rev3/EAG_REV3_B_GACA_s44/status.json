@@ -1,0 +1,15 @@
+{
+  "status": "ST_HARD_PASS",
+  "arm": "GACA",
+  "seed": 44,
+  "dataset": "SIM_KTC32_V2",
+  "epochs_completed": 40,
+  "best_epoch": 38,
+  "best_val_mean_ktc": 0.7562998445723395,
+  "validation_predictions_per_epoch": 7800,
+  "best_checkpoint_sha256": "d9a1421eb5ed3bb8c28f616dd8da2104c96f6d62f519a35be2bd5abbb1b33375",
+  "last_checkpoint_sha256": "da97e9d16bc9e96098387a4b4f3ee326c2a0d39edce2493c4c9c9498ed8aa36e",
+  "script_sha256": "3f1fdb1b73cafd8d5d6ddc1610e06f4714a83a23762a1bffe91608c0f9e91bbd",
+  "prereg_sha256": "542f45256f25ba71cbd04e0cc8c014d1bbb35bc17d6f9bca38dfe993969c47f7",
+  "test_split_evaluated": false
+}

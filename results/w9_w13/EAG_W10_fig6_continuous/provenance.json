@@ -1,0 +1,51 @@
+{
+ "script_sha256": "ec807ae3d450dc0312d0a4b8709bad90c735bd1461bf0243b14503a2b60a8223",
+ "agreement_with_saved_segmentation": {
+  "S-B|L1_P1|None": 1.0,
+  "S-B|L4_P1|None": 1.0,
+  "S-B|L7_P1|None": 1.0,
+  "S-B|L1_P3|None": 1.0,
+  "S-B|L1_P1|M093": 1.0,
+  "S-B|L1_P1|M097": 1.0,
+  "S-CA|L1_P1|None": 1.0,
+  "S-CA|L4_P1|None": 1.0,
+  "S-CA|L7_P1|None": 1.0,
+  "S-CA|L1_P3|None": 1.0,
+  "S-CA|L1_P1|M093": 1.0,
+  "S-CA|L1_P1|M097": 1.0,
+  "classical|L1_P1|None": 0.9999237060546875,
+  "classical|L4_P1|None": 0.9985504150390625,
+  "classical|L7_P1|None": 0.9972381591796875,
+  "classical|L1_P3|None": 0.9998779296875,
+  "classical|L1_P1|M093": 0.999755859375,
+  "classical|L1_P1|M097": 0.999847412109375
+ },
+ "cases": [
+  [
+   "L1_P1",
+   null
+  ],
+  [
+   "L4_P1",
+   null
+  ],
+  [
+   "L7_P1",
+   null
+  ],
+  [
+   "L1_P3",
+   null
+  ],
+  [
+   "L1_P1",
+   "M093"
+  ],
+  [
+   "L1_P1",
+   "M097"
+  ]
+ ],
+ "output_sha256": "789798c857b7124e5e62ef3ec0d8d404db9f62cb4d5ada22dd37fbf40d5a0464",
+ "note": "post hoc display only; no score computed, nothing selected. Networks reproduce the saved segmentations exactly; the classical Otsu segmentation of the recomputed image matches the saved one on 99.72-99.99 % of pixels (pixels at the Otsu thresholds)."
+}

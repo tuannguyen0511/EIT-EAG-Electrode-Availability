@@ -1,0 +1,14 @@
+{
+ "status": "PASS",
+ "note": "post hoc, no model selection; percentile bootstrap 5000, seed 42; masks resampled within k",
+ "rho_within_k_without_3_lowest_sim": 0.3398745800062573,
+ "inputs": {
+  "04_runs/EAG_REV3_C_eval/scores/S-CA_s42/mask_scores.csv": "724de7190827bf9ae3c8ac79657f471982c6ace33cc601ca984a0c3b17769e8a",
+  "04_runs/EAG_REV3_C_eval/scores/S-CA_s43/mask_scores.csv": "5ba738ea48407fa677ac8604f3fc45ee88c0598e1d622e286d383fde4035e150",
+  "04_runs/EAG_REV3_C_eval/scores/S-CA_s44/mask_scores.csv": "213ae9fb0080f146ca16bb3fa25bd14c76ab3d2cf9d87e3cbd49dcc4026b7c7d",
+  "04_runs/EAG_REV3_C_eval/scores/classical/mask_scores.csv": "b8e5ad267f1ea0bd4a9494d7e5d73c45b7ddf439ce500c2bffcf546995791bd3",
+  "04_runs/EAG_REV3_C_eval/sim_aggregate.csv": "6d2beb41258ece5b77c1dafd9ad1124760709018a9f5646f23ab3f071b617ba2",
+  "04_runs/EAG_REV3_D_stats/resume_001/mask_descriptors.csv": "d8d57d46340143489ac21dc7335f388dcca70fd02e6da1fea29f6242d5820821"
+ },
+ "script_sha256": "3bec1b8ed1f8661433487f8f136bc866b2c4cf337a0b3f511aa02e2868b6506e"
+}

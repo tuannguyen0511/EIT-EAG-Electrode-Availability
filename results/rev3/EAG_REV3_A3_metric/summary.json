@@ -1,0 +1,10 @@
+{
+  "baseline_delta": 0.06613783651710198,
+  "gt_perturbations": 17,
+  "levels": 7,
+  "n_cases": 21,
+  "paired_delta_uncertainty_morphology_sd": 0.005319717285177641,
+  "paired_delta_uncertainty_sd": 0.006985421550742162,
+  "prediction_models": 7,
+  "single_class_phantoms": 13
+}

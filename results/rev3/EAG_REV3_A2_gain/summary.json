@@ -1,0 +1,106 @@
+{
+  "alpha_by_setting": {
+    "S": {
+      "max": 1.4909894674240194,
+      "median": 1.0147876102550744,
+      "min": 0.8413040134090235,
+      "n": 25
+    },
+    "T1": {
+      "max": 1.652851253840994,
+      "median": 1.2351678723388058,
+      "min": 0.9269132659582113,
+      "n": 25
+    },
+    "T2": {
+      "max": 2.089289329154012,
+      "median": 1.4603146794738857,
+      "min": 1.1302907646214133,
+      "n": 25
+    },
+    "T3": {
+      "max": 2.541443310355891,
+      "median": 1.6543424087267002,
+      "min": 1.1608543336935313,
+      "n": 25
+    }
+  },
+  "configurations": [
+    "S",
+    "T1",
+    "T2",
+    "T3"
+  ],
+  "estimator_g_hat_bias_abs_max": 0.11347655983348703,
+  "gain_by_setting": {
+    "S": {
+      "max": 1.007576872974401,
+      "median": 0.9769903725235198,
+      "min": 0.9212565684543716,
+      "n": 25
+    },
+    "T1": {
+      "max": 1.0072935921572408,
+      "median": 0.9757043423332982,
+      "min": 0.921554571098014,
+      "n": 25
+    },
+    "T2": {
+      "max": 1.0096219161832714,
+      "median": 0.9756938980073662,
+      "min": 0.9217455435314058,
+      "n": 25
+    },
+    "T3": {
+      "max": 1.0111950980665325,
+      "median": 0.9764627891757401,
+      "min": 0.9220697474815351,
+      "n": 25
+    }
+  },
+  "gain_explained_fraction_definition": "1 - sum((q-(g-1))^2)/sum(q^2), non-centred residual energy",
+  "inclusion_permutation": [
+    {
+      "n_permutations": 10000,
+      "n_reused_groups": 13,
+      "observed_spread": 0.03534430529724267,
+      "one_sided_permutation_p": 0.05599440055994401,
+      "setting": "S"
+    },
+    {
+      "n_permutations": 10000,
+      "n_reused_groups": 13,
+      "observed_spread": 0.03657273807349251,
+      "one_sided_permutation_p": 0.0756924307569243,
+      "setting": "T1"
+    },
+    {
+      "n_permutations": 10000,
+      "n_reused_groups": 13,
+      "observed_spread": 0.03661823924647386,
+      "one_sided_permutation_p": 0.07649235076492351,
+      "setting": "T2"
+    },
+    {
+      "n_permutations": 10000,
+      "n_reused_groups": 13,
+      "observed_spread": 0.03676619309258851,
+      "one_sided_permutation_p": 0.0791920807919208,
+      "setting": "T3"
+    }
+  ],
+  "matched_inclusion_groups": 13,
+  "n_cases": 25,
+  "scale_rms_after": {
+    "max": 0.531163898455459,
+    "median": 0.10750018223002789,
+    "min": 0.08580607794148604,
+    "n": 21
+  },
+  "scale_rms_before": {
+    "max": 0.5999260276358905,
+    "median": 0.12702993739738763,
+    "min": 0.1077349152228512,
+    "n": 21
+  }
+}

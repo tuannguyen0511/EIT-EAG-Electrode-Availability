@@ -1,0 +1,8 @@
+{
+ "seed": 43,
+ "epochs": 60,
+ "best_val": 0.03489570692181587,
+ "script_sha256": "5a39521e61a21e270a382b0679d8146f5ea62cfebd68519e7cfcb710440d2ed6",
+ "best_sha256": "213fa1c90153ace1dd72164713171fb013944d538c32a8eaf0497dd312007196",
+ "status": "COMPLETE"
+}

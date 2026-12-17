@@ -1,0 +1,370 @@
+{
+  "analysis_type": "post hoc, matched-linearization (no sealed access)",
+  "contact_impedance_ohm": 1e-06,
+  "frozen_inputs_modified": false,
+  "historical_S04_numeric_reproducibility": "OPEN: absolute full/prior and E32 cross-machine numerical tolerance differences; not investigated",
+  "jacobian_sigma_by_setting": {
+    "S0745": 0.745,
+    "S1000": 1.0
+  },
+  "loss_summaries": [
+    {
+      "OED_D_loss_max": 37.48226086388604,
+      "OED_D_loss_min": 17.883790623287496,
+      "failure_type": "injecting_single",
+      "n_failures": 16,
+      "protocol": "K",
+      "setting": "S0745",
+      "worst_case_loss_pct_total_info": 7.385866259128888
+    },
+    {
+      "OED_D_loss_max": 37.48226086388604,
+      "OED_D_loss_min": 34.62867057738913,
+      "failure_type": "injecting_sink",
+      "n_failures": 4,
+      "protocol": "K",
+      "setting": "S0745",
+      "worst_case_loss_pct_total_info": 7.385866259128888
+    },
+    {
+      "OED_D_loss_max": 20.383748981257668,
+      "OED_D_loss_min": 17.883790623287496,
+      "failure_type": "injecting_other",
+      "n_failures": 12,
+      "protocol": "K",
+      "setting": "S0745",
+      "worst_case_loss_pct_total_info": 4.016610534298895
+    },
+    {
+      "OED_D_loss_max": 11.86330475334762,
+      "OED_D_loss_min": 4.479287518821366,
+      "failure_type": "measuring_single",
+      "n_failures": 16,
+      "protocol": "K",
+      "setting": "S0745",
+      "worst_case_loss_pct_total_info": 2.337660009829762
+    },
+    {
+      "OED_D_loss_max": 42.3360981994083,
+      "OED_D_loss_min": 20.383748981257668,
+      "failure_type": "adjacent_pair",
+      "n_failures": 32,
+      "protocol": "K",
+      "setting": "S0745",
+      "worst_case_loss_pct_total_info": 8.34231319102341
+    },
+    {
+      "OED_D_loss_max": 23.666361286228494,
+      "OED_D_loss_min": 20.160747520509176,
+      "failure_type": "injecting_single",
+      "n_failures": 16,
+      "protocol": "R",
+      "setting": "S0745",
+      "worst_case_loss_pct_total_info": 4.654587375103392
+    },
+    {
+      "OED_D_loss_max": 23.475642373952724,
+      "OED_D_loss_min": 20.160747520509176,
+      "failure_type": "injecting_sink",
+      "n_failures": 4,
+      "protocol": "R",
+      "setting": "S0745",
+      "worst_case_loss_pct_total_info": 4.617077686540123
+    },
+    {
+      "OED_D_loss_max": 23.666361286228494,
+      "OED_D_loss_min": 21.702556338674185,
+      "failure_type": "injecting_other",
+      "n_failures": 12,
+      "protocol": "R",
+      "setting": "S0745",
+      "worst_case_loss_pct_total_info": 4.654587375103392
+    },
+    {
+      "OED_D_loss_max": 11.642320444836514,
+      "OED_D_loss_min": 4.2295018455406534,
+      "failure_type": "measuring_single",
+      "n_failures": 16,
+      "protocol": "R",
+      "setting": "S0745",
+      "worst_case_loss_pct_total_info": 2.2897562115295496
+    },
+    {
+      "OED_D_loss_max": 32.08115221729531,
+      "OED_D_loss_min": 23.484667174809147,
+      "failure_type": "adjacent_pair",
+      "n_failures": 32,
+      "protocol": "R",
+      "setting": "S0745",
+      "worst_case_loss_pct_total_info": 6.309568432739393
+    },
+    {
+      "OED_D_loss_max": 33.498018103196955,
+      "OED_D_loss_min": 15.494307225937519,
+      "failure_type": "injecting_single",
+      "n_failures": 16,
+      "protocol": "K",
+      "setting": "S1000",
+      "worst_case_loss_pct_total_info": 7.811625224619601
+    },
+    {
+      "OED_D_loss_max": 33.498018103196955,
+      "OED_D_loss_min": 30.93599767193882,
+      "failure_type": "injecting_sink",
+      "n_failures": 4,
+      "protocol": "K",
+      "setting": "S1000",
+      "worst_case_loss_pct_total_info": 7.811625224619601
+    },
+    {
+      "OED_D_loss_max": 17.614987072447548,
+      "OED_D_loss_min": 15.494307225937519,
+      "failure_type": "injecting_other",
+      "n_failures": 12,
+      "protocol": "K",
+      "setting": "S1000",
+      "worst_case_loss_pct_total_info": 4.107755775955806
+    },
+    {
+      "OED_D_loss_max": 10.568171086153598,
+      "OED_D_loss_min": 3.87733370461865,
+      "failure_type": "measuring_single",
+      "n_failures": 16,
+      "protocol": "K",
+      "setting": "S1000",
+      "worst_case_loss_pct_total_info": 2.4644619744478016
+    },
+    {
+      "OED_D_loss_max": 37.74975793389967,
+      "OED_D_loss_min": 17.614987072447548,
+      "failure_type": "adjacent_pair",
+      "n_failures": 32,
+      "protocol": "K",
+      "setting": "S1000",
+      "worst_case_loss_pct_total_info": 8.803116661746369
+    },
+    {
+      "OED_D_loss_max": 20.83080179728131,
+      "OED_D_loss_min": 17.65983801339462,
+      "failure_type": "injecting_single",
+      "n_failures": 16,
+      "protocol": "R",
+      "setting": "S1000",
+      "worst_case_loss_pct_total_info": 4.849121110063743
+    },
+    {
+      "OED_D_loss_max": 20.628257201096858,
+      "OED_D_loss_min": 17.65983801339462,
+      "failure_type": "injecting_sink",
+      "n_failures": 4,
+      "protocol": "R",
+      "setting": "S1000",
+      "worst_case_loss_pct_total_info": 4.801971543443818
+    },
+    {
+      "OED_D_loss_max": 20.83080179728131,
+      "OED_D_loss_min": 19.002994579605,
+      "failure_type": "injecting_other",
+      "n_failures": 12,
+      "protocol": "R",
+      "setting": "S1000",
+      "worst_case_loss_pct_total_info": 4.849121110063743
+    },
+    {
+      "OED_D_loss_max": 10.296856009699695,
+      "OED_D_loss_min": 3.6801198555986048,
+      "failure_type": "measuring_single",
+      "n_failures": 16,
+      "protocol": "R",
+      "setting": "S1000",
+      "worst_case_loss_pct_total_info": 2.396964952661501
+    },
+    {
+      "OED_D_loss_max": 28.30458904990519,
+      "OED_D_loss_min": 20.53664252145245,
+      "failure_type": "adjacent_pair",
+      "n_failures": 32,
+      "protocol": "R",
+      "setting": "S1000",
+      "worst_case_loss_pct_total_info": 6.5889148967606
+    }
+  ],
+  "noise_variance_formula": "(.05/100*abs(U))**2 + (.01/100*max(abs(U)))**2",
+  "primary_setting": "S0745",
+  "prior_sigma_S_per_m": 1.0,
+  "protocol_summaries": [
+    {
+      "full_logdet_precision": 32178.884311374983,
+      "injection_max": 20,
+      "injection_min": 6,
+      "jacobian_sigma_S_per_m": 0.745,
+      "n_patterns": 76,
+      "number_of_injecting_electrodes": 16,
+      "prior_logdet_precision": 31671.39799157386,
+      "prior_sigma_S_per_m": 1.0,
+      "protocol": "K",
+      "setting": "S0745",
+      "total_information_logdet_gain": 507.4863198011226,
+      "transfer_max_absolute_error": 5.458637641047358e-15,
+      "uniform_injection_degree_possible": false
+    },
+    {
+      "full_logdet_precision": 32179.850393022287,
+      "injection_max": 10,
+      "injection_min": 9,
+      "jacobian_sigma_S_per_m": 0.745,
+      "n_patterns": 76,
+      "number_of_injecting_electrodes": 16,
+      "prior_logdet_precision": 31671.39799157386,
+      "prior_sigma_S_per_m": 1.0,
+      "protocol": "R",
+      "setting": "S0745",
+      "total_information_logdet_gain": 508.4524014484268,
+      "transfer_max_absolute_error": 5.458637641047358e-15,
+      "uniform_injection_degree_possible": false
+    },
+    {
+      "full_logdet_precision": 32100.22063910209,
+      "injection_max": 20,
+      "injection_min": 6,
+      "jacobian_sigma_S_per_m": 1.0,
+      "n_patterns": 76,
+      "number_of_injecting_electrodes": 16,
+      "prior_logdet_precision": 31671.39799157386,
+      "prior_sigma_S_per_m": 1.0,
+      "protocol": "K",
+      "setting": "S1000",
+      "total_information_logdet_gain": 428.82264752823176,
+      "transfer_max_absolute_error": 5.458637641047358e-15,
+      "uniform_injection_degree_possible": false
+    },
+    {
+      "full_logdet_precision": 32100.9769054527,
+      "injection_max": 10,
+      "injection_min": 9,
+      "jacobian_sigma_S_per_m": 1.0,
+      "n_patterns": 76,
+      "number_of_injecting_electrodes": 16,
+      "prior_logdet_precision": 31671.39799157386,
+      "prior_sigma_S_per_m": 1.0,
+      "protocol": "R",
+      "setting": "S1000",
+      "total_information_logdet_gain": 429.57891387883865,
+      "transfer_max_absolute_error": 5.458637641047358e-15,
+      "uniform_injection_degree_possible": false
+    }
+  ],
+  "ratios_R_over_K": [
+    {
+      "K_worst_OED_D": 37.48226086388604,
+      "K_worst_pct": 7.385866259128888,
+      "R_over_K_worst_OED_D": 0.6314016481602076,
+      "R_over_K_worst_pct": 0.6302019576038693,
+      "R_worst_OED_D": 23.666361286228494,
+      "R_worst_pct": 4.654587375103392,
+      "failure_type": "injecting_single",
+      "setting": "S0745"
+    },
+    {
+      "K_worst_OED_D": 37.48226086388604,
+      "K_worst_pct": 7.385866259128888,
+      "R_over_K_worst_OED_D": 0.6263134035378154,
+      "R_over_K_worst_pct": 0.6251233808672667,
+      "R_worst_OED_D": 23.475642373952724,
+      "R_worst_pct": 4.617077686540123,
+      "failure_type": "injecting_sink",
+      "setting": "S0745"
+    },
+    {
+      "K_worst_OED_D": 20.383748981257668,
+      "K_worst_pct": 4.016610534298895,
+      "R_over_K_worst_OED_D": 1.1610406558670392,
+      "R_over_K_worst_pct": 1.1588346281912685,
+      "R_worst_OED_D": 23.666361286228494,
+      "R_worst_pct": 4.654587375103392,
+      "failure_type": "injecting_other",
+      "setting": "S0745"
+    },
+    {
+      "K_worst_OED_D": 11.86330475334762,
+      "K_worst_pct": 2.337660009829762,
+      "R_over_K_worst_OED_D": 0.9813724494897809,
+      "R_over_K_worst_pct": 0.9795077992099882,
+      "R_worst_OED_D": 11.642320444836514,
+      "R_worst_pct": 2.2897562115295496,
+      "failure_type": "measuring_single",
+      "setting": "S0745"
+    },
+    {
+      "K_worst_OED_D": 42.3360981994083,
+      "K_worst_pct": 8.34231319102341,
+      "R_over_K_worst_OED_D": 0.7577730018054354,
+      "R_over_K_worst_pct": 0.7563332001882508,
+      "R_worst_OED_D": 32.08115221729531,
+      "R_worst_pct": 6.309568432739393,
+      "failure_type": "adjacent_pair",
+      "setting": "S0745"
+    },
+    {
+      "K_worst_OED_D": 33.498018103196955,
+      "K_worst_pct": 7.811625224619601,
+      "R_over_K_worst_OED_D": 0.62185176845711,
+      "R_over_K_worst_pct": 0.6207570090255934,
+      "R_worst_OED_D": 20.83080179728131,
+      "R_worst_pct": 4.849121110063743,
+      "failure_type": "injecting_single",
+      "setting": "S1000"
+    },
+    {
+      "K_worst_OED_D": 33.498018103196955,
+      "K_worst_pct": 7.811625224619601,
+      "R_over_K_worst_OED_D": 0.6158053033928045,
+      "R_over_K_worst_pct": 0.6147211886598998,
+      "R_worst_OED_D": 20.628257201096858,
+      "R_worst_pct": 4.801971543443818,
+      "failure_type": "injecting_sink",
+      "setting": "S1000"
+    },
+    {
+      "K_worst_OED_D": 17.614987072447548,
+      "K_worst_pct": 4.107755775955806,
+      "R_over_K_worst_OED_D": 1.1825612878174503,
+      "R_over_K_worst_pct": 1.180479408841056,
+      "R_worst_OED_D": 20.83080179728131,
+      "R_worst_pct": 4.849121110063743,
+      "failure_type": "injecting_other",
+      "setting": "S1000"
+    },
+    {
+      "K_worst_OED_D": 10.568171086153598,
+      "K_worst_pct": 2.4644619744478016,
+      "R_over_K_worst_OED_D": 0.9743271494904753,
+      "R_over_K_worst_pct": 0.9726118631627805,
+      "R_worst_OED_D": 10.296856009699695,
+      "R_worst_pct": 2.396964952661501,
+      "failure_type": "measuring_single",
+      "setting": "S1000"
+    },
+    {
+      "K_worst_OED_D": 37.74975793389967,
+      "K_worst_pct": 8.803116661746369,
+      "R_over_K_worst_OED_D": 0.7497952463554045,
+      "R_over_K_worst_pct": 0.7484752446133647,
+      "R_worst_OED_D": 28.30458904990519,
+      "R_worst_pct": 6.5889148967606,
+      "failure_type": "adjacent_pair",
+      "setting": "S1000"
+    }
+  ],
+  "run_name": "EAG_REV3_A3_protocol_matched",
+  "sensitivity_setting": "S1000",
+  "validation": {
+    "A3_protocol_K_max_relative": 0.0,
+    "A3_protocol_K_relative_limit": 1e-05,
+    "REV1_E10_pair_max_relative": 2.0142819782155924e-05,
+    "REV1_E10_relative_limit": 0.0001,
+    "REV1_E10_single_max_relative": 1.8139995748349383e-05,
+    "R_transfer_max_abs": 5.458637641047358e-15,
+    "validated_electrode_rows": 128
+  }
+}

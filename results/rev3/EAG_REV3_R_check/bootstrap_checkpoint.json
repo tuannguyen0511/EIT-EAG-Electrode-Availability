@@ -1,0 +1,966 @@
+[
+  [
+    {
+      "absolute_difference": 0.0016309355326625807,
+      "case": "classical",
+      "cohort": "eval21",
+      "metric": "comparator_mean",
+      "project_value": 0.4910309355326626,
+      "relative_difference_pct": 0.333252049992354,
+      "reviewer_source": "n9",
+      "reviewer_value": 0.4894,
+      "verdict": "agree within 5 %"
+    },
+    {
+      "absolute_difference": 2.0437226985525747e-05,
+      "case": "classical",
+      "cohort": "eval21",
+      "metric": "background_mean",
+      "project_value": 0.31892043722698554,
+      "relative_difference_pct": 0.0064086632127706945,
+      "reviewer_source": "n9",
+      "reviewer_value": 0.3189,
+      "verdict": "agree within 5 %"
+    },
+    {
+      "absolute_difference": 0.0016104983056770827,
+      "case": "classical",
+      "cohort": "eval21",
+      "metric": "difference_mean",
+      "project_value": 0.1721104983056771,
+      "relative_difference_pct": 0.9445737863208695,
+      "reviewer_source": "n9",
+      "reviewer_value": 0.1705,
+      "verdict": "agree within 5 %"
+    },
+    {
+      "absolute_difference": 0.0015301042704099488,
+      "case": "classical",
+      "cohort": "eval21",
+      "metric": "difference_sd",
+      "project_value": 0.23623010427040994,
+      "relative_difference_pct": 0.6519404645973366,
+      "reviewer_source": "n9",
+      "reviewer_value": 0.2347,
+      "verdict": "agree within 5 %"
+    },
+    {
+      "absolute_difference": 0.0013978373937744426,
+      "case": "classical",
+      "cohort": "eval21",
+      "metric": "percentile_lo",
+      "project_value": 0.07039783739377445,
+      "relative_difference_pct": 2.025851295325279,
+      "reviewer_source": "n9",
+      "reviewer_value": 0.069,
+      "verdict": "agree within 5 %"
+    },
+    {
+      "absolute_difference": 0.0020206159599618356,
+      "case": "classical",
+      "cohort": "eval21",
+      "metric": "percentile_hi",
+      "project_value": 0.26702061595996185,
+      "relative_difference_pct": 0.7624965886648436,
+      "reviewer_source": "n9",
+      "reviewer_value": 0.265,
+      "verdict": "agree within 5 %"
+    },
+    {
+      "absolute_difference": 0.001360184751447599,
+      "case": "classical",
+      "cohort": "eval21",
+      "metric": "bca_lo",
+      "project_value": 0.0623601847514476,
+      "relative_difference_pct": 2.2298110679468834,
+      "reviewer_source": "n9",
+      "reviewer_value": 0.061,
+      "verdict": "agree within 5 %"
+    },
+    {
+      "absolute_difference": 0.0021488258107938973,
+      "case": "classical",
+      "cohort": "eval21",
+      "metric": "bca_hi",
+      "project_value": 0.2611488258107939,
+      "relative_difference_pct": 0.8296624752099989,
+      "reviewer_source": "n9",
+      "reviewer_value": 0.259,
+      "verdict": "agree within 5 %"
+    },
+    {
+      "absolute_difference": 0.0005798440506299685,
+      "case": "classical",
+      "cohort": "eval21",
+      "metric": "t_lo",
+      "project_value": 0.06457984405062997,
+      "relative_difference_pct": 0.9060063291093257,
+      "reviewer_source": "n9",
+      "reviewer_value": 0.064,
+      "verdict": "agree within 5 %"
+    },
+    {
+      "absolute_difference": 0.0026411525607241693,
+      "case": "classical",
+      "cohort": "eval21",
+      "metric": "t_hi",
+      "project_value": 0.2796411525607242,
+      "relative_difference_pct": 0.9534846789617939,
+      "reviewer_source": "n9",
+      "reviewer_value": 0.277,
+      "verdict": "agree within 5 %"
+    },
+    {
+      "absolute_difference": 0.0010366124430127716,
+      "case": "classical",
+      "cohort": "eval21",
+      "metric": "stratified_lo",
+      "project_value": 0.09903661244301278,
+      "relative_difference_pct": 1.057767798992624,
+      "reviewer_source": "n9",
+      "reviewer_value": 0.098,
+      "verdict": "agree within 5 %"
+    },
+    {
+      "absolute_difference": 0.0021079528331697794,
+      "case": "classical",
+      "cohort": "eval21",
+      "metric": "stratified_hi",
+      "project_value": 0.24310795283316977,
+      "relative_difference_pct": 0.8746692253816513,
+      "reviewer_source": "n9",
+      "reviewer_value": 0.241,
+      "verdict": "agree within 5 %"
+    },
+    {
+      "absolute_difference": 0.24889591732084426,
+      "case": "classical",
+      "cohort": "eval21",
+      "metric": "margin_over_mean_pct",
+      "project_value": 29.051104082679156,
+      "relative_difference_pct": 0.8494741205489565,
+      "reviewer_source": "n9",
+      "reviewer_value": 29.3,
+      "verdict": "agree within 5 %"
+    },
+    {
+      "absolute_difference": 0.0004274758616228391,
+      "case": "classical",
+      "cohort": "eval21",
+      "metric": "between_level_share",
+      "project_value": 0.5885725241383771,
+      "relative_difference_pct": 0.07257654696482838,
+      "reviewer_source": "n9",
+      "reviewer_value": 0.589,
+      "verdict": "agree within 5 %"
+    },
+    {
+      "absolute_difference": 0.0001034269224777784,
+      "case": "classical",
+      "cohort": "eval21",
+      "metric": "comparator_width_unstratified",
+      "project_value": 0.23610342692247777,
+      "relative_difference_pct": 0.04382496715160102,
+      "reviewer_source": "n9",
+      "reviewer_value": 0.236,
+      "verdict": "agree within 5 %"
+    },
+    {
+      "absolute_difference": 6.04563373307887e-05,
+      "case": "classical",
+      "cohort": "eval21",
+      "metric": "comparator_width_stratified",
+      "project_value": 0.15006045633733078,
+      "relative_difference_pct": 0.04030422488719247,
+      "reviewer_source": "n9",
+      "reviewer_value": 0.15,
+      "verdict": "agree within 5 %"
+    },
+    {
+      "absolute_difference": 0.057085254252434936,
+      "case": "classical",
+      "cohort": "eval21",
+      "metric": "comparator_width_reduction_pct",
+      "project_value": 36.442914745747565,
+      "relative_difference_pct": 0.15639795685598612,
+      "reviewer_source": "n9",
+      "reviewer_value": 36.5,
+      "verdict": "agree within 5 %"
+    },
+    {
+      "absolute_difference": 0.9750909245662598,
+      "case": "classical",
+      "cohort": "eval21",
+      "metric": "margin_over_lower_percentile_pct",
+      "project_value": 71.02490907543374,
+      "relative_difference_pct": 1.3542929507864718,
+      "reviewer_source": "n9",
+      "reviewer_value": 72.0,
+      "verdict": "agree within 5 %"
+    },
+    {
+      "absolute_difference": 0.00019891869688722086,
+      "case": "classical",
+      "cohort": "eval21",
+      "metric": "half_lower_percentile",
+      "project_value": 0.035198918696887224,
+      "relative_difference_pct": 0.5683391339634881,
+      "reviewer_source": "n9",
+      "reviewer_value": 0.035,
+      "verdict": "agree within 5 %"
+    },
+    {
+      "absolute_difference": 1.4206352349856814,
+      "case": "classical",
+      "cohort": "eval21",
+      "metric": "margin_over_lower_bca_pct",
+      "project_value": 80.17936476501431,
+      "relative_difference_pct": 1.7409745526785314,
+      "reviewer_source": "n9",
+      "reviewer_value": 81.6,
+      "verdict": "agree within 5 %"
+    },
+    {
+      "absolute_difference": 0.00018009237572379905,
+      "case": "classical",
+      "cohort": "eval21",
+      "metric": "half_lower_bca",
+      "project_value": 0.0311800923757238,
+      "relative_difference_pct": 0.580943147496126,
+      "reviewer_source": "n9",
+      "reviewer_value": 0.031,
+      "verdict": "agree within 5 %"
+    },
+    {
+      "absolute_difference": 0.6136205019423642,
+      "case": "classical",
+      "cohort": "eval21",
+      "metric": "margin_over_lower_stratified_pct",
+      "project_value": 50.48637949805764,
+      "relative_difference_pct": 1.2008229000829045,
+      "reviewer_source": "n9",
+      "reviewer_value": 51.1,
+      "verdict": "agree within 5 %"
+    },
+    {
+      "absolute_difference": 0.0005183062215063858,
+      "case": "classical",
+      "cohort": "eval21",
+      "metric": "half_lower_stratified",
+      "project_value": 0.04951830622150639,
+      "relative_difference_pct": 1.057767798992624,
+      "reviewer_source": "n9",
+      "reviewer_value": 0.049,
+      "verdict": "agree within 5 %"
+    },
+    {
+      "absolute_difference": null,
+      "case": "S-CA",
+      "cohort": "supplemental",
+      "metric": "comparator_mean",
+      "project_value": 0.5571687720497647,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "S-CA",
+      "cohort": "supplemental",
+      "metric": "background_mean",
+      "project_value": 0.31892043722698554,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "S-CA",
+      "cohort": "supplemental",
+      "metric": "difference_mean",
+      "project_value": 0.2382483348227791,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "S-CA",
+      "cohort": "supplemental",
+      "metric": "difference_sd",
+      "project_value": 0.27122785231623836,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "S-CA",
+      "cohort": "supplemental",
+      "metric": "percentile_lo",
+      "project_value": 0.12165755799114365,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "S-CA",
+      "cohort": "supplemental",
+      "metric": "percentile_hi",
+      "project_value": 0.34776592806101325,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "S-CA",
+      "cohort": "supplemental",
+      "metric": "bca_lo",
+      "project_value": 0.1141974254991574,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "S-CA",
+      "cohort": "supplemental",
+      "metric": "bca_hi",
+      "project_value": 0.34171059886813937,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "S-CA",
+      "cohort": "supplemental",
+      "metric": "t_lo",
+      "project_value": 0.1147868966549696,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "S-CA",
+      "cohort": "supplemental",
+      "metric": "t_hi",
+      "project_value": 0.3617097729905886,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "S-CA",
+      "cohort": "supplemental",
+      "metric": "stratified_lo",
+      "project_value": 0.1466712338498976,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "S-CA",
+      "cohort": "supplemental",
+      "metric": "stratified_hi",
+      "project_value": 0.32413701403272643,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "S-CA",
+      "cohort": "supplemental",
+      "metric": "margin_over_mean_pct",
+      "project_value": 20.986505545649447,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "S-CA",
+      "cohort": "supplemental",
+      "metric": "between_level_share",
+      "project_value": 0.49414486970961324,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "S-CA",
+      "cohort": "supplemental",
+      "metric": "comparator_width_unstratified",
+      "project_value": 0.21896881823240638,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "S-CA",
+      "cohort": "supplemental",
+      "metric": "comparator_width_stratified",
+      "project_value": 0.15587868833597024,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "S-CA",
+      "cohort": "supplemental",
+      "metric": "comparator_width_reduction_pct",
+      "project_value": 28.812380870354946,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "S-CA",
+      "cohort": "supplemental",
+      "metric": "margin_over_lower_percentile_pct",
+      "project_value": 41.0989673191039,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "S-CA",
+      "cohort": "supplemental",
+      "metric": "half_lower_percentile",
+      "project_value": 0.060828778995571826,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "S-CA",
+      "cohort": "supplemental",
+      "metric": "margin_over_lower_bca_pct",
+      "project_value": 43.783824181193054,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "S-CA",
+      "cohort": "supplemental",
+      "metric": "half_lower_bca",
+      "project_value": 0.0570987127495787,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "S-CA",
+      "cohort": "supplemental",
+      "metric": "margin_over_lower_stratified_pct",
+      "project_value": 34.08984753695444,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "S-CA",
+      "cohort": "supplemental",
+      "metric": "half_lower_stratified",
+      "project_value": 0.0733356169249488,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "REV-C_classical",
+      "cohort": "supplemental",
+      "metric": "comparator_mean",
+      "project_value": 0.4909374945750653,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "REV-C_classical",
+      "cohort": "supplemental",
+      "metric": "background_mean",
+      "project_value": 0.31892043722698554,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "REV-C_classical",
+      "cohort": "supplemental",
+      "metric": "difference_mean",
+      "project_value": 0.17201705734807982,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "REV-C_classical",
+      "cohort": "supplemental",
+      "metric": "difference_sd",
+      "project_value": 0.23624659493439767,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "REV-C_classical",
+      "cohort": "supplemental",
+      "metric": "percentile_lo",
+      "project_value": 0.07030644496727709,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "REV-C_classical",
+      "cohort": "supplemental",
+      "metric": "percentile_hi",
+      "project_value": 0.26689679676738076,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "REV-C_classical",
+      "cohort": "supplemental",
+      "metric": "bca_lo",
+      "project_value": 0.06232141172112,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "REV-C_classical",
+      "cohort": "supplemental",
+      "metric": "bca_hi",
+      "project_value": 0.2610887265368765,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "REV-C_classical",
+      "cohort": "supplemental",
+      "metric": "t_lo",
+      "project_value": 0.06447889663278208,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "REV-C_classical",
+      "cohort": "supplemental",
+      "metric": "t_hi",
+      "project_value": 0.2795552180633776,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "REV-C_classical",
+      "cohort": "supplemental",
+      "metric": "stratified_lo",
+      "project_value": 0.09888531820950097,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "REV-C_classical",
+      "cohort": "supplemental",
+      "metric": "stratified_hi",
+      "project_value": 0.24306545150923,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "REV-C_classical",
+      "cohort": "supplemental",
+      "metric": "margin_over_mean_pct",
+      "project_value": 29.06688486062405,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "REV-C_classical",
+      "cohort": "supplemental",
+      "metric": "between_level_share",
+      "project_value": 0.5885604662905656,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "REV-C_classical",
+      "cohort": "supplemental",
+      "metric": "comparator_width_unstratified",
+      "project_value": 0.23606979197607425,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "REV-C_classical",
+      "cohort": "supplemental",
+      "metric": "comparator_width_stratified",
+      "project_value": 0.15006141834370673,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "REV-C_classical",
+      "cohort": "supplemental",
+      "metric": "comparator_width_reduction_pct",
+      "project_value": 36.43345169765918,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "REV-C_classical",
+      "cohort": "supplemental",
+      "metric": "margin_over_lower_percentile_pct",
+      "project_value": 71.11723544444841,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "REV-C_classical",
+      "cohort": "supplemental",
+      "metric": "half_lower_percentile",
+      "project_value": 0.035153222483638544,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "REV-C_classical",
+      "cohort": "supplemental",
+      "metric": "margin_over_lower_bca_pct",
+      "project_value": 80.22924805321055,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "REV-C_classical",
+      "cohort": "supplemental",
+      "metric": "half_lower_bca",
+      "project_value": 0.03116070586056,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "REV-C_classical",
+      "cohort": "supplemental",
+      "metric": "margin_over_lower_stratified_pct",
+      "project_value": 50.563623503813496,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    },
+    {
+      "absolute_difference": null,
+      "case": "REV-C_classical",
+      "cohort": "supplemental",
+      "metric": "half_lower_stratified",
+      "project_value": 0.049442659104750486,
+      "relative_difference_pct": null,
+      "reviewer_source": "none: supplemental comparator",
+      "reviewer_value": null,
+      "verdict": "not applicable"
+    }
+  ],
+  [
+    {
+      "REV_C_classical": 0.922146370241394,
+      "REV_C_minus_G4P": 0.0,
+      "S_CA": 0.969942751317888,
+      "all_background": 0.5019259556020076,
+      "classical": 0.922146370241394,
+      "level": 1,
+      "phantom": 1
+    },
+    {
+      "REV_C_classical": 0.8738998407704482,
+      "REV_C_minus_G4P": 0.0,
+      "S_CA": 0.9579981482267597,
+      "all_background": 0.5006335002196488,
+      "classical": 0.8738998407704482,
+      "level": 1,
+      "phantom": 2
+    },
+    {
+      "REV_C_classical": 0.7548448516764247,
+      "REV_C_minus_G4P": 0.0,
+      "S_CA": 0.3591688419017696,
+      "all_background": 0.5074939343312196,
+      "classical": 0.7548448516764247,
+      "level": 1,
+      "phantom": 3
+    },
+    {
+      "REV_C_classical": 0.7668153402741443,
+      "REV_C_minus_G4P": 1.3020374876382412e-05,
+      "S_CA": 0.9125239458356594,
+      "all_background": 0.5009910726026882,
+      "classical": 0.766802319899268,
+      "level": 2,
+      "phantom": 1
+    },
+    {
+      "REV_C_classical": 0.634248414097616,
+      "REV_C_minus_G4P": 7.48805768435723e-05,
+      "S_CA": 0.6969729323425362,
+      "all_background": 0.5424514055647476,
+      "classical": 0.6341735335207724,
+      "level": 2,
+      "phantom": 2
+    },
+    {
+      "REV_C_classical": 0.746445202547948,
+      "REV_C_minus_G4P": -5.837450247803133e-05,
+      "S_CA": 0.9332510297228541,
+      "all_background": 0.5000518573836042,
+      "classical": 0.746503577050426,
+      "level": 2,
+      "phantom": 3
+    },
+    {
+      "REV_C_classical": 0.1465761648011545,
+      "REV_C_minus_G4P": -5.539403961229983e-05,
+      "S_CA": 0.2275922231039965,
+      "all_background": 0.5002197814638889,
+      "classical": 0.1466315588407668,
+      "level": 3,
+      "phantom": 1
+    },
+    {
+      "REV_C_classical": 0.8738635338250212,
+      "REV_C_minus_G4P": 3.670426570911989e-05,
+      "S_CA": 0.5441717722010245,
+      "all_background": 0.5000229349186703,
+      "classical": 0.8738268295593121,
+      "level": 3,
+      "phantom": 2
+    },
+    {
+      "REV_C_classical": 0.5301432287661715,
+      "REV_C_minus_G4P": -5.805546910719883e-05,
+      "S_CA": 0.8324514314140362,
+      "all_background": 0.5112830401995764,
+      "classical": 0.5302012842352787,
+      "level": 3,
+      "phantom": 3
+    },
+    {
+      "REV_C_classical": 0.5381364175296832,
+      "REV_C_minus_G4P": 0.00022142383757128847,
+      "S_CA": 0.6270888307222056,
+      "all_background": 0.0064104794488214056,
+      "classical": 0.5379149936921119,
+      "level": 4,
+      "phantom": 1
+    },
+    {
+      "REV_C_classical": 0.3440115629125425,
+      "REV_C_minus_G4P": -0.00026404157109843895,
+      "S_CA": 0.423497839479036,
+      "all_background": 0.058567896031816814,
+      "classical": 0.3442756044836409,
+      "level": 4,
+      "phantom": 2
+    },
+    {
+      "REV_C_classical": 0.5277397547046787,
+      "REV_C_minus_G4P": -0.00027234560183608814,
+      "S_CA": 0.7037505121807563,
+      "all_background": 0.019559899807012563,
+      "classical": 0.5280121003065148,
+      "level": 4,
+      "phantom": 3
+    },
+    {
+      "REV_C_classical": 0.2849190228740333,
+      "REV_C_minus_G4P": 0.00017114098517778675,
+      "S_CA": 0.3714923418416453,
+      "all_background": 0.0018953941079971983,
+      "classical": 0.2847478818888555,
+      "level": 5,
+      "phantom": 1
+    },
+    {
+      "REV_C_classical": 0.6161789618300497,
+      "REV_C_minus_G4P": -0.00041238866959070197,
+      "S_CA": 0.2660561545559263,
+      "all_background": 0.5051110827790171,
+      "classical": 0.6165913504996404,
+      "level": 5,
+      "phantom": 2
+    },
+    {
+      "REV_C_classical": 0.2326570523701613,
+      "REV_C_minus_G4P": 0.0002847899640119056,
+      "S_CA": 0.707710436450637,
+      "all_background": 0.5002929951889171,
+      "classical": 0.2323722624061494,
+      "level": 5,
+      "phantom": 3
+    },
+    {
+      "REV_C_classical": 0.2797550317443158,
+      "REV_C_minus_G4P": -0.0004881581533766055,
+      "S_CA": 0.6702488394391901,
+      "all_background": 0.5000238880660476,
+      "classical": 0.2802431898976924,
+      "level": 6,
+      "phantom": 1
+    },
+    {
+      "REV_C_classical": 0.1832173687820413,
+      "REV_C_minus_G4P": 0.001981897892509299,
+      "S_CA": 0.3787810919019987,
+      "all_background": 0.008199627404616506,
+      "classical": 0.181235470889532,
+      "level": 6,
+      "phantom": 2
+    },
+    {
+      "REV_C_classical": 0.1225387347524144,
+      "REV_C_minus_G4P": 0.0006989731387293113,
+      "S_CA": 0.2614366116395943,
+      "all_background": 0.025178399487839734,
+      "classical": 0.1218397616136851,
+      "level": 6,
+      "phantom": 3
+    },
+    {
+      "REV_C_classical": 0.02863524129643751,
+      "REV_C_minus_G4P": -0.0007247969681497615,
+      "S_CA": 0.313419252558399,
+      "all_background": 0.0035208049067901857,
+      "classical": 0.02936003826458727,
+      "level": 7,
+      "phantom": 1
+    },
+    {
+      "REV_C_classical": 0.2005987528099105,
+      "REV_C_minus_G4P": -0.0025510371432294066,
+      "S_CA": 0.258280519719649,
+      "all_background": 0.0034708768138352717,
+      "classical": 0.2031497899531399,
+      "level": 7,
+      "phantom": 2
+    },
+    {
+      "REV_C_classical": 0.7023165374697822,
+      "REV_C_minus_G4P": -0.0005604990264933551,
+      "S_CA": 0.2847087064894964,
+      "all_background": 0.5000243554379341,
+      "classical": 0.7028770364962755,
+      "level": 7,
+      "phantom": 3
+    }
+  ],
+  {
+    "REV-C_classical": {
+      "bca_exact_ties": 0
+    },
+    "REV_C_vs_G4P_max_abs_delta": 0.0025510371432294066,
+    "S-CA": {
+      "bca_exact_ties": 0
+    },
+    "classical": {
+      "bca_exact_ties": 0
+    }
+  }
+]

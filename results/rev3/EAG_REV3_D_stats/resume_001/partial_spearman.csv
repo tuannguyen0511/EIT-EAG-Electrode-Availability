@@ -1,0 +1,9 @@
+variant,method,n_seeds,method_stat,includes_zero_mask,rho,n_masks
+N0,S-CA,3,partial Spearman (rank residualization),True,0.48921493645396347,168
+N0,S-CA,3,partial Spearman (rank residualization),False,0.46421462113443845,167
+N0,classical,0,partial Spearman (rank residualization),True,0.794389127460707,168
+N0,classical,0,partial Spearman (rank residualization),False,0.7814575465305408,167
+N1,S-CA,3,partial Spearman (rank residualization),True,0.48041106627101227,168
+N1,S-CA,3,partial Spearman (rank residualization),False,0.4561491425457713,167
+N1,classical,0,partial Spearman (rank residualization),True,0.805745128034315,168
+N1,classical,0,partial Spearman (rank residualization),False,0.7932413294234073,167

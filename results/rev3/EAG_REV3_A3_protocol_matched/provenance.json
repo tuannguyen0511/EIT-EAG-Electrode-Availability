@@ -1,0 +1,57 @@
+{
+  "analysis_type": "post hoc, matched-linearization, no model selection",
+  "contact_impedance_ohm": 1e-06,
+  "frozen_modified": false,
+  "historical_numerical_tolerance_open": true,
+  "input_sha256": {
+    "01_data_real/REAL03_KTC2023/Codes_Python/Codes_Python/TrainingData/ref.mat": "105ad8efb5ebc00729b88e682760e5bf29ebb9d6b7db56cf695d9c1fb0b3e6c8",
+    "03_scripts/27_rev_oed.py": "860d96079cb9df22d689e68d7a2d6f5cd8e38fb9645376be3c442e10a537d659",
+    "03_scripts/37_rev3_metric_protocol.py": "6e22319e1dc5fcddc1ea8d69a6b87858e922ecaac6e614ce074f0eedac49271a",
+    "03_scripts/ktc_vendor/KTCFwd.py": "e9946ccac383fe533eb78d536ee97010faa324dac7918c88c2e9c0c0b09d24e0",
+    "03_scripts/ktc_vendor/KTCMeshing.py": "bb77f35caf4fe9f7e98b0af2fafc536f2adbfd3e6901131684163ea5bbe66a6d",
+    "03_scripts/ktc_vendor/KTCRegularization.py": "4ed7d9eff3729fd3111a28c2fb150882baf83dcf40b8ac010dcea459f9bc35cf",
+    "03_scripts/ktc_vendor/Mesh_sparse.mat": "9aeee4942bf418cde1c5610d71e2da98956f237578aad478584a1f34e77299b0",
+    "04_runs/EAG_REV3_A3_protocol/protocol_losses.csv": "639af66b0728f2565c4bc11457ff3744c9a9834f29c7f6c7203ef7451e3f41bf",
+    "04_runs/EAG_REV3_A3_protocol/provenance.json": "5e90de9b9374568ddef2f49bcbcf2a6e597ab1e728bde60100e637733339bbbb",
+    "04_runs/EAG_REV_A_oed/e10_pair.csv": "ea135f4185e8b0632d004df141e19086ada269802d0acad2ecc430af1992f290",
+    "04_runs/EAG_REV_A_oed/e10_single.csv": "83cc87a63e4f4aea1811309228ec25c7a600e8a53ecb41f85024fd3b6eb2f14d",
+    "04_runs/EAG_REV_A_oed/provenance.json": "9862432c569dc1dac1a97ef0e4527e0b89ac6b770d24521d122c74cd6ce10c2f"
+  },
+  "jacobian_sha256": {
+    "S0745": "cb8ee627409c07104b7732a261f9d582257f5efcb72cc6ea30da605a10b8ad58",
+    "S1000": "a6df18b0457407ea61870c32314e09ab5138e0f0f416224d5c59c89686dadd0e"
+  },
+  "jacobian_sigma_by_setting": {
+    "S0745": 0.745,
+    "S1000": 1.0
+  },
+  "noise_variance_formula": "(.05/100*abs(U))**2 + (.01/100*max(abs(U)))**2",
+  "output_sha256": {
+    "frozen_reference_validation.csv": "7677106be86183c50c209bafeb69fffe08329acfb8491077ee537809e39625f3",
+    "frozen_reference_validation.md": "c21411c9990545115f2c7a77871fe28fd4b4b2d5b5a95bf929a2a6ca9027caaa",
+    "number_trace.md": "6767aae0250d6e1b6ad6cd7829f184234158d3d81efa773b832e1137ffb4ef11",
+    "protocol_R_over_K_ratios.csv": "a398d4f44240963f2a7abab019b86d6976445f10d72bcee99e4258fa417bd4a3",
+    "protocol_R_pair_list.csv": "226b4686eb1301f24836d19d4b8b224f652ec0b7e9d1e259adfb0be3f6a5470d",
+    "protocol_comparison_side_by_side.csv": "6983732ec703f34f9b9f08715c74eaa46ccf75105856207b65aeb5d03a117672",
+    "protocol_comparison_side_by_side.md": "cb8c3456038e5f62c62182b68f4e4dbd0101495b3fd309427e636893071a2bc8",
+    "protocol_loss_summary.csv": "728460b60d794c6fcde537ea2e49d2c784a3ab2c706ac83c3e370b60eeb7b22f",
+    "protocol_loss_summary.md": "246ce7915fad875eb3f5b99a2ce3d4fd354ae3de3a124f531e9d72bdfc126794",
+    "protocol_losses.csv": "e5acf0601eafc9779960472ed9e4d45b07fc8ce2a615f396a4ffab06f14dc962",
+    "protocol_summary.csv": "aace09d9a969f9a274fdde8b7b3c31e42f7a32bf5d49f2c29908fd36c171e912",
+    "summary.json": "eb6923fe3c3824b78ff024050397820b125177dcc457e8b1426d4910698f2bda"
+  },
+  "posterior_numeric_backend": "torch.cuda float64 Cholesky",
+  "prior_sigma_S_per_m": 1.0,
+  "run_name": "EAG_REV3_A3_protocol_matched",
+  "script_path": "03_scripts/44_rev3_protocol_matched.py",
+  "script_sha256": "3e3747fef7dc68636d12db3b66a55a2d7aa357ef5b48e236e129782bf1a04eda",
+  "sealed_data_accessed": false,
+  "source_Jacobian_fem": "vendored KTC CPU; one Jacobian cache per sigma0",
+  "source_script_sha256": {
+    "03_scripts/27_rev_oed.py": "860d96079cb9df22d689e68d7a2d6f5cd8e38fb9645376be3c442e10a537d659",
+    "03_scripts/37_rev3_metric_protocol.py": "6e22319e1dc5fcddc1ea8d69a6b87858e922ecaac6e614ce074f0eedac49271a"
+  },
+  "status": "COMPLETE",
+  "training": false,
+  "utc": "2026-12-06T13:47:03.833320+00:00"
+}

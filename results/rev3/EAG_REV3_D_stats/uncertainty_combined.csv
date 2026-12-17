@@ -1,0 +1,2 @@
+status,n_available,n_required,u_c,U_2uc,partial_RSS,mc_sd,mc_lo,mc_hi,n_MC,independence_assumed
+partial RSS only; NOT full combined uncertainty,1,7,,,0.006985421550742162,0.006459468623276901,-0.018830355223271686,0.012767084906461626,200,True

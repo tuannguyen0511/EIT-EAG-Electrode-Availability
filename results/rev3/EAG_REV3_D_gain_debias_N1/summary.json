@@ -1,0 +1,131 @@
+{
+  "run_name": "EAG_REV3_D_gain_debias_N1",
+  "status": "COMPLETE",
+  "analysis_type": "post hoc oracle sensitivity; not deployable; no model selection",
+  "published_uc": 0.0596,
+  "published_uncertainty_changed": false,
+  "bias_summary": {
+    "b_incl_mean": 0.0024632122061592197,
+    "b_incl_min": -0.01759524564209869,
+    "b_incl_max": 0.043060481994621425,
+    "b_incl_sd": 0.011228442986875139,
+    "b_A2_mean": 0.07166308835594448,
+    "b_A2_min": 0.040325370196352406,
+    "b_A2_max": 0.11347655983348703,
+    "b_A2_sd": 0.015947103261487763,
+    "reference_scale_median": 1.0557026821616629
+  },
+  "N0_reference": {
+    "SCA_mean": 0.557178403417816,
+    "classical_mean": 0.4910825616560726,
+    "D": 0.0660958417617435,
+    "relation_to_0p05": "above"
+  },
+  "scenarios": [
+    {
+      "scenario": "baseline_N1",
+      "label": "frozen C N1; b=0 control",
+      "SCA_mean": 0.5327670527696297,
+      "classical_mean": 0.4912643573233845,
+      "D": 0.041502695446245345,
+      "percentile_lo": -0.046618948131124875,
+      "percentile_hi": 0.1186114806004706,
+      "bca_lo": -0.05560028895954264,
+      "bca_hi": 0.11246414675878828,
+      "stratified_lo": -0.034666604771756766,
+      "stratified_hi": 0.11747840959807836,
+      "stratified_sd": 0.03893847387841728,
+      "relation_to_0p05": "below",
+      "n_phantoms": 21,
+      "n_seeds": 3,
+      "n_bootstrap": 10000
+    },
+    {
+      "scenario": "S1",
+      "label": "oracle inclusion-only correction; refit development R1",
+      "SCA_mean": 0.543257873337726,
+      "classical_mean": 0.4903612034116347,
+      "D": 0.052896669926091565,
+      "percentile_lo": -0.03636241488062672,
+      "percentile_hi": 0.1310115680870737,
+      "bca_lo": -0.044685242144363785,
+      "bca_hi": 0.12463023976784594,
+      "stratified_lo": -0.022672803655225608,
+      "stratified_hi": 0.12867182478928285,
+      "stratified_sd": 0.03842678061998539,
+      "relation_to_0p05": "above",
+      "n_phantoms": 21,
+      "n_seeds": 3,
+      "n_bootstrap": 10000
+    },
+    {
+      "scenario": "S2",
+      "label": "oracle inclusion-only correction; frozen N1 R1",
+      "SCA_mean": 0.5433466800210852,
+      "classical_mean": 0.4903612034116347,
+      "D": 0.05298547660945069,
+      "percentile_lo": -0.03633868364021082,
+      "percentile_hi": 0.13121784477073725,
+      "bca_lo": -0.044648519854502675,
+      "bca_hi": 0.12465057342929933,
+      "stratified_lo": -0.022624938775607353,
+      "stratified_hi": 0.12884396706631765,
+      "stratified_sd": 0.03844406587028737,
+      "relation_to_0p05": "above",
+      "n_phantoms": 21,
+      "n_seeds": 3,
+      "n_bootstrap": 10000
+    },
+    {
+      "scenario": "S3",
+      "label": "contains FEM reference-scale offset; oracle A2 correction; refit development R1",
+      "SCA_mean": 0.42516732888514563,
+      "classical_mean": 0.4828166099572789,
+      "D": -0.057649281072133164,
+      "percentile_lo": -0.160421564618877,
+      "percentile_hi": 0.03858787838844274,
+      "bca_lo": -0.16710860213200682,
+      "bca_hi": 0.033329956090667516,
+      "stratified_lo": -0.14883704258282332,
+      "stratified_hi": 0.028815360342716125,
+      "stratified_sd": 0.04483598998502747,
+      "relation_to_0p05": "below",
+      "n_phantoms": 21,
+      "n_seeds": 3,
+      "n_bootstrap": 10000
+    }
+  ],
+  "calibration": [
+    {
+      "scenario": "baseline_N1",
+      "a": -0.018188235602942155,
+      "b": 1.2683627032618003,
+      "n_dev": 4,
+      "refit": false
+    },
+    {
+      "scenario": "S1",
+      "a": -0.01748767153235187,
+      "b": 1.2672770353804912,
+      "n_dev": 4,
+      "refit": true
+    },
+    {
+      "scenario": "S2",
+      "a": -0.018188235602942155,
+      "b": 1.2683627032618003,
+      "n_dev": 4,
+      "refit": false
+    },
+    {
+      "scenario": "S3",
+      "a": -0.09203091064720179,
+      "b": 1.5990040793771705,
+      "n_dev": 4,
+      "refit": true
+    }
+  ],
+  "baseline_control_count": 84,
+  "max_control_error": 5.551115123125783e-17,
+  "elapsed_seconds": 117.46771270000318
+}

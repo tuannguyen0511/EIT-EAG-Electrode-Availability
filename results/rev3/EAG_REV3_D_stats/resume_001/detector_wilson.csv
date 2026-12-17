@@ -1,0 +1,14 @@
+metric,severity,role,n_success,denominator,rate,ci95_low,ci95_high,source
+flag,0.01,current,75,95,0.7894736842105263,0.6970685238054649,0.8593781399348402,04_runs/EAG_REV_D2_detector/detection_all.csv
+correct_localisation,0.01,current,75,95,0.7894736842105263,0.6970685238054649,0.8593781399348402,04_runs/EAG_REV_D2_detector/detection_all.csv
+correct_given_flag,0.01,current,75,75,1.0,0.9512761575171942,1.0,04_runs/EAG_REV_D2_detector/detection_all.csv
+flag,0.01,measuring_only,1,105,0.009523809523809525,0.0016831692328561979,0.05198625861188972,04_runs/EAG_REV_D2_detector/detection_all.csv
+correct_localisation,0.01,measuring_only,0,105,0.0,0.0,0.035294076929109915,04_runs/EAG_REV_D2_detector/detection_all.csv
+correct_given_flag,0.01,measuring_only,0,1,0.0,0.0,0.7934506856227627,04_runs/EAG_REV_D2_detector/detection_all.csv
+flag,1.0,current,91,95,0.9578947368421052,0.8966912227790326,0.9835062271374501,04_runs/EAG_REV_D2_detector/detection_all.csv
+correct_localisation,1.0,current,91,95,0.9578947368421052,0.8966912227790326,0.9835062271374501,04_runs/EAG_REV_D2_detector/detection_all.csv
+correct_given_flag,1.0,current,91,91,1.0,0.9594959960711197,0.9999999999999999,04_runs/EAG_REV_D2_detector/detection_all.csv
+flag,1.0,measuring_only,1,105,0.009523809523809525,0.0016831692328561979,0.05198625861188972,04_runs/EAG_REV_D2_detector/detection_all.csv
+correct_localisation,1.0,measuring_only,0,105,0.0,0.0,0.035294076929109915,04_runs/EAG_REV_D2_detector/detection_all.csv
+correct_given_flag,1.0,measuring_only,0,1,0.0,0.0,0.7934506856227627,04_runs/EAG_REV_D2_detector/detection_all.csv
+clean_false_alarm,all,all,1,200,0.005,0.0008831687156009797,0.027773704397892937,04_runs/EAG_REV_D2_detector/detection_all.csv

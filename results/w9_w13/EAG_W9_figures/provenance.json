@@ -1,0 +1,243 @@
+{
+ "utc": "2026-12-14T03:45:02.053278+00:00",
+ "host_os": "Windows-10-10.0.26300-SP0",
+ "status": "PASS",
+ "script_sha256": "5a5fe345aa5680936463a9c13bb6832f5a79e4b8455c5d2e5ce246f2c656b8c2",
+ "note": "post hoc (REV3), no model selection on sealed data; bootstrap 10000, seed 42",
+ "checks": {
+  "levels S-CA L1": {
+   "got": 0.7623897249204257,
+   "expected": 0.762,
+   "tol": 0.001
+  },
+  "levels S-CA L2": {
+   "got": 0.8473084836234683,
+   "expected": 0.847,
+   "tol": 0.001
+  },
+  "levels classical L1": {
+   "got": 0.8503329973381458,
+   "expected": 0.85,
+   "tol": 0.001
+  },
+  "levels S-CA mean": {
+   "got": 0.5571784034178161,
+   "expected": 0.557,
+   "tol": 0.0006
+  },
+  "pearson residual_first_neighbour": {
+   "got": 0.9965599459255003,
+   "expected": 0.997,
+   "tol": 0.001
+  },
+  "pearson residual_second_neighbour": {
+   "got": 0.9692791215000154,
+   "expected": 0.969,
+   "tol": 0.001
+  },
+  "pearson residual_far": {
+   "got": 0.7038185301540913,
+   "expected": 0.704,
+   "tol": 0.001
+  },
+  "GA-SB mean": {
+   "got": 0.07140980764398212,
+   "expected": 0.071,
+   "tol": 0.001
+  },
+  "GA-SB lo": {
+   "got": 0.02150745123331543,
+   "expected": 0.022,
+   "tol": 0.001
+  },
+  "GA-SB hi": {
+   "got": 0.13781238647612565,
+   "expected": 0.138,
+   "tol": 0.001
+  },
+  "S-CA unseen k12": {
+   "got": 0.452977394213,
+   "expected": 0.453,
+   "tol": 0.001
+  },
+  "classical unseen k12": {
+   "got": 0.4516325133052107,
+   "expected": 0.452,
+   "tol": 0.001
+  },
+  "rho pooled": {
+   "got": 0.9195945458480629,
+   "expected": 0.92,
+   "tol": 0.005
+  },
+  "rho within k": {
+   "got": 0.37306625990703624,
+   "expected": 0.37,
+   "tol": 0.005
+  },
+  "rescore classical L1_P1 None": {
+   "got": 0.9222647894856927,
+   "expected": 0.9222647894856926,
+   "tol": 1e-06
+  },
+  "rescore S-B_s42 L1_P1 None": {
+   "got": 0.962970342796291,
+   "expected": 0.962970342796291,
+   "tol": 1e-06
+  },
+  "rescore S-CA_s42 L1_P1 None": {
+   "got": 0.9663657717223816,
+   "expected": 0.9663657717223815,
+   "tol": 1e-06
+  },
+  "rescore classical L4_P1 None": {
+   "got": 0.5387595866174211,
+   "expected": 0.5387595866174211,
+   "tol": 1e-06
+  },
+  "rescore S-B_s42 L4_P1 None": {
+   "got": 0.5706124381494444,
+   "expected": 0.5706124381494444,
+   "tol": 1e-06
+  },
+  "rescore S-CA_s42 L4_P1 None": {
+   "got": 0.6107820791557158,
+   "expected": 0.6107820791557158,
+   "tol": 1e-06
+  },
+  "rescore classical L7_P1 None": {
+   "got": 0.02900354001123826,
+   "expected": 0.02900354001123829,
+   "tol": 1e-06
+  },
+  "rescore S-B_s42 L7_P1 None": {
+   "got": 0.27430154457479244,
+   "expected": 0.2743015445747924,
+   "tol": 1e-06
+  },
+  "rescore S-CA_s42 L7_P1 None": {
+   "got": 0.28060915906339384,
+   "expected": 0.2806091590633938,
+   "tol": 1e-06
+  },
+  "rescore classical L1_P3 None": {
+   "got": 0.7552627896786342,
+   "expected": 0.7552627896786342,
+   "tol": 1e-06
+  },
+  "rescore S-B_s42 L1_P3 None": {
+   "got": 0.3344818670845598,
+   "expected": 0.3344818670845598,
+   "tol": 1e-06
+  },
+  "rescore S-CA_s42 L1_P3 None": {
+   "got": 0.3223932267386424,
+   "expected": 0.3223932267386425,
+   "tol": 1e-06
+  },
+  "rescore classical L1_P1 M093": {
+   "got": 0.887451170756387,
+   "expected": 0.887451170756387,
+   "tol": 1e-06
+  },
+  "rescore S-B_s42 L1_P1 M093": {
+   "got": 0.9418040838525565,
+   "expected": 0.9418040838525565,
+   "tol": 1e-06
+  },
+  "rescore S-CA_s42 L1_P1 M093": {
+   "got": 0.9338963625433544,
+   "expected": 0.9338963625433545,
+   "tol": 1e-06
+  },
+  "rescore classical L1_P1 M097": {
+   "got": 0.8855383245418937,
+   "expected": 0.8855383245418937,
+   "tol": 1e-06
+  },
+  "rescore S-B_s42 L1_P1 M097": {
+   "got": 0.9271781973834132,
+   "expected": 0.9271781973834132,
+   "tol": 1e-06
+  },
+  "rescore S-CA_s42 L1_P1 M097": {
+   "got": 0.9307793574936625,
+   "expected": 0.9307793574936625,
+   "tol": 1e-06
+  }
+ },
+ "inputs": {
+  "04_runs/EAG_REV3_C_eval/scores/S-CA_s42/level_scores.csv": "6685c57d596e154bf682006e31ecacb15f7565c9fc0228a0123bd1fdfded5bb6",
+  "04_runs/EAG_REV3_C_eval/scores/S-CA_s43/level_scores.csv": "282e93447f8168de87d7955423bc03d6d26af65ed1556cc90049c4669a325218",
+  "04_runs/EAG_REV3_C_eval/scores/S-CA_s44/level_scores.csv": "f66046ea30416b76015707945c93595c71d7849560f91d5cad333c65087f9233",
+  "04_runs/EAG_REV3_C_eval/scores/S-T_s42/level_scores.csv": "63f95080ee0428a21e4e74d4c0f908ab6f227dfba0cc83e765dbb6c930a3a25d",
+  "04_runs/EAG_REV3_C_eval/scores/S-T_s43/level_scores.csv": "80ae2d05754c3df9b917a343b275a78f7e3f095e8ecf5e807648c99bc93694bc",
+  "04_runs/EAG_REV3_C_eval/scores/S-T_s44/level_scores.csv": "a2887605f74c409994215f4ec0ed3479a77f2a68c2e3580b0390fc71e178e025",
+  "04_runs/EAG_REV3_C_eval/scores/S-B_s42/level_scores.csv": "28aa51777972d7833986acf4db0d9c2d65cf29fd06c734550adb0aa4193220d7",
+  "04_runs/EAG_REV3_C_eval/scores/S-B_s43/level_scores.csv": "cf41275a10fe8ed7ca51d409b1a17a67e0dbb6ab763a1c1a88bdca7339f11e77",
+  "04_runs/EAG_REV3_C_eval/scores/S-B_s44/level_scores.csv": "4f676f7ba402a20b1b88f385f037dca2fe2d33bc7fb6619bd9891e380b07e206",
+  "04_runs/EAG_REV3_C_eval/scores/classical/level_scores.csv": "16ab5a0834150b1018ad98938b9c71ef3b04da7cae20bd09f6b6928b5ec551f4",
+  "04_runs/EAG_REV3_A2_gain/phantom_gain_S_25.csv": "67cb3f29bc3c9045ca59bdefa592d7d05dac06a89825d7af386a72535e5d528c",
+  "04_runs/EAG_REV3_D_stats/resume_001/paired_contrasts.csv": "3397f811f1939b45268bae297fc3b1de9baf6aabc083aacbf91fb268f1784950",
+  "04_runs/EAG_REV3_C_eval/scores/S-CA_s42/mask_scores.csv": "724de7190827bf9ae3c8ac79657f471982c6ace33cc601ca984a0c3b17769e8a",
+  "04_runs/EAG_REV3_C_eval/scores/S-CA_s43/mask_scores.csv": "5ba738ea48407fa677ac8604f3fc45ee88c0598e1d622e286d383fde4035e150",
+  "04_runs/EAG_REV3_C_eval/scores/S-CA_s44/mask_scores.csv": "213ae9fb0080f146ca16bb3fa25bd14c76ab3d2cf9d87e3cbd49dcc4026b7c7d",
+  "04_runs/EAG_REV3_C_eval/scores/GA_s42/mask_scores.csv": "c3de5b5842a52a10eb88919da58b35d23b346a834af0a50ae094555a203b0d08",
+  "04_runs/EAG_REV3_C_eval/scores/GA_s43/mask_scores.csv": "89d87b5c852a44900ca95ee9781ba8908d86a538601131c4edf58b9277d8ae44",
+  "04_runs/EAG_REV3_C_eval/scores/GA_s44/mask_scores.csv": "cac97840410d5c3b9abaa084fe20cdbca4df352044f82eb68e4aa65a3653e453",
+  "04_runs/EAG_REV3_C_eval/scores/S-B_s42/mask_scores.csv": "b4d353d350c7355f83652a02346e03dbcbc3d109d28215aa9094de43efd454fc",
+  "04_runs/EAG_REV3_C_eval/scores/S-B_s43/mask_scores.csv": "4f057948e30c7b6746e2123ed87d08f7137ade4c257c680ee66627e8e16e142b",
+  "04_runs/EAG_REV3_C_eval/scores/S-B_s44/mask_scores.csv": "468a72700b8a33aaf24e0129dd94bfbd0359039c1ce78f07886e746f659b5126",
+  "04_runs/EAG_REV3_C_eval/scores/classical/mask_scores.csv": "b8e5ad267f1ea0bd4a9494d7e5d73c45b7ddf439ce500c2bffcf546995791bd3",
+  "04_runs/EAG_REV3_C_eval/scores/LC_s42/mask_scores.csv": "21a048a5fa307287f8a6a9fcabfe0b360e68a1746eb6ff72ab74b2d3cddc2ee8",
+  "04_runs/EAG_REV3_C_eval/scores/LC_s43/mask_scores.csv": "1d9c307b7cf8a6f27ecfcad0392280b0eabfed9406e968cb93771aa2a0ab6983",
+  "04_runs/EAG_REV3_C_eval/scores/LC_s44/mask_scores.csv": "54164d72e8604d888dc6ebfc25c53ee45e8531280b588a6dba57b515e7312275",
+  "04_runs/EAG_REV3_C_eval/scores/IMP_s42/mask_scores.csv": "fdb4a7b19a8fde6d2b20da8f9eac0b2c8fa98e69c8fe4075b744fc42b8bfdea3",
+  "04_runs/EAG_REV3_C_eval/scores/IMP_s43/mask_scores.csv": "5336f05a790bd93c99fade5d2895539fa559e13d37f34a7b548cdfd6def87070",
+  "04_runs/EAG_REV3_C_eval/scores/IMP_s44/mask_scores.csv": "6286fe7645acdc4127a410a381df28dd9a3e36682e619a48b08e3c66e68c1399",
+  "04_runs/EAG_REV3_C_eval/sim_aggregate.csv": "6d2beb41258ece5b77c1dafd9ad1124760709018a9f5646f23ab3f071b617ba2",
+  "04_runs/EAG_REV3_C_eval/mask_aggregate.csv": "838cc5e1f6f335d338513131c0b9bca1126c2a975cc9812ac46ee666a43e598a",
+  "04_runs/EAG_S02_masks_A1/mask_battery_v1.json": "bf71659b1cf2c87b7e48550cec928dff75d164493710480a15b87547e8dd93f7",
+  "04_runs/EAG_REV3_C_eval/predictions/classical/L1_P1.npz": "da7c71ccc1422e965c28603848826f6814012514a2b280f789b5ee610c681956",
+  "01_data_real/REAL03_KTC2023/EvaluationData/EvaluationData/GroundTruths/level_1/1_true.mat": "8162487d82f7572e29de53d05c5659afe68f37dcac9252aae7e17a98765104c6",
+  "04_runs/EAG_REV3_C_eval/predictions/S-B_s42/L1_P1.npz": "3a130ca9db07d241d23575244d2916ec4486049ec4fcfd7e23ae47c2b7fb80fa",
+  "04_runs/EAG_REV3_C_eval/predictions/S-CA_s42/L1_P1.npz": "09a31553c4b1719290b32a461060c06a56cdd019265bcfd891014c95550b0726",
+  "01_data_real/REAL03_KTC2023/EvaluationData/EvaluationData/GroundTruths/level_4/1_true.mat": "55713b9b98574efcca70d7be481b12981000d0712444656e3192bd7dd354634d",
+  "04_runs/EAG_REV3_C_eval/predictions/classical/L4_P1.npz": "2cc33f079b5ff2753215be4da6bfa370822fef042e213c0cea3bfcf7da318dad",
+  "04_runs/EAG_REV3_C_eval/predictions/S-B_s42/L4_P1.npz": "76835f1780e162e0234542271d8b1cf2a868f8e082dce0fbe2ae8f4852f30fa3",
+  "04_runs/EAG_REV3_C_eval/predictions/S-CA_s42/L4_P1.npz": "513075fa475a467c3587c28877e519a3beec89383cdc5bdc4fd29570967964c4",
+  "01_data_real/REAL03_KTC2023/EvaluationData/EvaluationData/GroundTruths/level_7/1_true.mat": "fb63bdac400f53823e097cba3fe2246f0833c96242ce0f9d2d6a99ac66c409ea",
+  "04_runs/EAG_REV3_C_eval/predictions/classical/L7_P1.npz": "cc9c3db8706fba95946df658005aeb131b59c4cae79728bd6cb82308b904f330",
+  "04_runs/EAG_REV3_C_eval/predictions/S-B_s42/L7_P1.npz": "448119b59c06e53b0d3cf1e87ac975dc805f5a3cc1492a7e642df66bac4ad5d7",
+  "04_runs/EAG_REV3_C_eval/predictions/S-CA_s42/L7_P1.npz": "143810fb082e3a1080cc77a3d2c91d8d85580fa94e99e480e993e201333adebf",
+  "01_data_real/REAL03_KTC2023/EvaluationData/EvaluationData/GroundTruths/level_1/3_true.mat": "a983fc597a4462050d02b2f15e3ef23cfd271e0070bfbec7e0e89661284ee529",
+  "04_runs/EAG_REV3_C_eval/predictions/classical/L1_P3.npz": "3d3179cc72719a291b9d05264ac48d943449b37de76937db2f552e57b9e49766",
+  "04_runs/EAG_REV3_C_eval/predictions/S-B_s42/L1_P3.npz": "ffacf548c9633b482f7a0d928b4c9041a8e67c4570dcefa71ef48fe261dde383",
+  "04_runs/EAG_REV3_C_eval/predictions/S-CA_s42/L1_P3.npz": "03bbd3aa4e8abe3066fa4d952095565f6410be329878a573a5f135f5e2e821bd",
+  "04_runs/EAG_REV3_A3_metric/per_prediction_per_class.csv": "346a020635e6a358719f90c3402c23ffeb543250253653e435e48c5c3916c9a1"
+ },
+ "outputs": {
+  "fig03_sealed_levels_w9.csv": "2e23cc64754f82755d577d7370b6bca2e2140abd133edd4e8a193abe58f01749",
+  "fig03_sealed_levels_w9.pdf": "2190975a63eebc1da6be250781857fd184fd5a25abfe8e341bed714579e3969f",
+  "fig03_sealed_levels_w9.png": "7b76b1febcbac89235bbd60568aea464b8e378b754439f74ace3cc578a7bab6e",
+  "fig03_sealed_levels_w9.svg": "8de867a5e6a2781cff1abe16aadc0e7273c51747dc25a42e630d12e4627cd46f",
+  "fig04_gain_mechanism_w9.pdf": "3d0fc6f5247403889296fe1a795a845289f1613b21bde25f9cdfac4eb1221e95",
+  "fig04_gain_mechanism_w9.png": "c046c99ff60b11cf573900ea68f9a08c0d405607fda9cc8497824399176d83a9",
+  "fig04_gain_mechanism_w9.svg": "941c2f85691563dccac460755fb6d952491f12513a26354f2b5d8d57604c0694",
+  "fig04a_residuals.csv": "1a9dcbec96fb5ee94053fae18655521527a2d9c5dadfa24fd2400211accfc71d",
+  "fig04b_contrasts.csv": "656086c04560fdd2256d853fe294c0e0eeb38df038b62445054e7ac70af8dbe4",
+  "fig05_sim_vs_measured_masks_w9.csv": "4b1e0c9621266a4739e3c15c06836f592daf2dbcbf4cede1a99d7046ffe0e924",
+  "fig05_sim_vs_measured_masks_w9.pdf": "74ea1623a76eca9683a55be7a1fe5e4461a7e204293ab7760fb2da76dffd9f22",
+  "fig05_sim_vs_measured_masks_w9.png": "da16f06b6ed53ca737030bfedb8b465304c8fe1588abd36f95d7aae8f4b4c8e3",
+  "fig05_sim_vs_measured_masks_w9.svg": "7a2646f760dcde83b41c4619b5abc8a70bf37a3d0c4950bd92a6c77e8330589a",
+  "fig06_sealed_masks_by_k_w9.csv": "3ef1deb3af05472b0e8bb0e391b7b7191c7f9a411f49ae7053c63faee4eb08d9",
+  "fig06_sealed_masks_by_k_w9.pdf": "6bac9491e9f68165e99f7850de58243f332a929eec0314528669e28d74471c70",
+  "fig06_sealed_masks_by_k_w9.png": "b6d9da4b979cb96ad7dca456255103e5cf331a6c2883774699c8b9680ec26217",
+  "fig06_sealed_masks_by_k_w9.svg": "bfdb716171aaf7ced4a193819dbef0877c6792e196e399bcaac8a8cb705d4d09",
+  "fig07_gallery_w9.csv": "f8b1b7b46a9211218c1bb0d5c4d4ab7c17e1bf203bdc1a3dbd8415e791946623",
+  "fig07_gallery_w9.pdf": "f2067f8d88a1ef3c652ed9a3e8a9dbcfd9f9f4091a0506fe4a83434927b09dee",
+  "fig07_gallery_w9.png": "f4a3d1234581dd6e4e0c20d465b64a0bf24d1c4d8617b3d2027e976386a0182f",
+  "fig07_gallery_w9.svg": "058edb3652f7baa23f63a468de0f4862b6e196e3274423fbc77dcd5ce8abd865",
+  "mm_contrasts.csv": "6055ab58430236315a3893563360913e7c435a1af01924043cdce05b78f9084a"
+ }
+}

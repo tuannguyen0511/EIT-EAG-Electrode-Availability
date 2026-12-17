@@ -1,6 +1,6 @@
 # Where Electrodes Fail Matters: Electrode-Availability Generalization in Learned EIT
 
-Version: v1.1.0 (2026-11).
+Version: v1.2.0 (2026-12).
 
 A single-network architecture processes arbitrary electrode subsets in electrical impedance tomography (EIT). The study examines electrode-location effects using optimal experimental design (OED) descriptors and contact/gain perturbation augmentation. It includes a pre-specified and SHA-256 hash-locked (not deposited in a public registry), one-shot sealed evaluation on the 21 KTC2023 evaluation phantoms, alongside simulation and exploratory 16-electrode analyses. Post hoc analyses (REV2) indicate that the benefit on measured data is associated with robustness to a global gain mismatch between simulation and the KTC2023 hardware. The sealed data and raw datasets are not distributed in this repository.
 
@@ -96,9 +96,60 @@ Verify each downloaded asset against its SHA-256 digest:
 
 Automatically moved result files above 50 MB are listed in the release report and SHA256SUMS.txt.
 
+### v1.2.0 new release assets
+
+| Asset | Release | SHA-256 |
+|---|---|---|
+| `release_assets/EAG_REV3_B_AMP_s42_best.pt` | v1.2.0 | `a467bc42d0d7b805fb1bb7cbf4f2fef87d82364c42d2938b5292a9ce8a1391e5` |
+| `release_assets/EAG_REV3_B_AMP_s43_best.pt` | v1.2.0 | `a00f73243b253ba24792525d92d77c52753a07e192133d197f73acb5dc5f9927` |
+| `release_assets/EAG_REV3_B_AMP_s44_best.pt` | v1.2.0 | `ac0e4ad4939bdb6b0ad10a6661c228ae12998d6fe4b0f9d3cba862001d6426dc` |
+| `release_assets/EAG_REV3_B_GACA_s43_best.pt` | v1.2.0 | `5157bb55216acc84126420d51ebe436964053c0b9edde39b92371fa8e85a6438` |
+| `release_assets/EAG_REV3_B_GACA_s44_best.pt` | v1.2.0 | `d9a1421eb5ed3bb8c28f616dd8da2104c96f6d62f519a35be2bd5abbb1b33375` |
+| `release_assets/EAG_REV3_B_GA_s43_best.pt` | v1.2.0 | `322b835a8a61527e05db25e8ea763baa0285063fa76fa011e0ee43100ecd07ad` |
+| `release_assets/EAG_REV3_B_GA_s44_best.pt` | v1.2.0 | `0612e8065724c1bb13b49023361e5987ecbd7dbcf0338abd894f72cc22ce5c3c` |
+| `release_assets/EAG_REV3_B_LC_s43_best.pt` | v1.2.0 | `d2b4e06247ada92eead3611d38cedcb5095fd01d3a74746c177528a127b85f52` |
+| `release_assets/EAG_REV3_B_LC_s44_best.pt` | v1.2.0 | `426fb912fe7e6c472dcf464da932d7c4c4a31b9c0f7f210e22953c86a9ec9e3a` |
+| `release_assets/EAG_REV3_B_NM_s42_best.pt` | v1.2.0 | `37434dfbc9c0e2d508501f10454d3e34a80df01aa7b62bfb08f1f7be740b1426` |
+| `release_assets/EAG_REV3_B_NM_s43_best.pt` | v1.2.0 | `768d8eddc390746c9adf830d15aab2d59cae85b6a74a927ee28365ca2fb8ddfb` |
+| `release_assets/EAG_REV3_B_NM_s44_best.pt` | v1.2.0 | `038aadb56995ca8460580f64799a6f94c2fd955bc473cbe2f4bba6f443e2dd0b` |
+| `release_assets/EAG_REV3_B_PA_s43_best.pt` | v1.2.0 | `aec464576d883ca8f1aafb7514f3b54a2371f24a3488ba7f2ec2293d6fc558c4` |
+| `release_assets/EAG_REV3_B_PA_s44_best.pt` | v1.2.0 | `bb752e31a457de1a8bc6a203aaec033049e797584adf1720b163ebbdd68f23ad` |
+| `release_assets/EAG_W9_ft4_GA_s42_N0.pt` | v1.2.0 | `29c37e4127a9b30bef0b15ce33894529f49cbb2acede64d1bad03039cc1d01ca` |
+| `release_assets/EAG_W9_ft4_GA_s42_N1.pt` | v1.2.0 | `6303a0f8d0ea761b38e300eee60eaa9fd9bdca091e44e61aafe152b2d329dc8b` |
+| `release_assets/EAG_W9_ft4_GA_s43_N0.pt` | v1.2.0 | `698164b3740206a2e3db07602f860cefdbcb720633cd413eb7f5859c5c0f110f` |
+| `release_assets/EAG_W9_ft4_GA_s43_N1.pt` | v1.2.0 | `722dcd751963e33c6ee423caf88091ea67b053ae5e301131bd79775f8f628c81` |
+| `release_assets/EAG_W9_ft4_GA_s44_N0.pt` | v1.2.0 | `f9848fa874bb140dce9655741e806f69f5abe40aba97fb84b61730fef79fc541` |
+| `release_assets/EAG_W9_ft4_GA_s44_N1.pt` | v1.2.0 | `e3a667d706076e937a4994a65626a092379bfb55707c28f31334e8e339f7edc4` |
+| `release_assets/EAG_W9_ft4_S-CA_s42_N0.pt` | v1.2.0 | `4d41dbaeacf0b828193416e0782c015b7e9958689308fb90ab1f9f013f5ea4bc` |
+| `release_assets/EAG_W9_ft4_S-CA_s42_N1.pt` | v1.2.0 | `d6a7548857dec8669e533a25699ae84ddf46d566bf2c11397f2fe9ce2ea6fc1f` |
+| `release_assets/EAG_W9_ft4_S-CA_s43_N0.pt` | v1.2.0 | `bf8707e49b7376af6d0d0d481ac056bc506d17221353867e27c497c6e63dd2c5` |
+| `release_assets/EAG_W9_ft4_S-CA_s43_N1.pt` | v1.2.0 | `e6051fad7c7efd4b9802ee330e8ca5608fb9a361a9c432f58773b4280519ac6a` |
+| `release_assets/EAG_W9_ft4_S-CA_s44_N0.pt` | v1.2.0 | `f1c09444f1729972f37696ee1da36e52a0a278df5b3b3d66759965e96e3399d8` |
+| `release_assets/EAG_W9_ft4_S-CA_s44_N1.pt` | v1.2.0 | `ba6a039094d3a41dcb126ee7c83bece8145f0ca8ce21ed04f6d0e3fdb22c1270` |
+| `release_assets/EAG_W9_net16_s42_best.pt` | v1.2.0 | `0bf46427446f48826305ab8b228ca399ca7e779873ba86d9d79ed55d92e10ff3` |
+| `release_assets/EAG_W9_net16_s43_best.pt` | v1.2.0 | `213fa1c90153ace1dd72164713171fb013944d538c32a8eaf0497dd312007196` |
+| `release_assets/EAG_W9_net16_s44_best.pt` | v1.2.0 | `28fd6142ae256a856f32166631ce25331332bf1a773aca3d55eba04fcd6844f1` |
+| `release_assets/EAG_W9_net16_vs_s42_best.pt` | v1.2.0 | `1c568438d21a82fcbd24a47dcc856d8dc69412274da02334605ab58eaf5dd012` |
+| `release_assets/EAG_W9_net16_vs_s43_best.pt` | v1.2.0 | `31bdf41694e0d074ca46597d47c69a1175d325dc0473fdef5459988c2ec81164` |
+| `release_assets/EAG_W9_net16_vs_s44_best.pt` | v1.2.0 | `152d45aac2324341b7f814ed67cd849268f023143f7c3825d6ba246e528157f6` |
+| `release_assets/oversized_results_v120.zip` | v1.2.0 | `fef2ed933e7886f43963593c4d41daf9b86346e9e68ea210f9362194eb52ff40` |
+
 ## Software versions
 
 Recorded Python interpreter: `not reported`. The Python package requirements are in `requirements.txt`; unreported versions remain unpinned.
+
+## Analyses added in v1.2.0
+
+| Folder | Analysis | Type | Scripts |
+|---|---|---|---|
+| `results/rev3` | multi-seed baselines, evaluation, uncertainty, gain trace, OED audit | post hoc | 36–47 |
+| `results/w9_w13` (TV) | nonlinear total-variation comparator | post hoc | 50, 51, 68 |
+| own tank | own 16-electrode tank; electrode loss emulated by channel removal, no electrode physically disconnected; raw recordings on request | post hoc | 52–54, 58 |
+| open 16-electrode data | KIT4 and Deng datasets | post hoc | 55–57, 59–63 |
+| 16-electrode networks | networks trained for the 16-electrode tanks | post hoc | 64, 65, 69, 70 |
+| fine-tuning | four-sample fine-tuning | post hoc | 66 |
+| figures | paper figures | – | 48, 49, 67, 71–73 |
+| GUM | uncertainty budget with Welch–Satterthwaite | post hoc | 74 |
 
 ## Citation
 

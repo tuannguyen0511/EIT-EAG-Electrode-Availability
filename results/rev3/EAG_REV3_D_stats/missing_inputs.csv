@@ -1,0 +1,10 @@
+section,reason
+REV3-C,run directory missing
+association,Missing C simulation/mask scores or descriptors
+raw uncertainty,"Need three complete C N0 S-CA seeds, classical levels, frozen raw inputs and matching checkpoints"
+uncertainty,phantom_sampling unavailable
+uncertainty,training_seeds unavailable
+uncertainty,gain_N0_N1 unavailable
+uncertainty,gain_bias unavailable
+uncertainty,calibration unavailable
+uncertainty,repeatability_primary unavailable

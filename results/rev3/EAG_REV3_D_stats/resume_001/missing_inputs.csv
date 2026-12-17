@@ -1,0 +1,9 @@
+section,reason
+coverage,mask S-T N1 s42 incomplete; skipped
+coverage,mask S-T N1 s43 incomplete; skipped
+coverage,mask S-T N1 s44 incomplete; skipped
+association,k=0 has 1 masks; undefined within-k association
+raw uncertainty,C baseline replay exceeds 0.001; no raw perturbation uncertainty estimated
+uncertainty,gain_bias unavailable
+uncertainty,calibration unavailable
+uncertainty,repeatability_primary unavailable

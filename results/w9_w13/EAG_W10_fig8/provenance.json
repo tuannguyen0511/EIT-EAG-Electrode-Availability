@@ -1,0 +1,9 @@
+{
+ "script_sha256": "2e196d23a0c7298e5ac618ac2bd7045c84b88130137d3e0c69111830d1118bd3",
+ "source_runs": [
+  "EAG_W9_own_tank",
+  "EAG_W9_open16_final",
+  "EAG_W9_real02",
+  "EAG_W9_net16_vs_eval"
+ ]
+}

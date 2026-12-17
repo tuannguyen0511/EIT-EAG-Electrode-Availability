@@ -146,3 +146,7 @@ The classical baseline uses the first 200 test rows in `split.csv` order.
 | C3 finalization script | `03_scripts/10b_block_c_finalize_r1.py` | `19f41f4ea2380f06a73e8fa96c73210db86b113634618ffd5df06f0165a0de06` |
 
 G1/G2 source documents are carried forward. Their PASS determinations are not independently revalidated by this C3 finalization.
+
+REV3 and W9 numbers: `04_runs/EAG_W9_figures/NUMBER_TRACE_REV3_merged.md` (SHA-256 `0b58c999c0247d78efa8e6b7c5027a9fbd6d2ca470e7cc9d4ecd0519ba0593f9`, 2026-12-14).
+
+W9 Section IV-E intervals (rho within k, angular gap, OED_D slopes): `04_runs/EAG_W9_association_ci/association_ci.csv` (SHA-256 `efabf81f02aeac2d8093c76c98709c598c0608aa9810ce1f61a5d87ed5439fe5`).

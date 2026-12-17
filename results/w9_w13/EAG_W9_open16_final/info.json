@@ -1,0 +1,36 @@
+{
+ "settings_from": {
+  "prior_length_cm": 1.5,
+  "prior_sd": 0.3,
+  "sim_mean_error_mm": 2.5709906958684696,
+  "noise": 0.03,
+  "sha256": {
+   "Contrast_final.xlsx": "78083f486c9edd3102e306395dc6179e8b2bcc2f2af9bd85f26c941acf4cdd5f",
+   "Contrast_final_1VAT.xlsx": "6a9d5718bbde407c9092c5fdf642a1bf3f50e2ed2631f834a50e660fd2d69973"
+  }
+ },
+ "info": {
+  "REAL01": {
+   "corr_log_vh_model": 0.9967539704128965,
+   "channels_excluded": 0,
+   "registration_best3_mm": [
+    [
+     5.54,
+     0,
+     0
+    ],
+    [
+     23.46,
+     15,
+     0
+    ],
+    [
+     26.82,
+     1,
+     0
+    ]
+   ],
+   "n_objects": 48
+  }
+ }
+}

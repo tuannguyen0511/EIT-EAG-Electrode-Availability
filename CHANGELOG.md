@@ -2,7 +2,8 @@
 
 ## Unreleased
 
-- README: statement on AI support and approval by the authors.
+- README: statement on AI support and approval by the authors; the meaning of "Director" in the records is explained.
+- `EAG_REV3_R_reviewer_checks`: note that refers to this statement.
 
 ## v1.3.0 (2026-12-22)
 

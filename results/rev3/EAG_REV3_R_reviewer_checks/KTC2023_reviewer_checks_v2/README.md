@@ -8,6 +8,8 @@
 | **Ngôn ngữ** | Python 3; chỉ cần `numpy` và `scipy` |
 | **Trạng thái** | Toàn bộ gói đã được chạy lại từ một thư mục sạch; kết quả trùng với các con số "tính lại" trong báo cáo (Mục 8) |
 
+> **Ghi chú (23/12/2026):** Gói này được thực hiện với sự hỗ trợ của trợ lý AI (Claude) và đã được nhóm tác giả xem lại và duyệt. Xem mục "AI support" trong `README.md` ở thư mục gốc.
+
 ---
 
 ## 1. Mục đích và phạm vi

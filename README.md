@@ -6,7 +6,7 @@ A single-network architecture processes arbitrary electrode subsets in electrica
 
 ## AI support
 
-All parts of this repository (code, analysis plans, internal records, result tables, figures and documentation) were prepared with the support of an AI assistant (Claude, Anthropic). All parts were reviewed and approved by the authors, who take full responsibility for the content.
+All parts of this repository (code, analysis plans, internal records, result tables, figures and documentation) were prepared with the support of an AI assistant (Claude, Anthropic). All parts were reviewed and approved by the authors, who take full responsibility for the content. This statement applies to every folder, including files that do not repeat it. In the records and scripts, "Director" is the role in which Claude supported planning and internal review; the decisions were approved by the authors.
 
 ## How to read this repository
 

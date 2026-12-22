@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.3.0 (2026-12-22)
+
+- Added the per-case scores of all network configurations (`results/rev3/EAG_REV3_C_eval/scores/`), which v1.2.0 contained only as aggregates.
+- Added the input files of the reconstruction gallery.
+- Added `results/w16/`: localization medians and shares, and the uncertainty budget with the jackknife standard error for the calibration component (replaces `EAG_W13_gum`).
+- README: glossary of internal labels, table that links each figure and table to its file, corrected title and citation version.
+- Added `results/e01/`, script 75 and its plan: physical electrode disconnection versus channel removal in the 16-electrode tank (exploratory).
+- Added `prereg/W9_EXTRA_PLAN.md`, which was missing from v1.2.0.
+- `SHA256SUMS.txt` now refers to the files as stored in Git; earlier lists hashed many text files with Windows line endings.
+
 ## v1.2.0 (2026-12-17)
 
 - Added REV3 and W9–W13 scripts and results, including 16-electrode analyses and GUM budget.

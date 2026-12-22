@@ -1,15 +1,61 @@
-# Where Electrodes Fail Matters: Electrode-Availability Generalization in Learned EIT
+# A Location-Resolved Test Procedure for Electrical Impedance Tomography Reconstruction Under Emulated Electrode Loss
 
-Version: v1.2.0 (2026-12).
+Version: v1.3.0 (2026-12-22).
 
-A single-network architecture processes arbitrary electrode subsets in electrical impedance tomography (EIT). The study examines electrode-location effects using optimal experimental design (OED) descriptors and contact/gain perturbation augmentation. It includes a pre-specified and SHA-256 hash-locked (not deposited in a public registry), one-shot sealed evaluation on the 21 KTC2023 evaluation phantoms, alongside simulation and exploratory 16-electrode analyses. Post hoc analyses (REV2) indicate that the benefit on measured data is associated with robustness to a global gain mismatch between simulation and the KTC2023 hardware. The sealed data and raw datasets are not distributed in this repository.
+A single-network architecture processes arbitrary electrode subsets in electrical impedance tomography (EIT). The study examines electrode-location effects using optimal experimental design (OED) descriptors and contact/gain perturbation augmentation. It includes a pre-specified and SHA-256 hash-locked (not deposited in a public registry), one-shot sealed evaluation on the 21 KTC2023 evaluation phantoms, alongside simulation and exploratory 16-electrode analyses. Exploratory analyses (REV2, REV3) found a frame-wide gain of up to 8% between the reference and object recordings of KTC2023. In the main analyses, electrode loss is emulated by channel removal; v1.3.0 adds a small test with physically disconnected electrodes (`results/e01/`). The sealed data and raw datasets are not distributed in this repository.
+
+## How to read this repository
+
+| Term in files | Meaning | Term in the article |
+|---|---|---|
+| `RUN_REGISTRY.md` | Log of every run: script hash, input hash, seed, output folder, date | not used |
+| `DIRECTOR_*.md` | Internal decision records written between project stages. | not used |
+| `prereg/` | Plan files written before the corresponding evaluation; not registered externally | analysis plan, "planned" |
+| post hoc | Analysis defined after the main evaluation | exploratory |
+| sealed | The 21 KTC2023 evaluation phantoms, not processed before the plan was fixed | evaluation phantoms |
+| REV1 to REV3, W0 to W16 | Successive internal revision rounds and manuscript versions | not used |
+| S-CA | Network trained with electrode removal and on-current ("contact") perturbation | main network |
+| S-B, S-T | Without perturbation; on-current channels excluded | no perturbation, channel exclusion |
+| GA, GACA, AMP | Gain, gain + on-current, gain + amplitude perturbation | same names in words |
+| NM, PA, LC, IMP | No mask input, random perturbation, level-conditioned, Gaussian imputation | same names in words |
+| N0, N1 | Fixed calibration, gain-normalized input | same names in words |
+| classical | KTC2023 reference algorithm | linearized reconstruction |
+| C, R, D, P masks | Contiguous, random, dispersed, paired | same names in words |
+| k | Number of lost electrodes | n_L |
+| own tank, REAL01, REAL02 | Authors' 16-electrode tank, KIT4, Deng | tank A, KIT4, Deng |
+
+The plan files entered this repository in commit `c90be52fd2664b8fb6a45ca7c4e8fa634f2d8260` (2026-11-14). Commit dates are set locally and are not an independent time stamp.
+
+## Where each result of the article is stored
+
+| Item | File(s) | Script |
+|---|---|---|
+| Fig. 1 | `results/rev1/EAG_REV_A_oed/e10_single.csv`, `e10_pair.csv` | `27_rev_oed.py`, `w16_figures.py` |
+| Fig. 2, localization errors | `results/w9_w13/EAG_W9_own_tank/errors.csv`, `EAG_W9_open16_final/errors.csv`, `EAG_W9_real02/errors.csv`, `EAG_W9_net16_vs_eval/errors.csv` | 52, 57, 61, 70, `w16_figures.py` |
+| Localization medians, shares, position groups | `results/w16/EAG_W16_numbers/localization.csv` | `w16_numbers.py` |
+| Table II, physical disconnection | `results/e01/EAG_MEAS_E01_disconnection/pairs.csv`, `channels.csv`, `errors.csv` | `75_meas_e01_disconnection.py` |
+| Fig. 3, Table III, results by challenge level | `results/rev3/EAG_REV3_C_eval/scores/<network>_s<seed>/mask_scores.csv`, `level_scores.csv`; `results/w9_w13/EAG_W9_TV_eval/scores.csv` | 39, 51, `w16_figures.py` |
+| Fig. 4 | `results/w9_w13/EAG_W10_fig6_continuous/fig6_continuous.mat`, `EAG_W10_matlab_data/fig6_gallery.mat` | 73, 72, `w16_figures.py` |
+| Fig. 5 | `results/rev3/EAG_REV3_A2_gain/phantom_gain_S_25.csv`, `results/rev3/EAG_REV3_D_stats/resume_001/paired_contrasts.csv` | `w16_figures.py` |
+| Added explained variance of the descriptors (text) | `results/sim/h2_decision.json`, `results/rev1/EAG_REV_A_stats/`, `results/rev3/EAG_REV3_D_stats/` | 26, 40 |
+| Table IV | `results/w16/EAG_W16_numbers/budget.json`; components in `results/rev3/EAG_REV3_D_uncertainty_HF2/` | 40b, `w16_numbers.py` |
+| Distances in millimeters | `results/w9_w13/EAG_W9_extra_summary/mm_errors.csv` | 67 |
+| Fine-tuning | `results/w9_w13/EAG_W9_ft4/` | 66 |
+| Common-sink test on KIT4 | `results/w9_w13/EAG_W9_kit4_sink/` | 63 |
+| Contact faults, detector | `results/rev1/EAG_REV_D2_detector/`, `results/rev1/EAG_REV_D_eval/` | 30, 30b |
+| Added noise | `results/rev1/EAG_REV_D_eval/e7/` | 30 |
+| Measurement chain | `results/rev3/EAG_REV3_A1_chain/` | 36 |
+
+The uncertainty budget of v1.2.0 (`EAG_W13_gum`) used the population standard deviation for the calibration component. `EAG_W16_numbers` uses the jackknife standard error and replaces it.
+
+File names in `results/w16/EAG_W16_figures/` follow an earlier figure order; the table above gives the numbers used in the article.
 
 ## Data sources
 
 - KTC2023: https://zenodo.org/records/10986692 (version 3; corrected ground truth). Download the official Python implementation separately and place its modules under `scripts/ktc_vendor/` as required by the project scripts. The third-party KTC source is deliberately excluded from this repository.
 - Correction: v1.0.0 mistakenly cited version 2 (https://zenodo.org/records/10418802); all reported results used version 3.
-- Open 2D EIT dataset: https://fips.fi/open-datasets/eit-datasets/2d-electrical-impedance-tomography-dataset/ (arXiv:1704.01178); cases 1–22 were used.
-- A separate 79-case tank dataset was obtained from Deng et al., *IEEE Transactions on Industrial Electronics* (2026), DOI: https://doi.org/10.1109/TIE.2026.3675106; request access from the original authors.
+- KIT4 2-D EIT dataset: https://fips.fi/open-datasets/eit-datasets/2d-electrical-impedance-tomography-dataset/ (arXiv:1704.01178); cases 1–22 were used.
+- A separate 79-case tank dataset (Deng, IEEE DataPort, subscription required; see the reference list of the article) is associated with Deng et al., *IEEE Transactions on Industrial Electronics* (2026), DOI: https://doi.org/10.1109/TIE.2026.3675106; request access from the original authors.
 
 ## Repository contents
 
@@ -23,6 +69,8 @@ A single-network architecture processes arbitrary electrode subsets in electrica
 - `results/16el/`: 16-electrode exploratory comparison tables.
 - `paper/W0/`, `paper/W0b/`: publication tables and figures.
 - `release_assets/`: excluded from Git history; v1.0.0 contains checkpoints and contact libraries, and v1.1.0 adds four revision checkpoints.
+- `results/rev3/`, `results/w9_w13/`, `results/w16/`: later analyses, including the 16-electrode tanks and the uncertainty budget.
+- `results/e01/`: physical electrode disconnection versus channel removal.
 - `results/rev1/`, `results/rev2/`: revision analysis tables, plots, and provenance (no raw datasets).
 
 ## Pipeline order
@@ -65,7 +113,7 @@ Generated fixes retain numbered suffixes while preserving earlier scripts.
 
 ## Preregistration and checksums
 
-The project run registry is preserved as `records/RUN_REGISTRY.md`. A release-only appendix at its end records the SHA-256 hash of **each** preregistration file, without modifying the original project registry. The exact released-file hashes, including asset bytes, appear in `SHA256SUMS.txt` (the checksum file itself is excluded). The generated copy of `records/RUN_REGISTRY.md` differs from the project file by this appendix.
+The project run registry is preserved as `records/RUN_REGISTRY.md`. The SHA-256 hash of every file, including the plan files, is listed in `SHA256SUMS.txt` (the checksum file itself is excluded). From v1.3.0 the hashes refer to the files as stored in Git (LF line endings). In earlier releases many text files were hashed with Windows line endings, so those hashes do not match a download from GitHub. On Windows, clone with `git -c core.autocrlf=false clone ...` before checking.
 
 ## Release assets (v1.0.0 and v1.1.0)
 
@@ -151,10 +199,21 @@ Recorded Python interpreter: `not reported`. The Python package requirements are
 | figures | paper figures | – | 48, 49, 67, 71–73 |
 | GUM | uncertainty budget with Welch–Satterthwaite | post hoc | 74 |
 
+## Analyses added in v1.3.0
+
+| Folder | Analysis | Type | Scripts |
+|---|---|---|---|
+| `results/e01` | physical disconnection of two to four electrodes in the authors' 16-electrode tank, December 2026, compared with channel removal; per-pair errors, reconstructed images and channel differences. The plastic cylinder is 3-D printed (called acrylic, PK, in the plan and code). Raw recordings on request | exploratory; trial images were seen before the plan was written | 75 |
+| `results/w16` | localization medians and shares, uncertainty budget with the jackknife calibration component, article figures | exploratory | `w16_numbers.py`, `w16_figures.py` |
+| `results/rev3/EAG_REV3_C_eval/scores` | per-case scores missing from v1.2.0 | - | 39 |
+| `prereg/W9_EXTRA_PLAN.md` | plan and log of the TV, 16-electrode network, KIT4 and fine-tuning analyses, missing from v1.2.0 | exploratory | 50, 51, 63-66, 69, 70 |
+
+No new model weights: script 75 uses `EAG_W9_net16_vs_s42/43/44_best.pt` from v1.2.0.
+
 ## Citation
 
 Article citation: **placeholder, update when the manuscript is published**.
-Software: Nguyen Diep et al., *Where Electrodes Fail Matters: Electrode-Availability Generalization in Learned EIT*, v1.1.0, https://github.com/tuannguyen0511/EIT-EAG-Electrode-Availability.
+Software: Nguyen Diep et al., *A Location-Resolved Test Procedure for Electrical Impedance Tomography Reconstruction Under Emulated Electrode Loss*, v1.3.0, https://github.com/tuannguyen0511/EIT-EAG-Electrode-Availability.
 
 ## License
 

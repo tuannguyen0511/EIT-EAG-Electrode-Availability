@@ -4,12 +4,16 @@ Version: v1.3.0 (2026-12-22).
 
 A single-network architecture processes arbitrary electrode subsets in electrical impedance tomography (EIT). The study examines electrode-location effects using optimal experimental design (OED) descriptors and contact/gain perturbation augmentation. It includes a pre-specified and SHA-256 hash-locked (not deposited in a public registry), one-shot sealed evaluation on the 21 KTC2023 evaluation phantoms, alongside simulation and exploratory 16-electrode analyses. Exploratory analyses (REV2, REV3) found a frame-wide gain of up to 8% between the reference and object recordings of KTC2023. In the main analyses, electrode loss is emulated by channel removal; v1.3.0 adds a small test with physically disconnected electrodes (`results/e01/`). The sealed data and raw datasets are not distributed in this repository.
 
+## AI support
+
+All parts of this repository (code, analysis plans, internal records, result tables, figures and documentation) were prepared with the support of an AI assistant (Claude, Anthropic). All parts were reviewed and approved by the authors, who take full responsibility for the content.
+
 ## How to read this repository
 
 | Term in files | Meaning | Term in the article |
 |---|---|---|
 | `RUN_REGISTRY.md` | Log of every run: script hash, input hash, seed, output folder, date | not used |
-| `DIRECTOR_*.md` | Internal decision records written between project stages. | not used |
+| `DIRECTOR_*.md` | Internal decision records written between project stages with the support of Claude and approved by the authors. | not used |
 | `prereg/` | Plan files written before the corresponding evaluation; not registered externally | analysis plan, "planned" |
 | post hoc | Analysis defined after the main evaluation | exploratory |
 | sealed | The 21 KTC2023 evaluation phantoms, not processed before the plan was fixed | evaluation phantoms |

@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- README: statement on AI support and approval by the authors.
+
 ## v1.3.0 (2026-12-22)
 
 - Added the per-case scores of all network configurations (`results/rev3/EAG_REV3_C_eval/scores/`), which v1.2.0 contained only as aggregates.

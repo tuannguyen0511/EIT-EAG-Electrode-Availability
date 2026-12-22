@@ -6,14 +6,14 @@ A single-network architecture processes arbitrary electrode subsets in electrica
 
 ## AI support
 
-All parts of this repository (code, analysis plans, internal records, result tables, figures and documentation) were prepared with the support of an AI assistant (Claude, Anthropic). All parts were reviewed and approved by the authors, who take full responsibility for the content. This statement applies to every folder, including files that do not repeat it. In the records and scripts, "Director" is the role in which Claude supported planning and internal review; the decisions were approved by the authors.
+Claude (Anthropic) supported the coding and the readability of the text. All content was checked and approved by the authors, who take full responsibility for it.
 
 ## How to read this repository
 
 | Term in files | Meaning | Term in the article |
 |---|---|---|
 | `RUN_REGISTRY.md` | Log of every run: script hash, input hash, seed, output folder, date | not used |
-| `DIRECTOR_*.md` | Internal decision records written between project stages with the support of Claude and approved by the authors. | not used |
+| `DIRECTOR_*.md` | Internal decision records written between project stages with the support of Claude and approved by the authors. "Director" is the role in which Claude supported planning and internal review. | not used |
 | `prereg/` | Plan files written before the corresponding evaluation; not registered externally | analysis plan, "planned" |
 | post hoc | Analysis defined after the main evaluation | exploratory |
 | sealed | The 21 KTC2023 evaluation phantoms, not processed before the plan was fixed | evaluation phantoms |

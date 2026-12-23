@@ -1,0 +1,32 @@
+prior grid (mean err mm, misses, length, sd): [(2.58, 0.0, 1.0, 0.3), (2.59, 0.0, 0.75, 0.3), (2.62, 0.0, 1.5, 0.3), (2.71, 0.0, 0.5, 0.3)]
+full montage error mm                             3.488 [3.074, 3.928] n=56
+full montage error mm, Cu                         3.539 [2.943, 4.174] n=26
+full montage error mm, Al                         4.045 [3.316, 4.855] n=35
+full montage error mm, PK                         2.535 [2.028, 3.059] n=24
+missing location: full 0  with loss 0 of 7144
+control: error against other layouts mm          33.974 [31.200, 36.656] n=56
+P1 k=1 near (<=1 step)                            4.907 [2.629, 7.660] n=56
+P1 k=1 far (>=4 steps)                           -0.032 [-0.119, 0.047] n=56
+P1 k=1 near minus far                             4.938 [2.654, 7.707] n=56
+P2 k=1 Spearman across positions                  0.159 [0.076, 0.239] n=56
+P1 k=2 near (<=1 step)                           11.270 [7.234, 15.686] n=56
+P1 k=2 far (>=4 steps)                           -0.043 [-0.157, 0.059] n=56
+P1 k=2 near minus far                            11.313 [7.286, 15.751] n=56
+P2 k=2 Spearman across positions                  0.293 [0.197, 0.384] n=56
+P1 k=3 near (<=1 step)                           19.591 [14.133, 25.396] n=56
+P1 k=3 far (>=4 steps)                           -0.030 [-0.159, 0.097] n=56
+P1 k=3 near minus far                            19.621 [14.164, 25.437] n=56
+P2 k=3 Spearman across positions                  0.476 [0.370, 0.567] n=56
+P1 k=4 near (<=1 step)                           29.605 [22.918, 36.626] n=56
+P1 k=4 far (>=4 steps)                           -0.023 [-0.178, 0.136] n=56
+P1 k=4 near minus far                            29.628 [22.954, 36.649] n=56
+P2 k=4 Spearman across positions                  0.616 [0.510, 0.702] n=56
+S1 k=4 block                                     10.389 [8.165, 12.706] n=56
+S1 k=4 spread                                     5.186 [3.607, 6.933] n=56
+S1 k=4 block minus spread                         5.202 [3.267, 7.283] n=56
+S2 k=3 near minus far, Cu                        18.148 [9.239, 28.471] n=26
+S2 k=3 near minus far, Al                        21.108 [15.119, 27.574] n=35
+S2 k=3 near minus far, PK                        22.171 [12.745, 32.340] n=24
+S3 k=3 near minus far, r 0-4 cm                   3.335 [1.257, 5.601] n=21
+S3 k=3 near minus far, r 4-6 cm                  12.854 [8.997, 17.133] n=18
+S3 k=3 near minus far, r 6-8 cm                  46.905 [37.738, 55.689] n=17

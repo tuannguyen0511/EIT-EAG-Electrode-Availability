@@ -1,7 +1,10 @@
 # Changelog
 
-## Unreleased
+## v1.4.0 (2026-12-23)
 
+- Correction: the phantom component of the uncertainty budget of the score difference now uses *n* - 1 within levels; the expanded uncertainty is 0.17 instead of 0.15. The score difference and the conclusion do not change.
+- Added `results/w18/`, three scripts and their plan: uncertainty budget of the location effect in millimeters, sensitivity to 1 mm position shifts, descriptors at a fixed number of lost electrodes, error against distance in tank diameters, and Figs. 1 to 3 of the article.
+- README: file table updated to the current figures and tables.
 - README: statement on AI support and approval by the authors; the meaning of "Director" in the records is explained.
 - `EAG_REV3_R_reviewer_checks`: note that refers to this statement.
 

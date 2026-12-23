@@ -1,6 +1,6 @@
 # A Location-Resolved Test Procedure for Electrical Impedance Tomography Reconstruction Under Emulated Electrode Loss
 
-Version: v1.3.0 (2026-12-22).
+Version: v1.4.0 (2026-12-23).
 
 A single-network architecture processes arbitrary electrode subsets in electrical impedance tomography (EIT). The study examines electrode-location effects using optimal experimental design (OED) descriptors and contact/gain perturbation augmentation. It includes a pre-specified and SHA-256 hash-locked (not deposited in a public registry), one-shot sealed evaluation on the 21 KTC2023 evaluation phantoms, alongside simulation and exploratory 16-electrode analyses. Exploratory analyses (REV2, REV3) found a frame-wide gain of up to 8% between the reference and object recordings of KTC2023. In the main analyses, electrode loss is emulated by channel removal; v1.3.0 adds a small test with physically disconnected electrodes (`results/e01/`). The sealed data and raw datasets are not distributed in this repository.
 
@@ -17,7 +17,7 @@ Claude (Anthropic) supported the coding and the readability of the text. All con
 | `prereg/` | Plan files written before the corresponding evaluation; not registered externally | analysis plan, "planned" |
 | post hoc | Analysis defined after the main evaluation | exploratory |
 | sealed | The 21 KTC2023 evaluation phantoms, not processed before the plan was fixed | evaluation phantoms |
-| REV1 to REV3, W0 to W16 | Successive internal revision rounds and manuscript versions | not used |
+| REV1 to REV3, W0 to W18 | Successive internal revision rounds and manuscript versions | not used |
 | S-CA | Network trained with electrode removal and on-current ("contact") perturbation | main network |
 | S-B, S-T | Without perturbation; on-current channels excluded | no perturbation, channel exclusion |
 | GA, GACA, AMP | Gain, gain + on-current, gain + amplitude perturbation | same names in words |
@@ -34,15 +34,18 @@ The plan files entered this repository in commit `c90be52fd2664b8fb6a45ca7c4e8fa
 
 | Item | File(s) | Script |
 |---|---|---|
-| Fig. 1 | `results/rev1/EAG_REV_A_oed/e10_single.csv`, `e10_pair.csv` | `27_rev_oed.py`, `w16_figures.py` |
-| Fig. 2, localization errors | `results/w9_w13/EAG_W9_own_tank/errors.csv`, `EAG_W9_open16_final/errors.csv`, `EAG_W9_real02/errors.csv`, `EAG_W9_net16_vs_eval/errors.csv` | 52, 57, 61, 70, `w16_figures.py` |
+| Fig. 1 | `results/rev1/EAG_REV_A_oed/e10_single.csv`, `e10_pair.csv` | `27_rev_oed.py`, `w18_fig01_03.py` |
+| Fig. 2, localization errors | `results/w9_w13/EAG_W9_own_tank/errors.csv`, `EAG_W9_open16_final/errors.csv`, `EAG_W9_real02/errors.csv`, `EAG_W9_net16_vs_eval/errors.csv` | 52, 57, 61, 70, `w18_fig02.py` |
 | Localization medians, shares, position groups | `results/w16/EAG_W16_numbers/localization.csv` | `w16_numbers.py` |
 | Table II, physical disconnection | `results/e01/EAG_MEAS_E01_disconnection/pairs.csv`, `channels.csv`, `errors.csv` | `75_meas_e01_disconnection.py` |
-| Fig. 3, Table III, results by challenge level | `results/rev3/EAG_REV3_C_eval/scores/<network>_s<seed>/mask_scores.csv`, `level_scores.csv`; `results/w9_w13/EAG_W9_TV_eval/scores.csv` | 39, 51, `w16_figures.py` |
+| Fig. 3, Table III, results by challenge level | `results/rev3/EAG_REV3_C_eval/scores/<network>_s<seed>/mask_scores.csv`, `level_scores.csv`; `results/w9_w13/EAG_W9_TV_eval/scores.csv` | 39, 51, `w18_fig01_03.py` |
 | Fig. 4 | `results/w9_w13/EAG_W10_fig6_continuous/fig6_continuous.mat`, `EAG_W10_matlab_data/fig6_gallery.mat` | 73, 72, `w16_figures.py` |
 | Fig. 5 | `results/rev3/EAG_REV3_A2_gain/phantom_gain_S_25.csv`, `results/rev3/EAG_REV3_D_stats/resume_001/paired_contrasts.csv` | `w16_figures.py` |
 | Added explained variance of the descriptors (text) | `results/sim/h2_decision.json`, `results/rev1/EAG_REV_A_stats/`, `results/rev3/EAG_REV3_D_stats/` | 26, 40 |
-| Table IV | `results/w16/EAG_W16_numbers/budget.json`; components in `results/rev3/EAG_REV3_D_uncertainty_HF2/` | 40b, `w16_numbers.py` |
+| Table IV, budgets of *E* and *D*; effect of 1 mm position shifts | `results/w18/EAG_W18_numbers/numbers.json`, folders `x+1mm` to `y-1mm`; components in `results/w16/EAG_W16_numbers/budget.json`, `results/rev3/EAG_REV3_D_uncertainty_HF2/`, `results/w9_w13/EAG_W9_own_tank/sensitivity_*/` | 40b, 52, `w16_numbers.py`, `w18_numbers.py` |
+| Error against distance in tank diameters (Discussion) | `results/w18/EAG_W18_numbers/distance_diameters.csv` | `w18_numbers.py` |
+| Rank correlations at a fixed number of lost electrodes; medians over phantoms; channel difference relative to the object signal | `results/w18/EAG_W18_numbers/numbers.json`, `masks.csv` | `w18_numbers.py` |
+| 16-electrode segmentation networks (Discussion) | `results/16el/` | 21, 21c, 22e |
 | Distances in millimeters | `results/w9_w13/EAG_W9_extra_summary/mm_errors.csv` | 67 |
 | Fine-tuning | `results/w9_w13/EAG_W9_ft4/` | 66 |
 | Common-sink test on KIT4 | `results/w9_w13/EAG_W9_kit4_sink/` | 63 |
@@ -50,9 +53,9 @@ The plan files entered this repository in commit `c90be52fd2664b8fb6a45ca7c4e8fa
 | Added noise | `results/rev1/EAG_REV_D_eval/e7/` | 30 |
 | Measurement chain | `results/rev3/EAG_REV3_A1_chain/` | 36 |
 
-The uncertainty budget of v1.2.0 (`EAG_W13_gum`) used the population standard deviation for the calibration component. `EAG_W16_numbers` uses the jackknife standard error and replaces it.
+The uncertainty budget of v1.2.0 (`EAG_W13_gum`) used the population standard deviation for the calibration component. `EAG_W16_numbers` uses the jackknife standard error and replaces it. Its component for phantom sampling still came from a bootstrap within levels of three phantoms, which divides by *n* and is too small. `EAG_W18_numbers` uses *n* - 1 (0.0581 instead of 0.0475), so the expanded uncertainty of *D* is 0.17 instead of 0.15. The value of *D* and the conclusion do not change.
 
-File names in `results/w16/EAG_W16_figures/` follow an earlier figure order; the table above gives the numbers used in the article.
+File names in `results/w16/EAG_W16_figures/` follow an earlier figure order; the table above gives the numbers used in the article. Figs. 1 to 3 of the article are in `results/w18/`; Figs. 4 and 5 are `fig05_gallery` and `fig03_gain` in `results/w16/EAG_W16_figures/`.
 
 ## Data sources
 
@@ -73,7 +76,7 @@ File names in `results/w16/EAG_W16_figures/` follow an earlier figure order; the
 - `results/16el/`: 16-electrode exploratory comparison tables.
 - `paper/W0/`, `paper/W0b/`: publication tables and figures.
 - `release_assets/`: excluded from Git history; v1.0.0 contains checkpoints and contact libraries, and v1.1.0 adds four revision checkpoints.
-- `results/rev3/`, `results/w9_w13/`, `results/w16/`: later analyses, including the 16-electrode tanks and the uncertainty budget.
+- `results/rev3/`, `results/w9_w13/`, `results/w16/`, `results/w18/`: later analyses, including the 16-electrode tanks and the uncertainty budgets.
 - `results/e01/`: physical electrode disconnection versus channel removal.
 - `results/rev1/`, `results/rev2/`: revision analysis tables, plots, and provenance (no raw datasets).
 
@@ -214,10 +217,19 @@ Recorded Python interpreter: `not reported`. The Python package requirements are
 
 No new model weights: script 75 uses `EAG_W9_net16_vs_s42/43/44_best.pt` from v1.2.0.
 
+## Analyses added in v1.4.0
+
+| Folder | Analysis | Type | Scripts |
+|---|---|---|---|
+| `results/w18/EAG_W18_numbers` | uncertainty budget of the location effect in tank A (mm), corrected phantom component of the budget of *D*, descriptors at a fixed number of lost electrodes, error against distance in tank diameters, position shifts of 1 mm | exploratory; trial values were seen before the plan was written | `w18_numbers.py`, 52 |
+| `results/w18/EAG_W18_fig02`, `EAG_W18_fig01_03` | Figs. 1 to 3 of the article | - | `w18_fig02.py`, `w18_fig01_03.py` |
+
+No new model weights and no new measurements. Running `w18_numbers.py` in full needs the raw recordings of tank A, which are available on request. The 1 mm tolerance of the cylinder positions is an assumption; it was not measured.
+
 ## Citation
 
 Article citation: **placeholder, update when the manuscript is published**.
-Software: Nguyen Diep et al., *A Location-Resolved Test Procedure for Electrical Impedance Tomography Reconstruction Under Emulated Electrode Loss*, v1.3.0, https://github.com/tuannguyen0511/EIT-EAG-Electrode-Availability.
+Software: Nguyen Diep et al., *A Location-Resolved Test Procedure for Electrical Impedance Tomography Reconstruction Under Emulated Electrode Loss*, v1.4.0, https://github.com/tuannguyen0511/EIT-EAG-Electrode-Availability.
 
 ## License
 

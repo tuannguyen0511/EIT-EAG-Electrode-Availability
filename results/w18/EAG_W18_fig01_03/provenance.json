@@ -1,0 +1,22 @@
+{
+ "script_sha256": "bce914a8871e2ee3875d1e8226226832dea239f36665eebe45e827a48b613cd1",
+ "w16_figures_sha256": "d90ff0817b2222ca77271aae0f7d4bd3915712705e9b063ee41c37e335d1c33e",
+ "inputs": {
+  "EAG_REV_A_oed/e10_single.csv": "83cc87a63e4f4aea1811309228ec25c7a600e8a53ecb41f85024fd3b6eb2f14d",
+  "EAG_REV_A_oed/e10_pair.csv": "ea135f4185e8b0632d004df141e19086ada269802d0acad2ecc430af1992f290",
+  "EAG_REV3_C_eval/scores/S-CA_s42/mask_scores.csv": "724de7190827bf9ae3c8ac79657f471982c6ace33cc601ca984a0c3b17769e8a",
+  "EAG_REV3_C_eval/scores/S-CA_s43/mask_scores.csv": "5ba738ea48407fa677ac8604f3fc45ee88c0598e1d622e286d383fde4035e150",
+  "EAG_REV3_C_eval/scores/S-CA_s44/mask_scores.csv": "213ae9fb0080f146ca16bb3fa25bd14c76ab3d2cf9d87e3cbd49dcc4026b7c7d",
+  "EAG_REV3_C_eval/scores/GA_s42/mask_scores.csv": "c3de5b5842a52a10eb88919da58b35d23b346a834af0a50ae094555a203b0d08",
+  "EAG_REV3_C_eval/scores/GA_s43/mask_scores.csv": "89d87b5c852a44900ca95ee9781ba8908d86a538601131c4edf58b9277d8ae44",
+  "EAG_REV3_C_eval/scores/GA_s44/mask_scores.csv": "cac97840410d5c3b9abaa084fe20cdbca4df352044f82eb68e4aa65a3653e453",
+  "EAG_REV3_C_eval/scores/S-B_s42/mask_scores.csv": "b4d353d350c7355f83652a02346e03dbcbc3d109d28215aa9094de43efd454fc",
+  "EAG_REV3_C_eval/scores/S-B_s43/mask_scores.csv": "4f057948e30c7b6746e2123ed87d08f7137ade4c257c680ee66627e8e16e142b",
+  "EAG_REV3_C_eval/scores/S-B_s44/mask_scores.csv": "468a72700b8a33aaf24e0129dd94bfbd0359039c1ce78f07886e746f659b5126",
+  "EAG_REV3_C_eval/scores/classical/mask_scores.csv": "b8e5ad267f1ea0bd4a9494d7e5d73c45b7ddf439ce500c2bffcf546995791bd3",
+  "EAG_W9_TV_eval/scores.csv": "0736c668e022e09cb594f481fa5aad60df0064bd3bb5966df8388aae5b6b93af",
+  "EAG_REV3_C_eval/scores/LC_s42/mask_scores.csv": "21a048a5fa307287f8a6a9fcabfe0b360e68a1746eb6ff72ab74b2d3cddc2ee8",
+  "EAG_REV3_C_eval/scores/LC_s43/mask_scores.csv": "1d9c307b7cf8a6f27ecfcad0392280b0eabfed9406e968cb93771aa2a0ab6983",
+  "EAG_REV3_C_eval/scores/LC_s44/mask_scores.csv": "54164d72e8604d888dc6ebfc25c53ee45e8531280b588a6dba57b515e7312275"
+ }
+}

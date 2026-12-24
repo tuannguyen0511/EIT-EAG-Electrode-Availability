@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.4.1 (2026-12-24)
+
+- Correction: the rod electrodes of the disconnection test (`results/e01/`) are 3 mm in diameter, not 2 mm. No computation used this value; all results are unchanged.
+
 ## v1.4.0 (2026-12-23)
 
 - Correction: the phantom component of the uncertainty budget of the score difference now uses *n* - 1 within levels; the expanded uncertainty is 0.17 instead of 0.15. The score difference and the conclusion do not change.

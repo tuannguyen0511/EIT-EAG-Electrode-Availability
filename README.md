@@ -1,6 +1,6 @@
 # A Location-Resolved Test Procedure for Electrical Impedance Tomography Reconstruction Under Emulated Electrode Loss
 
-Version: v1.4.0 (2026-12-23).
+Version: v1.4.1 (2026-12-24).
 
 A single-network architecture processes arbitrary electrode subsets in electrical impedance tomography (EIT). The study examines electrode-location effects using optimal experimental design (OED) descriptors and contact/gain perturbation augmentation. It includes a pre-specified and SHA-256 hash-locked (not deposited in a public registry), one-shot sealed evaluation on the 21 KTC2023 evaluation phantoms, alongside simulation and exploratory 16-electrode analyses. Exploratory analyses (REV2, REV3) found a frame-wide gain of up to 8% between the reference and object recordings of KTC2023. In the main analyses, electrode loss is emulated by channel removal; v1.3.0 adds a small test with physically disconnected electrodes (`results/e01/`). The sealed data and raw datasets are not distributed in this repository.
 
@@ -229,7 +229,7 @@ No new model weights and no new measurements. Running `w18_numbers.py` in full n
 ## Citation
 
 Article citation: **placeholder, update when the manuscript is published**.
-Software: Nguyen Diep et al., *A Location-Resolved Test Procedure for Electrical Impedance Tomography Reconstruction Under Emulated Electrode Loss*, v1.4.0, https://github.com/tuannguyen0511/EIT-EAG-Electrode-Availability.
+Software: Nguyen Diep et al., *A Location-Resolved Test Procedure for Electrical Impedance Tomography Reconstruction Under Emulated Electrode Loss*, v1.4.1, https://github.com/tuannguyen0511/EIT-EAG-Electrode-Availability.
 
 ## License
 

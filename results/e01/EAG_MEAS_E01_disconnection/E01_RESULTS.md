@@ -2,7 +2,7 @@
 Script 75, plan 06_prereg/E01_PHYSICAL_DISCONNECTION_PLAN.md. Sources: pairs.csv, errors.csv, channels.csv, empty_tank.csv.
 
 ## Setup
-Tank radius 80 mm, 16 rod electrodes (2 mm diameter, 60 mm long), physiological saline just covering the object, copper or 3-D-printed plastic cylinder (20 mm diameter, 30 mm high; the plan calls the plastic one acrylic). System designed by the authors, 300 mV peak to peak, transimpedance 1 kOhm. The forward model used 10 mm wide electrodes, as for the 2023 recordings.
+Tank radius 80 mm, 16 rod electrodes (3 mm diameter, 60 mm long), physiological saline just covering the object, copper or 3-D-printed plastic cylinder (20 mm diameter, 30 mm high; the plan calls the plastic one acrylic). System designed by the authors, 300 mV peak to peak, transimpedance 1 kOhm. The forward model used 10 mm wide electrodes, as for the 2023 recordings.
 
 ## Session S1 (22 Dec, two electrodes off, 40-60 kHz, 8 pairs), primary
 Localization error in mm, emulated / physical. Network = mean of three seeds.

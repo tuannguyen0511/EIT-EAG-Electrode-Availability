@@ -1,0 +1,11 @@
+{
+ "script_sha256": "efc3af51ebdf07087557922f3b7fd194219e7258eb4486b8af13cdaabe1aafb0",
+ "w16_figures_sha256": "d90ff0817b2222ca77271aae0f7d4bd3915712705e9b063ee41c37e335d1c33e",
+ "inputs": {
+  "EAG_W9_own_tank/images.npz": "d1b5bb0bfb9f990a51c49cebc17d18a2b4580e3edd50e4666f03179ae5efbcab",
+  "EAG_W9_own_tank/errors.csv": "8f1691e53ae7cabe2bc94eec608b3775a4cb3f44d524b232ef9c61d3eab413ea",
+  "EAG_W9_net16_vs_eval/errors.csv": "ef1d0780d2c4bcc68250f1e97fed468c79c01f4522219d59d2c7296ef2f746fe",
+  "EAG_W9_open16_final/errors.csv": "7dc54907da40ca041627fff08b716ddd38e49c0de473a8606ce742da87332170",
+  "EAG_MEAS_deng79/errors.csv": "8d7fa11f81076b54371bec0625c4448a8c096ff16187f327c9f9ba9f266d09fc"
+ }
+}

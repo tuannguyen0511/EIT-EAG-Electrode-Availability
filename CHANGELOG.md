@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.5.0 (2026-12-28)
+
+- Correction: the Deng voltages used up to v1.4.1 were forward-model simulations stored with the labels of that dataset, not measurements. All Deng results were repeated on the measured voltages (`results/deng_measured/`). The localization error with all electrodes is 14.6 mm instead of 4.7 mm, and three lost electrodes near an object add 3.0 mm instead of 7.4 mm. For this dataset the networks no longer show a smaller location effect than the linearized reconstruction.
+- Folders with the earlier Deng numbers carry a note `SUPERSEDED_DENG.md`. Results on KTC2023, KIT4 and tank A do not change.
+- Figs. 1 to 5 of the article are now drawn in MATLAB from one data file (`results/w18_6_figures/`, `scripts/fig_all_matlab.m`). The plotted values are those of the saved results.
+
 ## v1.4.1 (2026-12-24)
 
 - Correction: the rod electrodes of the disconnection test (`results/e01/`) are 3 mm in diameter, not 2 mm. No computation used this value; all results are unchanged.

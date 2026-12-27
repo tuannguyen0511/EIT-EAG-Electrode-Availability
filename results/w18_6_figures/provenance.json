@@ -1,0 +1,15 @@
+{
+ "script_sha256": "b11250f60568fd281bfc1c0dd50efdf05f7e1a6a94240f9161a7733a54506237",
+ "inputs": {
+  "EAG_REV_A_oed/e10_single.csv": "83cc87a63e4f4aea1811309228ec25c7a600e8a53ecb41f85024fd3b6eb2f14d",
+  "EAG_REV_A_oed/e10_pair.csv": "ea135f4185e8b0632d004df141e19086ada269802d0acad2ecc430af1992f290",
+  "EAG_W9_own_tank/images.npz": "d1b5bb0bfb9f990a51c49cebc17d18a2b4580e3edd50e4666f03179ae5efbcab",
+  "EAG_W18_6_fig02/fig02de.csv": "a6454fbd1914fbb45907ca0d1405312038ae5c3acb5dd51828c4ba6efecbcaad",
+  "EAG_W18_fig01_03/fig04.csv": "8b292859a1b018720885de7bb3bf0da113cd85b4683b467af2373f29de4b45f8",
+  "EAG_W10_fig6_continuous/fig6_continuous.mat": "789798c857b7124e5e62ef3ec0d8d404db9f62cb4d5ada22dd37fbf40d5a0464",
+  "EAG_W10_matlab_data/fig6_gallery.mat": "86e44da898678cb10c2908aa2fd94a3774fe6feb212139d95364e7f52f0a0ba0",
+  "EAG_REV3_A2_gain/phantom_gain_S_25.csv": "67cb3f29bc3c9045ca59bdefa592d7d05dac06a89825d7af386a72535e5d528c",
+  "EAG_REV3_D_stats/resume_001/paired_contrasts.csv": "3397f811f1939b45268bae297fc3b1de9baf6aabc083aacbf91fb268f1784950"
+ },
+ "figdata_sha256": "0b5c08fdc2ad4f74262b90feb64e1c1b4fbe35929606d2344ada9579d4e1a51a"
+}

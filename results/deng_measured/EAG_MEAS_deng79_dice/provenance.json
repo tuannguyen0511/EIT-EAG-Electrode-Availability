@@ -1,0 +1,12 @@
+{
+ "script_sha256": "1f0450ed2b36358c9ee3370a14a42db73958035fdc326b2cceec7cfc55adc4bb",
+ "export_sha256": "7733c90f553a7161156f81a7e7c0314abd191edcb993b4a0c3331f2a92b32ba9",
+ "eidors_mat_sha256": "7af7efd33229dd67bfed80da423e1d429ad3e188238b3fb9d3720374e82dbb69",
+ "moments_sha256": "38a50c69e26353fae9f82ffaad4139f17861d88f4560a43214b629122ae29221",
+ "weights_sha256": "d43b7ceb4b602fd912fbcfc12ffe27d9563b0aa68ccb9a1dfeaec9608512dbfa",
+ "output_sha256": {
+  "summary.csv": "4734212d918cc58a7f7e99e65d0b5cf95751ff49289737f1e4b56759bd969760",
+  "scores.csv": "81d1dd68d284534cdfd430bbd9e24d2f173eace6e76a49f9cceb896a7e49f734"
+ },
+ "note": "After the run, only the two file paths in 79a were replaced by environment variables. Matrices exported with GNU Octave 8.4; image of case 1 agrees with the stored MATLAB result (correlation 0.99996), and the earlier Dice difference is reproduced (-0.0370 against -0.0371)."
+}
